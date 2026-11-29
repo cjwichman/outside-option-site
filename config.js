@@ -23,5 +23,5 @@ window.OO_CONFIG = {
   ],
   // Blocks shown before the [older] link, not counting the lead.
   firstPage: 24,
-  pageStep: 12
+  pageStep: 24
 };
