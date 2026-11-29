@@ -10,7 +10,7 @@
 
   var ADVENTURE = ['snow', 'climbing', 'cycling', 'paddling', 'hiking', 'running', 'fishing-hunting', 'surf'];
   var CONSERVATION = ['public-lands', 'conservation', 'wildlife', 'water', 'climate', 'wildfire', 'parks', 'policy'];
-  var CULTURE = ['culture', 'mountain-towns', 'gear'];
+  var CULTURE = ['culture', 'mountain-towns', 'gear', 'tech'];
   var FILTERS = [
     ['all', function () { return true; }],
     ['adventure', function (i) { return overlap(i.topics, ADVENTURE); }],
@@ -242,9 +242,20 @@
     });
   }
 
+  // A heading shows only when the current edition has at least one item under it.
+  function hasItems(name, test) {
+    if (name === 'all') return true;
+    if (name === 'research') return state.research.length > 0;
+    return state.items.some(test);
+  }
+
   function renderFilters() {
     var nav = document.getElementById('filters');
+    nav.textContent = '';
+    if (!hasItems(state.filter, function () { return true; }) ||
+        !FILTERS.some(function (f) { return f[0] === state.filter && hasItems(f[0], f[1]); })) state.filter = 'all';
     FILTERS.forEach(function (f) {
+      if (!hasItems(f[0], f[1])) return;
       var b = el('button', null, '[' + f[0] + ']');
       b.type = 'button';
       b.setAttribute('aria-pressed', String(f[0] === state.filter));
@@ -357,6 +368,7 @@
         }
         showNotice(state.sample ? 'sample data. headlines are placeholders, not real articles.'
           : day ? 'a past edition. links may have moved.' : '');
+        renderFilters();
         render();
       })
       .catch(function () {
@@ -387,6 +399,5 @@
 
   // ---------- start ----------
   pickTagline();
-  renderFilters();
   load(dayFromHash()).then(startAuth);
 })();

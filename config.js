@@ -17,7 +17,8 @@ window.OO_CONFIG = {
     "a field guide to the web",
     "an online trailhead",
     "open access internet",
-    "the web's wide world"
+    "the web's wide world",
+    "stay informed. stay outside."
   ],
   // Blocks shown before the [older] link, not counting the lead.
   firstPage: 14,
