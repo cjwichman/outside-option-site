@@ -9,7 +9,7 @@ window.OO_CONFIG = {
   // One of these shows under the wordmark, chosen at random on each load. Edit freely.
   taglines: [
     "outdoor information and inspiration",
-    "just a bunch of outdoor information and inspiration",
+    "just a bunch of outdoor stuff",
     "an outdoor listicle",
     "bringing the outside inside",
     "outside the internet",

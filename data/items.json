@@ -1,7 +1,54 @@
 {
- "built_at": "2026-11-29T19:46:41.292341+00:00",
+ "built_at": "2026-11-29T20:10:59.944318+00:00",
  "sample": false,
  "items": [
+  {
+   "id": 307,
+   "url": "https://bonnercountydailybee.com/news/2026/nov/28/interior-wants-to-sell-public-lands-and-shrink-the",
+   "title": "Interior wants to sell public lands and shrink the federal estate",
+   "blurb": "Report on a proposal to sell federal public lands and shrink the federal estate, and early pushback from lawmakers including Ryan Zinke.",
+   "summary": null,
+   "source_name": "Bonner County Daily Bee",
+   "published_at": "2026-11-29T19:42:44.959323+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://hagadone.media.clients.ellingtoncms.com/img/photos/2026/11/11/AP26315664260112_S8iA8RT_t1200x1200.jpg?89991875fe57e095a7a6851653f0e1c1091b3037",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "lead",
+   "explore": false,
+   "topics": [
+    "public-lands",
+    "policy"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
+   "id": 308,
+   "url": "https://adventure.com/trail-mapping-apps-all-trails-public-lands-program",
+   "title": "Crowd-sourced, public trail mapping is putting our landscapes at risk. So what is the biggest trail mapping app doing about it?",
+   "blurb": "Feature on how the hiking app AllTrails is addressing the environmental impact of crowd-sourced trail mapping.",
+   "summary": null,
+   "source_name": "Adventure.com",
+   "published_at": "2026-11-29T19:42:44.959323+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://adventure.com/wp-content/uploads/2026/11/Hero-All-Trails-app-stewardship-Photo-All-Trails.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "featured",
+   "explore": false,
+   "topics": [
+    "hiking",
+    "tech",
+    "public-lands"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
   {
    "id": 164,
    "url": "https://www.powder.com/news/internet-powder-days-better-worse",
@@ -16,7 +63,7 @@
    "duration_min": null,
    "hand_picked": false,
    "curator_note": null,
-   "tier": "lead",
+   "tier": "featured",
    "explore": false,
    "topics": [
     "snow",
@@ -25,6 +72,28 @@
    ],
    "format": "opinion",
    "paywall": "none"
+  },
+  {
+   "id": 51,
+   "url": "https://www.outsideonline.com/health/training-performance/how-to-pace-yourself-running-science",
+   "title": "Can You Teach a Kid to Pace? Ask the History of World Records.",
+   "blurb": "Explains why people tend to start too fast in endurance efforts, drawing on child development research and the history of world records.",
+   "summary": null,
+   "source_name": "Outside",
+   "published_at": "2026-11-29T10:28:37+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://cdn.outsideonline.com/wp-content/uploads/2026/11/cross-country-race.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "featured",
+   "explore": false,
+   "topics": [
+    "running"
+   ],
+   "format": "news",
+   "paywall": "metered"
   },
   {
    "id": 165,
@@ -74,28 +143,6 @@
    "paywall": "none"
   },
   {
-   "id": 51,
-   "url": "https://www.outsideonline.com/health/training-performance/how-to-pace-yourself-running-science",
-   "title": "Can You Teach a Kid to Pace? Ask the History of World Records.",
-   "blurb": "Explains why people tend to start too fast in endurance efforts, drawing on child development research and the history of world records.",
-   "summary": null,
-   "source_name": "Outside",
-   "published_at": "2026-11-29T10:28:37+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://cdn.outsideonline.com/wp-content/uploads/2026/11/cross-country-race.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "featured",
-   "explore": false,
-   "topics": [
-    "running"
-   ],
-   "format": "news",
-   "paywall": "metered"
-  },
-  {
    "id": 52,
    "url": "https://www.outsideonline.com/adventure-travel/destinations/norway-northern-lights-trains",
    "title": "The Real Northern Lights Train in Norway Is Better Than the Fake AI-Generated One",
@@ -117,76 +164,6 @@
    ],
    "format": "news",
    "paywall": "metered"
-  },
-  {
-   "id": 307,
-   "url": "https://bonnercountydailybee.com/news/2026/nov/28/interior-wants-to-sell-public-lands-and-shrink-the",
-   "title": "Interior wants to sell public lands and shrink the federal estate",
-   "blurb": "Report on a proposal to sell federal public lands and shrink the federal estate, and early pushback from lawmakers including Ryan Zinke.",
-   "summary": null,
-   "source_name": "Bonner County Daily Bee",
-   "published_at": "2026-11-29T19:42:44.959323+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://hagadone.media.clients.ellingtoncms.com/img/photos/2026/11/11/AP26315664260112_S8iA8RT_t1200x1200.jpg?89991875fe57e095a7a6851653f0e1c1091b3037",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "featured",
-   "explore": false,
-   "topics": [
-    "public-lands",
-    "policy"
-   ],
-   "format": "news",
-   "paywall": "none"
-  },
-  {
-   "id": 110,
-   "url": "https://www.npr.org/2026/11/27/nx-s1-6048521/how-a-record-el-nino-is-hitting-your-wallet",
-   "title": "How a record El Ni\u00f1o is hitting your wallet",
-   "blurb": "An episode on how a strong El Ni\u00f1o is hurting Peru's anchovy fishery and raising costs worldwide.",
-   "summary": null,
-   "source_name": "The Indicator",
-   "published_at": "2026-11-27T08:00:00+00:00",
-   "media_type": "audio",
-   "thumbnail_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3377x1900+0+0/resize/1280/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff8%2F01%2F5cb044d14199be3bc8f37c986584%2Fb533f1db-60c2-4b5b-b3b8-064bf9396cd4.jpg",
-   "embed_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/56259755-0133-4d54-9752-66b9f8d2f49e/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=56259755-0133-4d54-9752-66b9f8d2f49e&feed=IFy3imsg&t=podcast&e=nx-s1-6048521&p=510325&d=605&size=9688777",
-   "duration_min": 10,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "featured",
-   "explore": false,
-   "topics": [
-    "climate",
-    "water"
-   ],
-   "format": "audio",
-   "paywall": "none"
-  },
-  {
-   "id": 308,
-   "url": "https://adventure.com/trail-mapping-apps-all-trails-public-lands-program",
-   "title": "Crowd-sourced, public trail mapping is putting our landscapes at risk. So what is the biggest trail mapping app doing about it?",
-   "blurb": "Feature on how the hiking app AllTrails is addressing the environmental impact of crowd-sourced trail mapping.",
-   "summary": null,
-   "source_name": "Adventure.com",
-   "published_at": "2026-11-29T19:42:44.959323+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://adventure.com/wp-content/uploads/2026/11/Hero-All-Trails-app-stewardship-Photo-All-Trails.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "topics": [
-    "hiking",
-    "tech",
-    "public-lands"
-   ],
-   "format": "news",
-   "paywall": "none"
   },
   {
    "id": 311,
@@ -299,15 +276,15 @@
    "paywall": "none"
   },
   {
-   "id": 213,
-   "url": "https://thetrek.co/day-22-like-participating-in-over-tourism",
-   "title": "Day 22 \u2013 Like Participating in Over Tourism",
-   "blurb": "A Camino walker describes crowding on the route and how late-arriving pilgrims try to learn its customs.",
+   "id": 212,
+   "url": "https://thetrek.co/pacific-crest-trail/pct-days-130-to-138-the-final-installment",
+   "title": "PCT Days 130 to 138: The Final Installment",
+   "blurb": "The final installment of a Pacific Crest Trail blog covers the last days of a hike and the difficulty of writing them up.",
    "summary": null,
    "source_name": "The Trek",
-   "published_at": "2026-11-28T23:16:20+00:00",
+   "published_at": "2026-11-29T06:43:02+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://photos.thetrek.co/wp-content/uploads/2026/11/28155020/PXL_20261007_072450250.MP_-700x394.jpg",
+   "thumbnail_url": "https://photos.thetrek.co/wp-content/uploads/2026/11/28234253/IMG_9136-700x525.jpg",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -315,8 +292,7 @@
    "tier": "river",
    "explore": false,
    "topics": [
-    "hiking",
-    "culture"
+    "hiking"
    ],
    "format": "essay",
    "paywall": "none"
@@ -733,6 +709,29 @@
    "paywall": "none"
   },
   {
+   "id": 110,
+   "url": "https://www.npr.org/2026/11/27/nx-s1-6048521/how-a-record-el-nino-is-hitting-your-wallet",
+   "title": "How a record El Ni\u00f1o is hitting your wallet",
+   "blurb": "An episode on how a strong El Ni\u00f1o is hurting Peru's anchovy fishery and raising costs worldwide.",
+   "summary": null,
+   "source_name": "The Indicator",
+   "published_at": "2026-11-27T08:00:00+00:00",
+   "media_type": "audio",
+   "thumbnail_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3377x1900+0+0/resize/1280/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff8%2F01%2F5cb044d14199be3bc8f37c986584%2Fb533f1db-60c2-4b5b-b3b8-064bf9396cd4.jpg",
+   "embed_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/56259755-0133-4d54-9752-66b9f8d2f49e/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=56259755-0133-4d54-9752-66b9f8d2f49e&feed=IFy3imsg&t=podcast&e=nx-s1-6048521&p=510325&d=605&size=9688777",
+   "duration_min": 10,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "climate",
+    "water"
+   ],
+   "format": "audio",
+   "paywall": "none"
+  },
+  {
    "id": 48,
    "url": "https://undark.org/2026/11/27/sea-level-rise",
    "title": "The Strange History of Future Sea Level Rise",
@@ -849,52 +848,6 @@
    "paywall": "none"
   },
   {
-   "id": 242,
-   "url": "https://www.youtube.com/shorts/94f5QnUT3A0",
-   "title": "It\u2019s serious competition out there on the snow near the Carvallo family home in Farellones, Chile.",
-   "blurb": "Siblings and friends race on snow near their family home in Farellones, Chile, in a brand-produced short.",
-   "summary": null,
-   "source_name": "Patagonia (YouTube)",
-   "published_at": "2026-11-26T17:00:07+00:00",
-   "media_type": "film",
-   "thumbnail_url": "https://i2.ytimg.com/vi/94f5QnUT3A0/hqdefault.jpg",
-   "embed_url": "https://www.youtube.com/embed/94f5QnUT3A0",
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "topics": [
-    "snow",
-    "culture"
-   ],
-   "format": "film",
-   "paywall": "none"
-  },
-  {
-   "id": 199,
-   "url": "https://slushthemagazine.com/blogs/features/midlife-crisis-presents-timeline-full-film",
-   "title": "MidLife Crisis presents TimeLine - Full Film",
-   "blurb": "A full-length snowboard film from a crew of riders, shot across a range of terrain.",
-   "summary": null,
-   "source_name": "Slush",
-   "published_at": "2026-11-26T16:48:03+00:00",
-   "media_type": "article",
-   "thumbnail_url": "http://slushthemagazine.com/cdn/shop/articles/IMG_1063_1200x1200.png?v=1795711654",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "topics": [
-    "snow",
-    "culture"
-   ],
-   "format": "film",
-   "paywall": "none"
-  },
-  {
    "id": 63,
    "url": "https://theradavist.com/were-thankful-for-our-readership",
    "title": "We\u2019re Thankful For Our Readership!",
@@ -914,6 +867,30 @@
     "culture"
    ],
    "format": "notice",
+   "paywall": "none"
+  },
+  {
+   "id": 104,
+   "url": "https://paddlingmag.com/stories/news-events/us-forest-service-begins-reforming-high-demand-river-permit-lotteries",
+   "title": "US Forest Service Begins Reforming High-Demand River Permit Lotteries",
+   "blurb": "The Forest Service is changing its lottery for popular Western river permits, and the odds for 2026 are very low.",
+   "summary": null,
+   "source_name": "Paddling Magazine",
+   "published_at": "2026-11-26T12:00:11+00:00",
+   "media_type": "article",
+   "thumbnail_url": null,
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "paddling",
+    "public-lands",
+    "policy"
+   ],
+   "format": "news",
    "paywall": "none"
   },
   {
@@ -940,6 +917,29 @@
    "paywall": "none"
   },
   {
+   "id": 170,
+   "url": "https://www.powder.com/news/warm-weather-race-cancellation-tremblant",
+   "title": "Lack of Snow Forces Cancellation of Canadian World Cup Ski Races",
+   "blurb": "A Quebec resort cancels World Cup races because of insufficient snow, while a Vermont event proceeds as planned.",
+   "summary": null,
+   "source_name": "Powder",
+   "published_at": "2026-11-25T18:17:08+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNjcy/audi-fis-alpine-ski-world-cup-womens-giant-slalom.jpg?profile=rss",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "snow",
+    "climate"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
    "id": 114,
    "url": "https://vimeo.com/channels/staffpicks/1249436870",
    "title": "Ram\u00f3n Who Speaks to Ghosts",
@@ -963,38 +963,15 @@
    "paywall": "none"
   },
   {
-   "id": 202,
-   "url": "https://slushthemagazine.com/blogs/features/how-soon-is-the-future-ride-snowboards",
-   "title": "HOW SOON IS THE FUTURE\u2014RIDE SNOWBOARDS",
-   "blurb": "A snowboard film from a European brand team, made over a two-year project.",
+   "id": 279,
+   "url": "https://www.powder.com/news/palisades-tahoe-opening-day-2026-conditions-report",
+   "title": "The Greatest Opening Day of All Time? Palisades Tahoe Started the Season With a Bang",
+   "blurb": "An account of Palisades Tahoe's season opening, with heavy powder and sunny conditions on opening day.",
    "summary": null,
-   "source_name": "Slush",
-   "published_at": "2026-11-23T21:07:11+00:00",
+   "source_name": "Powder",
+   "published_at": "2026-11-23T15:27:23+00:00",
    "media_type": "article",
-   "thumbnail_url": "http://slushthemagazine.com/cdn/shop/articles/Screenshot_2026-11-23_at_1.05.21_PM_1200x1200.png?v=1795468033",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": true,
-   "topics": [
-    "snow",
-    "culture"
-   ],
-   "format": "film",
-   "paywall": "none"
-  },
-  {
-   "id": 11,
-   "url": "https://coloradosun.com/2026/11/19/2026-2027-colorado-ski-season-preview",
-   "title": "Ski season is here in Colorado. Here are the deals on passes, updates on chairlifts and more.",
-   "blurb": "A season preview mixing ski pass discounts with notes on new lifts and terrain at Colorado resorts.",
-   "summary": null,
-   "source_name": "The Outsider (Colorado Sun)",
-   "published_at": "2026-11-19T10:59:00+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2025/03/3-10-24-_-BluebirdFamilyModelShoot\u00a9ChristianRidings_WebRes.jpg",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNDI2/untitled-design-2026-11-23t071801-289.jpg?profile=rss",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -1009,15 +986,38 @@
    "paywall": "none"
   },
   {
-   "id": 28,
-   "url": "https://www.outdooralliance.org/blog/2026/11/16/trip-report-outdoor-alliance-attends-the-oregon-recreation-summit",
-   "title": "Trip Report: Outdoor Alliance Attends the Oregon Recreation Summit",
-   "blurb": "Trip report from the Oregon Recreation Summit on how federal changes affect public lands and how recreation and conservation groups are adapting.",
+   "id": 232,
+   "url": "https://www.pcta.org/2026/volunteer-spotlight-meet-abel-rivera-99067",
+   "title": "Volunteer Spotlight: Meet Abel Rivera",
+   "blurb": "A profile of a long-serving PCT volunteer in the Southern Sierra who maintains trail and helps hikers.",
    "summary": null,
-   "source_name": "Outdoor Alliance",
-   "published_at": "2026-11-16T19:27:55+00:00",
+   "source_name": "Pacific Crest Trail Association",
+   "published_at": "2026-11-20T17:16:20+00:00",
    "media_type": "article",
-   "thumbnail_url": "http://static1.squarespace.com/static/54aabb14e4b01142027654ee/t/6b00db141825cf0637fd53c1/1795218196118/48645298146_60622bb409_3k-2.jpg?format=1500w",
+   "thumbnail_url": null,
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": true,
+   "topics": [
+    "hiking",
+    "public-lands"
+   ],
+   "format": "essay",
+   "paywall": "none"
+  },
+  {
+   "id": 158,
+   "url": "https://ourpubliclandsandwaters.substack.com/p/house-democrats-demand-investigation",
+   "title": "House Democrats Demand Investigation Into Suspicious Multi-Billion-Dollar Big Bend Border Wall Contracts",
+   "blurb": "House Democrats are seeking an investigation into large border wall contracts near Big Bend, alleging no-bid awards and favoritism.",
+   "summary": null,
+   "source_name": "Our Public Lands & Waters",
+   "published_at": "2026-11-18T00:32:07+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://substack-post-media.s3.amazonaws.com/public/images/4a1dc748-8c92-4a87-ba42-b748d1257ff6_1500x1000.png",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -1026,21 +1026,22 @@
    "explore": true,
    "topics": [
     "public-lands",
+    "parks",
     "policy"
    ],
    "format": "news",
    "paywall": "none"
   },
   {
-   "id": 16,
-   "url": "https://coloradosun.com/2026/11/16/snowy-range-boyd-family-purchase",
-   "title": "Boyd family, which sold 17 ski areas to Vail Resorts in 2019, is now buying Wyoming\u2019s Snowy Range",
-   "blurb": "The Boyd brothers, former Peak Resorts owners, are buying the Snowy Range ski area in southeastern Wyoming.",
+   "id": 122,
+   "url": "https://www.backcountryhunters.org/news/details/permitting-reform-moves-forward-in-congress-what-hunters-and-anglers-should-know",
+   "title": "Permitting Reform Moves Forward in Congress: What Hunters and Anglers Should Know",
+   "blurb": "An explainer on a Senate permitting overhaul and how its changes to federal project reviews could affect hunters and anglers.",
    "summary": null,
-   "source_name": "The Outsider (Colorado Sun)",
-   "published_at": "2026-11-16T11:10:00+00:00",
+   "source_name": "Backcountry Hunters & Anglers",
+   "published_at": "2026-11-16T14:00:00+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2026/11/Aaron-Bob-and-Becky-Maddox-at-Snowy-Range-Ski-Area.jpg",
+   "thumbnail_url": "https://www.backcountryhunters.org/Portals/0/EasyDNNnews/7136/Permitting-Reform.jpg",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -1048,22 +1049,23 @@
    "tier": "river",
    "explore": true,
    "topics": [
-    "snow",
-    "mountain-towns"
+    "policy",
+    "public-lands",
+    "conservation"
    ],
    "format": "news",
    "paywall": "none"
   },
   {
-   "id": 8,
-   "url": "https://www.hcn.org/articles/voters-defeat-measures-that-could-limit-native-voting-access",
-   "title": "Voters defeat measures that could limit Native voting access",
-   "blurb": "Voters rejected most ballot measures that would have restricted Native voting, though one Nevada measure passed.",
+   "id": 37,
+   "url": "https://www.federalregister.gov/documents/2026/11/16/2026-23228/castle-mountains-national-monument-and-craters-of-the-moon-national-monument-hunting",
+   "title": "Castle Mountains National Monument and Craters of the Moon National Monument; Hunting",
+   "blurb": "Proposed rules to allow hunting in two Idaho national monuments, with state wildlife management preserved.",
    "summary": null,
-   "source_name": "High Country News",
-   "published_at": "2026-11-16T09:00:00+00:00",
+   "source_name": "Federal Register: National Park Service",
+   "published_at": "2026-11-16T05:00:00+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://i0.wp.com/www.hcn.org/wp-content/uploads/2026/11/Election_2026_Arizona_House_26307828741970-scaled.jpg?fit=2560%2C1707&quality=100&ssl=1",
+   "thumbnail_url": "https://www.federalregister.gov/assets/open_graph_site_banner.png",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -1071,10 +1073,12 @@
    "tier": "river",
    "explore": true,
    "topics": [
-    "policy"
+    "fishing-hunting",
+    "public-lands",
+    "wildlife"
    ],
-   "format": "news",
-   "paywall": "metered"
+   "format": "notice",
+   "paywall": "none"
   },
   {
    "id": 270,
@@ -1341,30 +1345,6 @@
    "field": "science"
   },
   {
-   "id": 266,
-   "url": "https://doi.org/10.1038/s41558-026-02804-9",
-   "title": "Adapting minds to live with climate change",
-   "blurb": "Perspective on how people psychologically adapt to living with a changing climate and what gets in the way.",
-   "summary": null,
-   "source_name": "Nature Climate Change",
-   "published_at": "2026-11-25T10:03:38+00:00",
-   "media_type": "research",
-   "thumbnail_url": null,
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "research_more",
-   "explore": false,
-   "topics": [
-    "climate",
-    "culture"
-   ],
-   "format": "essay",
-   "paywall": "none",
-   "field": "science"
-  },
-  {
    "id": 258,
    "url": "https://doi.org/10.1038/d41586-026-03828-z",
    "title": "Orangutans face bleak future after Indonesia\u2019s devastating wildfires",
@@ -1385,6 +1365,30 @@
     "wildlife"
    ],
    "format": "news",
+   "paywall": "none",
+   "field": "science"
+  },
+  {
+   "id": 266,
+   "url": "https://doi.org/10.1038/s41558-026-02804-9",
+   "title": "Adapting minds to live with climate change",
+   "blurb": "Perspective on how people psychologically adapt to living with a changing climate and what gets in the way.",
+   "summary": null,
+   "source_name": "Nature Climate Change",
+   "published_at": "2026-11-25T10:03:38+00:00",
+   "media_type": "research",
+   "thumbnail_url": null,
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "research_more",
+   "explore": false,
+   "topics": [
+    "climate",
+    "culture"
+   ],
+   "format": "essay",
    "paywall": "none",
    "field": "science"
   },
@@ -1584,36 +1588,6 @@
  ],
  "sources": [
   {
-   "name": "American Economic Review: Insights",
-   "site_url": "https://www.aeaweb.org/journals/aeri",
-   "category": "research",
-   "paywall": "none"
-  },
-  {
-   "name": "American Economic Review",
-   "site_url": "https://www.aeaweb.org/journals/aer",
-   "category": "research",
-   "paywall": "none"
-  },
-  {
-   "name": "Review of Economic Studies",
-   "site_url": "https://academic.oup.com/restud",
-   "category": "research",
-   "paywall": "none"
-  },
-  {
-   "name": "Journal of Political Economy",
-   "site_url": "https://www.journals.uchicago.edu/toc/jpe/current",
-   "category": "research",
-   "paywall": "none"
-  },
-  {
-   "name": "The Economic Journal",
-   "site_url": "https://academic.oup.com/ej",
-   "category": "research",
-   "paywall": "none"
-  },
-  {
    "name": "Undark",
    "site_url": "https://undark.org",
    "category": "culture",
@@ -1689,6 +1663,36 @@
    "name": "Blister",
    "site_url": "https://blisterreview.com",
    "category": "culture",
+   "paywall": "none"
+  },
+  {
+   "name": "American Economic Review: Insights",
+   "site_url": "https://www.aeaweb.org/journals/aeri",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "American Economic Review",
+   "site_url": "https://www.aeaweb.org/journals/aer",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "Review of Economic Studies",
+   "site_url": "https://academic.oup.com/restud",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "Journal of Political Economy",
+   "site_url": "https://www.journals.uchicago.edu/toc/jpe/current",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "The Economic Journal",
+   "site_url": "https://academic.oup.com/ej",
+   "category": "research",
    "paywall": "none"
   },
   {
@@ -1968,6 +1972,36 @@
    "paywall": "none"
   },
   {
+   "name": "Longreads",
+   "site_url": "https://longreads.com",
+   "category": "culture",
+   "paywall": "none"
+  },
+  {
+   "name": "Adventure Journal",
+   "site_url": "https://www.adventure-journal.com",
+   "category": "culture",
+   "paywall": "metered"
+  },
+  {
+   "name": "Mountain Gazette",
+   "site_url": "https://mountaingazette.com",
+   "category": "culture",
+   "paywall": "hard"
+  },
+  {
+   "name": "Outside",
+   "site_url": "https://www.outsideonline.com",
+   "category": "culture",
+   "paywall": "metered"
+  },
+  {
+   "name": "Semi-Rad",
+   "site_url": "https://semi-rad.com",
+   "category": "culture",
+   "paywall": "none"
+  },
+  {
    "name": "The Trek",
    "site_url": "https://thetrek.co",
    "category": "culture",
@@ -2076,66 +2110,6 @@
    "paywall": "none"
   },
   {
-   "name": "Longreads",
-   "site_url": "https://longreads.com",
-   "category": "culture",
-   "paywall": "none"
-  },
-  {
-   "name": "Adventure Journal",
-   "site_url": "https://www.adventure-journal.com",
-   "category": "culture",
-   "paywall": "metered"
-  },
-  {
-   "name": "Mountain Gazette",
-   "site_url": "https://mountaingazette.com",
-   "category": "culture",
-   "paywall": "hard"
-  },
-  {
-   "name": "Outside",
-   "site_url": "https://www.outsideonline.com",
-   "category": "culture",
-   "paywall": "metered"
-  },
-  {
-   "name": "Semi-Rad",
-   "site_url": "https://semi-rad.com",
-   "category": "culture",
-   "paywall": "none"
-  },
-  {
-   "name": "Journal of Environmental Economics and Management",
-   "site_url": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management",
-   "category": "research",
-   "paywall": "none"
-  },
-  {
-   "name": "Journal of Public Economics",
-   "site_url": "https://www.sciencedirect.com/journal/journal-of-public-economics",
-   "category": "research",
-   "paywall": "none"
-  },
-  {
-   "name": "Proceedings of the National Academy of Sciences",
-   "site_url": "https://www.pnas.org",
-   "category": "research",
-   "paywall": "none"
-  },
-  {
-   "name": "Nature",
-   "site_url": "https://www.nature.com/nature",
-   "category": "research",
-   "paywall": "none"
-  },
-  {
-   "name": "Nature Climate Change",
-   "site_url": "https://www.nature.com/nclimate",
-   "category": "research",
-   "paywall": "none"
-  },
-  {
    "name": "SnowBrains",
    "site_url": "https://snowbrains.com",
    "category": "culture",
@@ -2205,6 +2179,36 @@
    "name": "REI (YouTube)",
    "site_url": "https://www.youtube.com/@REI",
    "category": "film",
+   "paywall": "none"
+  },
+  {
+   "name": "Journal of Environmental Economics and Management",
+   "site_url": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "Journal of Public Economics",
+   "site_url": "https://www.sciencedirect.com/journal/journal-of-public-economics",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "Proceedings of the National Academy of Sciences",
+   "site_url": "https://www.pnas.org",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "Nature",
+   "site_url": "https://www.nature.com/nature",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "Nature Climate Change",
+   "site_url": "https://www.nature.com/nclimate",
+   "category": "research",
    "paywall": "none"
   },
   {
