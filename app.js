@@ -6,7 +6,7 @@
   var cfg = window.OO_CONFIG || {};
   var grid = document.getElementById('grid');
   var moreBtn = document.getElementById('more');
-  var state = { items: [], research: [], filter: 'all', shown: cfg.firstPage || 14, votes: {}, db: null, sample: false };
+  var state = { items: [], research: [], researchAll: [], filter: 'all', shown: cfg.firstPage || 14, votes: {}, db: null, sample: false };
 
   var ADVENTURE = ['snow', 'climbing', 'cycling', 'paddling', 'hiking', 'running', 'fishing-hunting', 'surf'];
   var CONSERVATION = ['public-lands', 'conservation', 'wildlife', 'water', 'climate', 'wildfire', 'parks', 'policy'];
@@ -195,6 +195,7 @@
     return node;
   }
 
+  // Front-page research block: a short list that links to the full research view.
   function researchBlock(items) {
     var node = el('section', 'block research');
     node.setAttribute('aria-label', 'New research');
@@ -203,6 +204,58 @@
       var a = link(item.url, item.title);
       a.appendChild(el('small', null, (item.source_name || '').toLowerCase() + ' · ' + age(item.published_at)));
       node.appendChild(a);
+    });
+    if (state.researchAll.length > items.length) {
+      var all = el('button', 'linklike mono', '[all ' + state.researchAll.length + ' papers]');
+      all.type = 'button';
+      all.addEventListener('click', function () {
+        state.filter = 'research';
+        renderFilters();
+        render();
+        window.scrollTo(0, 0);
+      });
+      node.appendChild(all);
+    }
+    return node;
+  }
+
+  // One paper in the research view. The summary opens on hover with a mouse and
+  // with the [+] button on a touch screen. A paper with no summary shows its blurb.
+  function paper(item) {
+    var node = el('article', 'paper');
+    node.dataset.id = item.id;
+    var title = el('h3', 'paper-title');
+    title.appendChild(link(item.url, item.title));
+    node.appendChild(title);
+    var detail = item.summary || item.blurb;
+    if (detail) {
+      var toggle = el('button', 'paper-toggle mono', '[+]');
+      toggle.type = 'button';
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.setAttribute('aria-label', 'Summary: ' + item.title);
+      toggle.addEventListener('click', function () {
+        var open = node.classList.toggle('open');
+        toggle.textContent = open ? '[-]' : '[+]';
+        toggle.setAttribute('aria-expanded', String(open));
+      });
+      node.appendChild(toggle);
+      node.appendChild(el('p', 'paper-summary', detail));
+    }
+    node.appendChild(metaRow(item));
+    if (state.votes[item.id] === -1) node.classList.add('gone');
+    return node;
+  }
+
+  // Research view: every paper in the edition, full width, economics first.
+  function researchView(items) {
+    var node = el('section', 'research-view');
+    [['economics', '> economics'], ['science', '> science']].forEach(function (f) {
+      var papers = items.filter(function (i) { return (i.field || 'economics') === f[0]; });
+      if (!papers.length) return;
+      node.appendChild(el('h2', null, f[1]));
+      var list = el('div', 'papers');
+      papers.forEach(function (item) { list.appendChild(paper(item)); });
+      node.appendChild(list);
     });
     return node;
   }
@@ -216,7 +269,7 @@
 
   function render() {
     var test = FILTERS.filter(function (f) { return f[0] === state.filter; })[0][1];
-    var all = state.filter === 'research' ? state.research : state.items.filter(test);
+    var all = state.filter === 'research' ? state.researchAll : state.items.filter(test);
     grid.textContent = '';
     if (!all.length) {
       grid.appendChild(el('p', 'empty mono muted', state.items.length ? 'nothing under this heading today.' : 'nothing yet. the first build has not run.'));
@@ -224,7 +277,8 @@
       return;
     }
     if (state.filter === 'research') {
-      grid.appendChild(researchBlock(all));
+      grid.appendChild(researchView(all));
+      moreBtn.hidden = true;
     } else {
       var visible = all.slice(0, state.shown + 1);
       var wideLeft = 2;  // at most two double-width blocks per screenful
@@ -245,7 +299,7 @@
   // A heading shows only when the current edition has at least one item under it.
   function hasItems(name, test) {
     if (name === 'all') return true;
-    if (name === 'research') return state.research.length > 0;
+    if (name === 'research') return state.researchAll.length > 0;
     return state.items.some(test);
   }
 
@@ -358,7 +412,8 @@
         var items = data.items || [];
         state.sample = !!data.sample;
         state.research = items.filter(function (i) { return i.tier === 'research'; });
-        state.items = items.filter(function (i) { return i.tier !== 'research'; });
+        state.researchAll = items.filter(function (i) { return i.tier === 'research' || i.tier === 'research_more'; });
+        state.items = items.filter(function (i) { return i.tier !== 'research' && i.tier !== 'research_more'; });
         state.shown = cfg.firstPage || 14;
         if (data.built_at) {
           document.getElementById('built').textContent = (day ? 'edition of ' : 'updated ') +

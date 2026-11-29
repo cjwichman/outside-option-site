@@ -151,6 +151,28 @@ a:hover { color: var(--accent); }
 .research a { display: block; font: 14px/1.4 var(--mono); padding: 10px 0; border-bottom: 1px solid var(--rule); }
 .research a:last-child { border-bottom: 0; }
 .research small { display: block; font-size: 12px; color: var(--muted); }
+.research .linklike { align-self: flex-start; padding: 12px 0 0; }
+
+/* Research view: the full list behind the [research] menu link. Spans the page width. */
+.research-view { grid-column: 1 / -1; }
+.research-view h2 { margin: 0 0 4px; font: 500 13px var(--mono); color: var(--accent); }
+.research-view h2:not(:first-child) { margin-top: 40px; }
+.papers { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 0 36px; align-items: start; }
+.paper { position: relative; border-top: 1px solid var(--rule); padding: 14px 0 0; }
+.paper.gone { opacity: .25; }
+.paper-title { margin: 0; font: 500 16px/1.35 var(--sans); }
+.paper-toggle { border: 0; background: transparent; color: var(--muted); padding: 10px 20px 10px 0; min-height: 40px; cursor: pointer; }
+.paper-summary { display: none; margin: 8px 0 0; font: 14px/1.5 var(--sans); color: var(--muted); }
+.paper.open .paper-summary { display: block; }
+@media (hover: hover) {
+  /* With a mouse the summary floats over the rows below, so the list does not jump. */
+  .paper-toggle { display: none; }
+  .paper-summary { display: block; position: absolute; z-index: 5; left: -14px; right: -14px; top: calc(100% - 6px);
+    margin: 0; padding: 12px 14px; background: var(--ground); color: var(--ink); border: 1px solid var(--rule);
+    border-radius: 6px; visibility: hidden; opacity: 0; transition: opacity .15s ease .2s, visibility 0s linear .35s; }
+  .paper:hover .paper-summary, .paper:focus-within .paper-summary { visibility: visible; opacity: 1;
+    transition: opacity .15s ease .2s, visibility 0s linear .2s; }
+}
 
 .more { align-self: center; padding: 12px 20px; font-size: 14px; }
 .empty { grid-column: 1 / -1; padding: 48px 0; text-align: center; }
