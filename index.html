@@ -15,7 +15,7 @@
     <div class="masthead-row">
       <div class="masthead-name">
         <a class="wordmark" href="./">the outside option</a>
-        <span class="mono muted">outdoor information and inspiration</span>
+        <span class="mono muted tagline" id="tagline">outdoor information and inspiration</span>
       </div>
       <span class="mono muted" id="built"></span>
     </div>
@@ -27,10 +27,10 @@
   <button class="mono more" id="more" hidden>[older]</button>
 
   <footer class="footer mono muted">
-    <span>every item links to the original publisher. nothing is republished here.</span>
+    <span>all links point to the original publisher.</span>
     <span class="footer-links">
-      <button class="linklike" id="archive-toggle" aria-expanded="false" hidden>[archive]</button>
-      <button class="linklike" id="sources-toggle" aria-expanded="false">[sources]</button>
+      <a class="linklike" href="archive.html">[archive]</a>
+      <a class="linklike" href="sources.html">[sources]</a>
       <button class="linklike" id="auth-toggle" hidden>[sign in]</button>
     </span>
     <form class="signin" id="signin" hidden>
@@ -39,8 +39,6 @@
       <button class="linklike" type="submit">[send]</button>
       <span id="signin-status" role="status"></span>
     </form>
-    <p class="sources" id="archive" hidden></p>
-    <p class="sources" id="sources" hidden></p>
   </footer>
 </div>
 <script src="config.js"></script>

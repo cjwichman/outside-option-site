@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sources | The Outside Option</title>
+<meta name="description" content="Outdoor information and inspiration. A daily front page of links to original publishers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;1,400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page plain-page">
+  <header class="masthead">
+    <div class="masthead-name">
+      <a class="wordmark" href="./">the outside option</a>
+      <span class="mono muted"><a href="./">[back to the front page]</a></span>
+    </div>
+  </header>
+  <main>
+    <h1>Sources</h1>
+    <p>The daily build reads these publications, podcasts, journals, and agencies.</p>
+    <div id="list"></div>
+  </main>
+</div>
+<script>
+// Lists every source the daily build reads, grouped by kind. Text is inserted with textContent.
+(function () {
+  var LABELS = { news: '> news and conservation', culture: '> culture and longform', audio: '> podcasts',
+                 film: '> film', research: '> research' };
+  var box = document.getElementById('list');
+  function el(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; }
+  fetch('data/items.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (data) {
+    var groups = {};
+    (data.sources || []).forEach(function (s) { (groups[s.category || 'news'] = groups[s.category || 'news'] || []).push(s); });
+    Object.keys(LABELS).forEach(function (key) {
+      var rows = (groups[key] || []).sort(function (a, b) { return a.name.localeCompare(b.name); });
+      if (!rows.length) return;
+      box.appendChild(el('h2', null, LABELS[key]));
+      var ul = el('ul', 'link-list');
+      rows.forEach(function (s) {
+        var li = el('li');
+        var ok = /^https?:\/\//i.test(s.site_url || '');
+        var row = el(ok ? 'a' : 'span', null, s.name);
+        if (ok) { row.href = s.site_url; row.target = '_blank'; row.rel = 'noopener'; }
+        if (s.paywall && s.paywall !== 'none') row.appendChild(el('small', null, s.paywall === 'hard' ? 'paywall' : 'metered'));
+        li.appendChild(row);
+        ul.appendChild(li);
+      });
+      box.appendChild(ul);
+    });
+    if (!box.children.length) box.appendChild(el('p', 'mono muted', 'the source list could not be loaded.'));
+  }).catch(function () { box.appendChild(el('p', 'mono muted', 'the source list could not be loaded.')); });
+})();
+</script>
+</body>
+</html>

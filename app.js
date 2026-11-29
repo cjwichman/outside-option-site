@@ -260,13 +260,6 @@
 
   moreBtn.addEventListener('click', function () { state.shown += cfg.pageStep || 12; render(); });
 
-  var sourcesToggle = document.getElementById('sources-toggle');
-  sourcesToggle.addEventListener('click', function () {
-    var box = document.getElementById('sources');
-    box.hidden = !box.hidden;
-    sourcesToggle.setAttribute('aria-expanded', String(!box.hidden));
-  });
-
   // ---------- sign-in and votes (Supabase) ----------
   function setSignedIn(on) {
     document.body.classList.toggle('signed-in', on);
@@ -364,13 +357,6 @@
         }
         showNotice(state.sample ? 'sample data. headlines are placeholders, not real articles.'
           : day ? 'a past edition. links may have moved.' : '');
-        var box = document.getElementById('sources');
-        box.textContent = '';
-        (data.sources || []).forEach(function (s, k) {
-          if (k) box.appendChild(document.createTextNode(' \u00b7 '));
-          box.appendChild(s.site_url ? link(s.site_url, s.name.toLowerCase()) : document.createTextNode(s.name.toLowerCase()));
-        });
-        sourcesToggle.hidden = !(data.sources || []).length;
         render();
       })
       .catch(function () {
@@ -384,34 +370,23 @@
     return DAY.test(d) ? d : null;
   }
 
-  function startArchive() {
-    var toggle = document.getElementById('archive-toggle');
-    var box = document.getElementById('archive');
-    fetch('data/archive/index.json', { cache: 'no-cache' })
-      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(function (dates) {
-        dates = (dates || []).filter(function (d) { return DAY.test(d); });
-        if (!dates.length) return;
-        toggle.hidden = false;
-        var today = el('a', null, 'today');
-        today.href = '#';
-        box.appendChild(today);
-        dates.slice(0, 60).forEach(function (d) {
-          box.appendChild(document.createTextNode(' \u00b7 '));
-          var a = el('a', null, d);
-          a.href = '#d-' + d;
-          box.appendChild(a);
-        });
-      })
-      .catch(function () {});
-    toggle.addEventListener('click', function () {
-      box.hidden = !box.hidden;
-      toggle.setAttribute('aria-expanded', String(!box.hidden));
-    });
-    window.addEventListener('hashchange', function () { load(dayFromHash()); window.scrollTo(0, 0); });
+  window.addEventListener('hashchange', function () { load(dayFromHash()); window.scrollTo(0, 0); });
+
+  // ---------- tagline ----------
+  // A different line on each load. The last one shown is remembered so it does not repeat.
+  function pickTagline() {
+    var lines = cfg.taglines || [];
+    if (!lines.length) return;
+    var last = null;
+    try { last = localStorage.getItem('oo-tagline'); } catch (e) {}
+    var pool = lines.length > 1 ? lines.filter(function (l) { return l !== last; }) : lines;
+    var line = pool[Math.floor(Math.random() * pool.length)];
+    document.getElementById('tagline').textContent = line;
+    try { localStorage.setItem('oo-tagline', line); } catch (e) {}
   }
 
   // ---------- start ----------
+  pickTagline();
   renderFilters();
-  load(dayFromHash()).then(function () { startArchive(); startAuth(); });
+  load(dayFromHash()).then(startAuth);
 })();

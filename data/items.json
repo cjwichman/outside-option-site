@@ -1,5 +1,5 @@
 {
- "built_at": "2026-11-29T13:41:51.705442+00:00",
+ "built_at": "2026-11-29T14:39:08.005117+00:00",
  "sample": false,
  "items": [
   {
@@ -90,6 +90,28 @@
    "paywall": "metered"
   },
   {
+   "id": 156,
+   "url": "https://ourpubliclandsandwaters.substack.com/p/one-million-spacex-data-center-satellites",
+   "title": "One Million SpaceX Data Center Satellites Could Outnumber Visible Stars, Forever Altering Primeval Night Sky Viewing Experience on Public Lands",
+   "blurb": "The FCC has approved a plan for a million AI satellites that could add to the night sky, potentially changing stargazing on public lands.",
+   "source_name": "Our Public Lands & Waters",
+   "published_at": "2026-11-28T01:15:12+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://substackcdn.com/image/fetch/$s_!Aqix!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1b8536af-6e6c-463a-9119-d84f6612e4c9_6000x4000.jpeg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "featured",
+   "explore": false,
+   "topics": [
+    "public-lands",
+    "policy"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
    "id": 108,
    "url": "https://loe.org/shows/shows.html?programID=26-P13-00048",
    "title": "Fossil Fuels Impasse at UN Climate Treaty, Rancor and Relief at COP31, and Kelp \u2018Forests of the Sea\u2019",
@@ -131,28 +153,6 @@
     "gear"
    ],
    "format": "news",
-   "paywall": "none"
-  },
-  {
-   "id": 76,
-   "url": "https://bikepacking.com/news/drifts-podcast-intro",
-   "title": "Introducing the Drifts Podcast",
-   "blurb": "A new podcast featuring people whose lives were changed by cycling, told as personal stories.",
-   "source_name": "Bikepacking.com",
-   "published_at": "2026-11-27T14:11:29+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://bikepacking.com/wp-content/uploads/2026/11/drifts-podcast_share.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "featured",
-   "explore": false,
-   "topics": [
-    "cycling",
-    "culture"
-   ],
-   "format": "audio",
    "paywall": "none"
   },
   {
@@ -198,6 +198,28 @@
    ],
    "format": "essay",
    "paywall": "metered"
+  },
+  {
+   "id": 76,
+   "url": "https://bikepacking.com/news/drifts-podcast-intro",
+   "title": "Introducing the Drifts Podcast",
+   "blurb": "A new podcast featuring people whose lives were changed by cycling, told as personal stories.",
+   "source_name": "Bikepacking.com",
+   "published_at": "2026-11-27T14:11:29+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://bikepacking.com/wp-content/uploads/2026/11/drifts-podcast_share.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "cycling",
+    "culture"
+   ],
+   "format": "audio",
+   "paywall": "none"
   },
   {
    "id": 77,
@@ -525,28 +547,6 @@
     "policy"
    ],
    "format": "notice",
-   "paywall": "none"
-  },
-  {
-   "id": 79,
-   "url": "https://bikepacking.com/routes/the-sangon-blues",
-   "title": "The Sangon Blues",
-   "blurb": "A short piece on the Sangone Valley near Turin, a place known through its trails rather than famous peaks.",
-   "source_name": "Bikepacking.com",
-   "published_at": "2026-11-26T12:30:12+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://bikepacking.com/wp-content/uploads/2026/11/Sangon-Blues-Share_3.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "topics": [
-    "hiking",
-    "culture"
-   ],
-   "format": "essay",
    "paywall": "none"
   },
   {
@@ -926,36 +926,14 @@
    "paywall": "none"
   },
   {
-   "id": 43,
-   "url": "https://biographic.com/how-humans-are-helping-golden-jackals-conquer-europe",
-   "title": "How Humans Are Helping Golden Jackals Conquer Europe",
-   "blurb": "Golden jackals are expanding across Europe, partly because people reduce predation pressure from larger carnivores.",
-   "source_name": "bioGraphic",
-   "published_at": "2026-11-19T07:05:00+00:00",
+   "id": 20,
+   "url": "https://www.outdoorlife.com/conservation/pentagon-wants-public-lands-military-base",
+   "title": "The Pentagon Wants Public Lands \u2018Offered Up\u2019 for a New Army Base. Wyoming Is Interested",
+   "blurb": "Wyoming offers state and federal land for a proposed Army base, and the piece explains what building a military base on public land would involve.",
+   "source_name": "Outdoor Life: Public Lands",
+   "published_at": "2026-11-19T23:00:00+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://dv8lw3oy85qzn.cloudfront.net/wp-content/uploads/2026/11/16225506/header-golden-jackals-1024x576.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": true,
-   "topics": [
-    "wildlife",
-    "conservation"
-   ],
-   "format": "news",
-   "paywall": "none"
-  },
-  {
-   "id": 39,
-   "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23558/realty-action-recreation-and-public-purposes-act-classification-and-segregation-of-public-land-for",
-   "title": "Realty Action: Recreation and Public Purposes Act Classification and Segregation of Public Land for Ivins City, Washington County, Utah",
-   "blurb": "BLM finds 80 acres in Washington County, Utah, suitable for lease to Ivins City for a cemetery, public works yard, and recreation park.",
-   "source_name": "Federal Register: Bureau of Land Management",
-   "published_at": "2026-11-19T05:00:00+00:00",
-   "media_type": "article",
-   "thumbnail_url": null,
+   "thumbnail_url": "https://www.outdoorlife.com/wp-content/uploads/2026/11/wyoming-BLM.jpg?quality=85&w=2048",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -964,20 +942,20 @@
    "explore": true,
    "topics": [
     "public-lands",
-    "parks"
+    "policy"
    ],
-   "format": "notice",
+   "format": "news",
    "paywall": "none"
   },
   {
-   "id": 46,
-   "url": "https://e360.yale.edu/digest/best-weather-photography-2026",
-   "title": "The Best Weather Photography of the Year",
-   "blurb": "A gallery of winning entries from the Royal Meteorological Society's annual weather photography competition.",
-   "source_name": "Yale Environment 360",
-   "published_at": "2026-11-17T13:15:00+00:00",
+   "id": 5,
+   "url": "https://www.hcn.org/issues/58-11/sabotaging-squirrels-screams-vs-screens-geek-week-and-fungus-fests",
+   "title": "Sabotaging squirrels, screams vs. screens, Geek Week and Fungus Fests",
+   "blurb": "A regional roundup of miscellaneous local news items, from squirrel mischief to festivals.",
+   "source_name": "High Country News",
+   "published_at": "2026-11-19T08:45:00+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://yale-threesixty.transforms.svdcdn.com/production/Mares-de-niebla_Francisco-Bailon-Rodriguez.jpg?w=1200&q=60&auto=format&fit=max&dm=1794909251&s=fd0d9c4abf723b457efb48f351af6fdc",
+   "thumbnail_url": "https://www.hcn.org/wp-content/uploads/2026/10/heard-58-11_1.jpg",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -987,7 +965,29 @@
    "topics": [
     "culture"
    ],
-   "format": "photo",
+   "format": "news",
+   "paywall": "metered"
+  },
+  {
+   "id": 38,
+   "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23587/realty-action-modified-competitive-sale-of-20-parcels-of-public-land-in-clark-county-nevada",
+   "title": "Realty Action: Modified Competitive Sale of 20 Parcels of Public Land in Clark County, Nevada; Modification of Recreation and Public Purposes Act Classification",
+   "blurb": "BLM plans a competitive sale of 20 public land parcels in the Las Vegas Valley and seeks comment on a classification change.",
+   "source_name": "Federal Register: Bureau of Land Management",
+   "published_at": "2026-11-19T05:00:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://www.federalregister.gov/assets/open_graph_site_banner.png",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": true,
+   "topics": [
+    "public-lands",
+    "policy"
+   ],
+   "format": "notice",
    "paywall": "none"
   },
   {
@@ -1013,14 +1013,14 @@
    "paywall": "none"
   },
   {
-   "id": 28,
-   "url": "https://www.outdooralliance.org/blog/2026/11/16/trip-report-outdoor-alliance-attends-the-oregon-recreation-summit",
-   "title": "Trip Report: Outdoor Alliance Attends the Oregon Recreation Summit",
-   "blurb": "Trip report from the Oregon Recreation Summit on how federal changes affect public lands and how recreation and conservation groups are adapting.",
-   "source_name": "Outdoor Alliance",
-   "published_at": "2026-11-16T19:27:55+00:00",
+   "id": 23,
+   "url": "https://www.outdoorlife.com/conservation/alaska-considers-hunting-closure-ambler-road",
+   "title": "Alaska Considers \u2018Unprecedented\u2019 Closure of Public Land to Hunting, Trapping Along Controversial Ambler Road",
+   "blurb": "Alaska's Board of Game considers closing over 400 square miles along the Ambler Road corridor to hunting and trapping before any construction.",
+   "source_name": "Outdoor Life: Public Lands",
+   "published_at": "2026-11-16T21:38:18+00:00",
    "media_type": "article",
-   "thumbnail_url": "http://static1.squarespace.com/static/54aabb14e4b01142027654ee/t/6b00db141825cf0637fd53c1/1795218196118/48645298146_60622bb409_3k-2.jpg?format=1500w",
+   "thumbnail_url": "https://www.outdoorlife.com/wp-content/uploads/2025/10/road_dust.jpg?quality=85&w=2048",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -1028,10 +1028,33 @@
    "tier": "river",
    "explore": true,
    "topics": [
+    "fishing-hunting",
     "public-lands",
     "policy"
    ],
    "format": "news",
+   "paywall": "none"
+  },
+  {
+   "id": 161,
+   "url": "https://doi.org/10.1016/j.jort.2026.101125",
+   "title": "Adaptive monitoring of recurrent visitor pressure in Himalayan nature-based destinations: A destination-scale carrying-capacity framework",
+   "blurb": "Proposes a framework for repeatedly monitoring visitor pressure and carrying capacity at nature destinations in the Himalayas.",
+   "source_name": "Journal of Outdoor Recreation and Tourism",
+   "published_at": "2026-11-28T10:32:21+00:00",
+   "media_type": "research",
+   "thumbnail_url": null,
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "research",
+   "explore": false,
+   "topics": [
+    "parks",
+    "conservation"
+   ],
+   "format": "research",
    "paywall": "none"
   },
   {
@@ -1080,12 +1103,12 @@
    "paywall": "none"
   },
   {
-   "id": 117,
-   "url": "https://www.perc.org/2026/11/17/from-yellowstone-to-wildlands-a-conversation-on-conservation",
-   "title": "From Yellowstone to Wildlands: A Conversation on Conservation",
-   "blurb": "A podcast conversation between a conservation think tank leader and a former Yellowstone superintendent about protecting wild lands.",
-   "source_name": "PERC",
-   "published_at": "2026-11-17T18:18:43+00:00",
+   "id": 160,
+   "url": "https://doi.org/10.1016/j.jeem.2026.103445",
+   "title": "Modeling Seasonal Recreation Demand with Large Choice Sets: Importance Sampling in the Repeated Nested Logit Framework",
+   "blurb": "A methods paper on modeling seasonal demand for outdoor recreation when people choose among many possible sites.",
+   "source_name": "JEEM",
+   "published_at": "2026-11-18T16:06:57+00:00",
    "media_type": "research",
    "thumbnail_url": null,
    "embed_url": null,
@@ -1095,317 +1118,468 @@
    "tier": "research",
    "explore": false,
    "topics": [
-    "parks",
-    "conservation"
+    "parks"
    ],
-   "format": "audio",
+   "format": "research",
    "paywall": "none"
   }
  ],
  "sources": [
   {
-   "name": "Yale Environment 360",
-   "site_url": "https://e360.yale.edu"
-  },
-  {
-   "name": "Undark",
-   "site_url": "https://undark.org"
-  },
-  {
-   "name": "Patagonia Stories",
-   "site_url": "https://www.patagonia.com/stories/"
-  },
-  {
-   "name": "The Bitter Southerner",
-   "site_url": "https://bittersoutherner.com"
-  },
-  {
-   "name": "Longreads",
-   "site_url": "https://longreads.com"
-  },
-  {
-   "name": "Adventure Journal",
-   "site_url": "https://www.adventure-journal.com"
-  },
-  {
-   "name": "Mountain Gazette",
-   "site_url": "https://mountaingazette.com"
-  },
-  {
-   "name": "Outside",
-   "site_url": "https://www.outsideonline.com"
-  },
-  {
-   "name": "Semi-Rad",
-   "site_url": "https://semi-rad.com"
-  },
-  {
-   "name": "The Radavist",
-   "site_url": "https://theradavist.com"
-  },
-  {
-   "name": "Bikepacking.com",
-   "site_url": "https://bikepacking.com"
-  },
-  {
-   "name": "Backcountry Magazine",
-   "site_url": "https://backcountrymagazine.com"
-  },
-  {
-   "name": "Climbing",
-   "site_url": "https://www.climbing.com"
-  },
-  {
-   "name": "Paddling Magazine",
-   "site_url": "https://paddlingmag.com"
-  },
-  {
-   "name": "Outside/In",
-   "site_url": "https://outsideinradio.org"
-  },
-  {
-   "name": "The Dirtbag Diaries",
-   "site_url": "https://dirtbagdiaries.com"
-  },
-  {
-   "name": "Threshold",
-   "site_url": "https://www.thresholdpodcast.org"
-  },
-  {
-   "name": "The Modern West",
-   "site_url": "https://www.wyomingpublicmedia.org/podcast/the-modern-west"
-  },
-  {
-   "name": "HumaNature",
-   "site_url": "https://www.wyomingpublicmedia.org/podcast/humanature"
-  },
-  {
-   "name": "The Wild with Chris Morgan",
-   "site_url": "https://www.kuow.org/podcasts/thewild"
-  },
-  {
-   "name": "Living on Earth",
-   "site_url": "https://www.loe.org"
-  },
-  {
-   "name": "The River Radius",
-   "site_url": "https://www.theriverradius.com"
-  },
-  {
-   "name": "Outdoor Minimalist",
-   "site_url": "https://www.theoutdoorminimalist.com"
-  },
-  {
-   "name": "Resources Radio (RFF)",
-   "site_url": "https://www.resources.org/resources-radio/"
-  },
-  {
-   "name": "Mountain & Prairie",
-   "site_url": "https://mountainandprairie.com"
-  },
-  {
-   "name": "Outside Podcast",
-   "site_url": "https://www.outsideonline.com/podcast/"
-  },
-  {
-   "name": "Planet Money",
-   "site_url": "https://www.npr.org/podcasts/510289/planet-money"
-  },
-  {
-   "name": "The Indicator",
-   "site_url": "https://www.npr.org/podcasts/510325/the-indicator-from-planet-money"
-  },
-  {
-   "name": "Radiolab",
-   "site_url": "https://radiolab.org"
-  },
-  {
-   "name": "99% Invisible",
-   "site_url": "https://99percentinvisible.org"
-  },
-  {
-   "name": "Short Wave",
-   "site_url": "https://www.npr.org/podcasts/510351/short-wave"
-  },
-  {
-   "name": "Science Vs",
-   "site_url": "https://gimletmedia.com/shows/science-vs"
-  },
-  {
-   "name": "Freakonomics Radio",
-   "site_url": "https://freakonomics.com"
-  },
-  {
-   "name": "Vimeo Staff Picks",
-   "site_url": "https://vimeo.com/channels/staffpicks"
-  },
-  {
-   "name": "Patagonia (YouTube)",
-   "site_url": "https://www.youtube.com/@patagonia"
-  },
-  {
-   "name": "Teton Gravity Research (YouTube)",
-   "site_url": "https://www.youtube.com/@TetonGravityResearch"
-  },
-  {
-   "name": "The North Face (YouTube)",
-   "site_url": "https://www.youtube.com/@thenorthface"
-  },
-  {
-   "name": "Banff Centre Mountain Film Festival",
-   "site_url": "https://www.banffcentre.ca/film-fest"
-  },
-  {
-   "name": "Mountainfilm",
-   "site_url": "https://www.mountainfilm.org"
-  },
-  {
-   "name": "5Point Film",
-   "site_url": "https://5pointfilm.org"
-  },
-  {
-   "name": "Reel Rock",
-   "site_url": "https://reelrock.com"
-  },
-  {
-   "name": "JEEM",
-   "site_url": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management"
-  },
-  {
-   "name": "JAERE",
-   "site_url": "https://www.journals.uchicago.edu/toc/jaere/current"
-  },
-  {
-   "name": "Land Economics",
-   "site_url": "https://le.uwpress.org"
-  },
-  {
-   "name": "Journal of Outdoor Recreation and Tourism",
-   "site_url": "https://www.sciencedirect.com/journal/journal-of-outdoor-recreation-and-tourism"
-  },
-  {
-   "name": "NBER Environment and Energy",
-   "site_url": "https://www.nber.org/programs-projects/programs-working-groups/environment-and-energy-economics"
-  },
-  {
-   "name": "Resources for the Future",
-   "site_url": "https://www.rff.org"
-  },
-  {
-   "name": "Resources Magazine (RFF)",
-   "site_url": "https://www.resources.org"
-  },
-  {
-   "name": "PERC",
-   "site_url": "https://www.perc.org"
-  },
-  {
-   "name": "Headwaters Economics",
-   "site_url": "https://headwaterseconomics.org"
-  },
-  {
-   "name": "RePEc NEP: Environmental Economics",
-   "site_url": "https://nep.repec.org/nep-env.html"
-  },
-  {
-   "name": "RePEc NEP: Tourism Economics",
-   "site_url": "https://nep.repec.org/nep-tur.html"
-  },
-  {
-   "name": "RePEc NEP: Resource Economics",
-   "site_url": "https://nep.repec.org/nep-res.html"
-  },
-  {
-   "name": "RePEc NEP: Urban and Real Estate Economics",
-   "site_url": "https://nep.repec.org/nep-ure.html"
-  },
-  {
    "name": "RE:PUBLIC",
-   "site_url": null
+   "site_url": null,
+   "category": "news",
+   "paywall": "none"
   },
   {
    "name": "High Country News",
-   "site_url": "https://www.hcn.org"
+   "site_url": "https://www.hcn.org",
+   "category": "news",
+   "paywall": "metered"
   },
   {
    "name": "The Outsider (Colorado Sun)",
-   "site_url": "https://coloradosun.com/category/outdoors/"
+   "site_url": "https://coloradosun.com/category/outdoors/",
+   "category": "news",
+   "paywall": "none"
   },
   {
    "name": "Our Public Lands & Waters",
-   "site_url": "https://ourpubliclandsandwaters.substack.com"
+   "site_url": "https://ourpubliclandsandwaters.substack.com",
+   "category": "news",
+   "paywall": "none"
   },
   {
    "name": "Outside Forces",
-   "site_url": "https://outsideforces.substack.com"
+   "site_url": "https://outsideforces.substack.com",
+   "category": "news",
+   "paywall": "metered"
   },
   {
    "name": "WyoFile",
-   "site_url": "https://wyofile.com"
+   "site_url": "https://wyofile.com",
+   "category": "news",
+   "paywall": "none"
   },
   {
    "name": "Outdoor Life: Public Lands",
-   "site_url": "https://www.outdoorlife.com/category/public-lands-and-waters/"
+   "site_url": "https://www.outdoorlife.com/category/public-lands-and-waters/",
+   "category": "news",
+   "paywall": "none"
   },
   {
    "name": "Backcountry Hunters & Anglers",
-   "site_url": "https://www.backcountryhunters.org/media"
+   "site_url": "https://www.backcountryhunters.org/media",
+   "category": "news",
+   "paywall": "none"
   },
   {
    "name": "Protect Our Winters",
-   "site_url": "https://protectourwinters.org"
+   "site_url": "https://protectourwinters.org",
+   "category": "news",
+   "paywall": "none"
   },
   {
    "name": "Outdoor Alliance",
-   "site_url": "https://www.outdooralliance.org/blog"
+   "site_url": "https://www.outdooralliance.org/blog",
+   "category": "news",
+   "paywall": "none"
   },
   {
    "name": "Public Domain",
-   "site_url": "https://www.publicdomain.media"
+   "site_url": "https://www.publicdomain.media",
+   "category": "news",
+   "paywall": "metered"
   },
   {
    "name": "Mountain Journal",
-   "site_url": "https://mountainjournal.org"
+   "site_url": "https://mountainjournal.org",
+   "category": "news",
+   "paywall": "none"
   },
   {
    "name": "Blue Ridge Outdoors",
-   "site_url": "https://www.blueridgeoutdoors.com"
+   "site_url": "https://www.blueridgeoutdoors.com",
+   "category": "news",
+   "paywall": "none"
   },
   {
    "name": "Federal Register: National Park Service",
-   "site_url": "https://www.federalregister.gov/agencies/national-park-service"
+   "site_url": "https://www.federalregister.gov/agencies/national-park-service",
+   "category": "news",
+   "paywall": "none"
   },
   {
    "name": "Federal Register: Bureau of Land Management",
-   "site_url": "https://www.federalregister.gov/agencies/land-management-bureau"
+   "site_url": "https://www.federalregister.gov/agencies/land-management-bureau",
+   "category": "news",
+   "paywall": "none"
   },
   {
    "name": "Federal Register: Forest Service",
-   "site_url": "https://www.federalregister.gov/agencies/forest-service"
+   "site_url": "https://www.federalregister.gov/agencies/forest-service",
+   "category": "news",
+   "paywall": "none"
   },
   {
    "name": "bioGraphic",
-   "site_url": "https://www.biographic.com"
+   "site_url": "https://www.biographic.com",
+   "category": "culture",
+   "paywall": "none"
   },
   {
    "name": "Sierra",
-   "site_url": "https://www.sierraclub.org/sierra"
+   "site_url": "https://www.sierraclub.org/sierra",
+   "category": "culture",
+   "paywall": "none"
   },
   {
    "name": "Emergence Magazine",
-   "site_url": "https://emergencemagazine.org"
+   "site_url": "https://emergencemagazine.org",
+   "category": "culture",
+   "paywall": "none"
   },
   {
    "name": "Atmos",
-   "site_url": "https://atmos.earth"
+   "site_url": "https://atmos.earth",
+   "category": "culture",
+   "paywall": "none"
   },
   {
    "name": "Orion",
-   "site_url": "https://orionmagazine.org"
+   "site_url": "https://orionmagazine.org",
+   "category": "culture",
+   "paywall": "none"
   },
   {
    "name": "Terrain.org",
-   "site_url": "https://www.terrain.org"
+   "site_url": "https://www.terrain.org",
+   "category": "culture",
+   "paywall": "none"
+  },
+  {
+   "name": "Yale Environment 360",
+   "site_url": "https://e360.yale.edu",
+   "category": "culture",
+   "paywall": "none"
+  },
+  {
+   "name": "Undark",
+   "site_url": "https://undark.org",
+   "category": "culture",
+   "paywall": "none"
+  },
+  {
+   "name": "Patagonia Stories",
+   "site_url": "https://www.patagonia.com/stories/",
+   "category": "culture",
+   "paywall": "none"
+  },
+  {
+   "name": "The Bitter Southerner",
+   "site_url": "https://bittersoutherner.com",
+   "category": "culture",
+   "paywall": "none"
+  },
+  {
+   "name": "Longreads",
+   "site_url": "https://longreads.com",
+   "category": "culture",
+   "paywall": "none"
+  },
+  {
+   "name": "Adventure Journal",
+   "site_url": "https://www.adventure-journal.com",
+   "category": "culture",
+   "paywall": "metered"
+  },
+  {
+   "name": "Mountain Gazette",
+   "site_url": "https://mountaingazette.com",
+   "category": "culture",
+   "paywall": "hard"
+  },
+  {
+   "name": "Outside",
+   "site_url": "https://www.outsideonline.com",
+   "category": "culture",
+   "paywall": "metered"
+  },
+  {
+   "name": "Semi-Rad",
+   "site_url": "https://semi-rad.com",
+   "category": "culture",
+   "paywall": "none"
+  },
+  {
+   "name": "The Radavist",
+   "site_url": "https://theradavist.com",
+   "category": "culture",
+   "paywall": "none"
+  },
+  {
+   "name": "Bikepacking.com",
+   "site_url": "https://bikepacking.com",
+   "category": "culture",
+   "paywall": "none"
+  },
+  {
+   "name": "Backcountry Magazine",
+   "site_url": "https://backcountrymagazine.com",
+   "category": "culture",
+   "paywall": "none"
+  },
+  {
+   "name": "Climbing",
+   "site_url": "https://www.climbing.com",
+   "category": "culture",
+   "paywall": "metered"
+  },
+  {
+   "name": "Paddling Magazine",
+   "site_url": "https://paddlingmag.com",
+   "category": "culture",
+   "paywall": "none"
+  },
+  {
+   "name": "Outside/In",
+   "site_url": "https://outsideinradio.org",
+   "category": "audio",
+   "paywall": "none"
+  },
+  {
+   "name": "The Dirtbag Diaries",
+   "site_url": "https://dirtbagdiaries.com",
+   "category": "audio",
+   "paywall": "none"
+  },
+  {
+   "name": "Threshold",
+   "site_url": "https://www.thresholdpodcast.org",
+   "category": "audio",
+   "paywall": "none"
+  },
+  {
+   "name": "The Modern West",
+   "site_url": "https://www.wyomingpublicmedia.org/podcast/the-modern-west",
+   "category": "audio",
+   "paywall": "none"
+  },
+  {
+   "name": "HumaNature",
+   "site_url": "https://www.wyomingpublicmedia.org/podcast/humanature",
+   "category": "audio",
+   "paywall": "none"
+  },
+  {
+   "name": "The Wild with Chris Morgan",
+   "site_url": "https://www.kuow.org/podcasts/thewild",
+   "category": "audio",
+   "paywall": "none"
+  },
+  {
+   "name": "Living on Earth",
+   "site_url": "https://www.loe.org",
+   "category": "audio",
+   "paywall": "none"
+  },
+  {
+   "name": "The River Radius",
+   "site_url": "https://www.theriverradius.com",
+   "category": "audio",
+   "paywall": "none"
+  },
+  {
+   "name": "Outdoor Minimalist",
+   "site_url": "https://www.theoutdoorminimalist.com",
+   "category": "audio",
+   "paywall": "none"
+  },
+  {
+   "name": "Resources Radio (RFF)",
+   "site_url": "https://www.resources.org/resources-radio/",
+   "category": "audio",
+   "paywall": "none"
+  },
+  {
+   "name": "Mountain & Prairie",
+   "site_url": "https://mountainandprairie.com",
+   "category": "audio",
+   "paywall": "none"
+  },
+  {
+   "name": "Outside Podcast",
+   "site_url": "https://www.outsideonline.com/podcast/",
+   "category": "audio",
+   "paywall": "none"
+  },
+  {
+   "name": "Planet Money",
+   "site_url": "https://www.npr.org/podcasts/510289/planet-money",
+   "category": "audio",
+   "paywall": "none"
+  },
+  {
+   "name": "The Indicator",
+   "site_url": "https://www.npr.org/podcasts/510325/the-indicator-from-planet-money",
+   "category": "audio",
+   "paywall": "none"
+  },
+  {
+   "name": "Radiolab",
+   "site_url": "https://radiolab.org",
+   "category": "audio",
+   "paywall": "none"
+  },
+  {
+   "name": "99% Invisible",
+   "site_url": "https://99percentinvisible.org",
+   "category": "audio",
+   "paywall": "none"
+  },
+  {
+   "name": "Short Wave",
+   "site_url": "https://www.npr.org/podcasts/510351/short-wave",
+   "category": "audio",
+   "paywall": "none"
+  },
+  {
+   "name": "Science Vs",
+   "site_url": "https://gimletmedia.com/shows/science-vs",
+   "category": "audio",
+   "paywall": "none"
+  },
+  {
+   "name": "Freakonomics Radio",
+   "site_url": "https://freakonomics.com",
+   "category": "audio",
+   "paywall": "none"
+  },
+  {
+   "name": "Vimeo Staff Picks",
+   "site_url": "https://vimeo.com/channels/staffpicks",
+   "category": "film",
+   "paywall": "none"
+  },
+  {
+   "name": "Patagonia (YouTube)",
+   "site_url": "https://www.youtube.com/@patagonia",
+   "category": "film",
+   "paywall": "none"
+  },
+  {
+   "name": "Teton Gravity Research (YouTube)",
+   "site_url": "https://www.youtube.com/@TetonGravityResearch",
+   "category": "film",
+   "paywall": "none"
+  },
+  {
+   "name": "The North Face (YouTube)",
+   "site_url": "https://www.youtube.com/@thenorthface",
+   "category": "film",
+   "paywall": "none"
+  },
+  {
+   "name": "Banff Centre Mountain Film Festival",
+   "site_url": "https://www.banffcentre.ca/film-fest",
+   "category": "film",
+   "paywall": "none"
+  },
+  {
+   "name": "Mountainfilm",
+   "site_url": "https://www.mountainfilm.org",
+   "category": "film",
+   "paywall": "none"
+  },
+  {
+   "name": "5Point Film",
+   "site_url": "https://5pointfilm.org",
+   "category": "film",
+   "paywall": "none"
+  },
+  {
+   "name": "Reel Rock",
+   "site_url": "https://reelrock.com",
+   "category": "film",
+   "paywall": "hard"
+  },
+  {
+   "name": "JEEM",
+   "site_url": "https://www.sciencedirect.com/journal/journal-of-environmental-economics-and-management",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "JAERE",
+   "site_url": "https://www.journals.uchicago.edu/toc/jaere/current",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "Land Economics",
+   "site_url": "https://le.uwpress.org",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "Journal of Outdoor Recreation and Tourism",
+   "site_url": "https://www.sciencedirect.com/journal/journal-of-outdoor-recreation-and-tourism",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "NBER Environment and Energy",
+   "site_url": "https://www.nber.org/programs-projects/programs-working-groups/environment-and-energy-economics",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "Resources for the Future",
+   "site_url": "https://www.rff.org",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "Resources Magazine (RFF)",
+   "site_url": "https://www.resources.org",
+   "category": "news",
+   "paywall": "none"
+  },
+  {
+   "name": "PERC",
+   "site_url": "https://www.perc.org",
+   "category": "news",
+   "paywall": "none"
+  },
+  {
+   "name": "Headwaters Economics",
+   "site_url": "https://headwaterseconomics.org",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "RePEc NEP: Environmental Economics",
+   "site_url": "https://nep.repec.org/nep-env.html",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "RePEc NEP: Tourism Economics",
+   "site_url": "https://nep.repec.org/nep-tur.html",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "RePEc NEP: Resource Economics",
+   "site_url": "https://nep.repec.org/nep-res.html",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "RePEc NEP: Urban and Real Estate Economics",
+   "site_url": "https://nep.repec.org/nep-ure.html",
+   "category": "research",
+   "paywall": "none"
   }
  ]
 }

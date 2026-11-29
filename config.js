@@ -6,6 +6,19 @@ window.OO_CONFIG = {
   supabaseAnonKey: "sb_publishable_AHRPvJJE9lzi7c9q9nVJgg_dikZQinv",
   // Play YouTube and Vimeo items inside the block. When false, play links open the publisher page.
   inlineEmbeds: true,
+  // One of these shows under the wordmark, chosen at random on each load. Edit freely.
+  taglines: [
+    "outdoor information and inspiration",
+    "just a bunch of outdoor information and inspiration",
+    "an outdoor listicle",
+    "bringing the outside inside",
+    "outside the internet",
+    "the great outdoors, indoors",
+    "a field guide to the web",
+    "an online trailhead",
+    "open access internet",
+    "the web's wide world"
+  ],
   // Blocks shown before the [older] link, not counting the lead.
   firstPage: 14,
   pageStep: 12
