@@ -6,7 +6,7 @@
   var cfg = window.OO_CONFIG || {};
   var grid = document.getElementById('grid');
   var moreBtn = document.getElementById('more');
-  var state = { items: [], research: [], researchAll: [], filter: 'all', shown: cfg.firstPage || 14, votes: {}, db: null, sample: false };
+  var state = { items: [], research: [], researchAll: [], filter: 'all', shown: cfg.firstPage || 14, votes: {}, clicks: {}, db: null, sample: false };
 
   var ADVENTURE = ['snow', 'climbing', 'cycling', 'paddling', 'hiking', 'running', 'fishing-hunting', 'surf'];
   var CONSERVATION = ['public-lands', 'conservation', 'wildlife', 'water', 'climate', 'wildfire', 'parks', 'policy'];
@@ -135,7 +135,9 @@
   function metaRow(item) {
     var row = el('div', 'meta');
     var wall = item.paywall === 'hard' ? ' · paywall' : item.paywall === 'metered' ? ' · metered' : '';
-    row.appendChild(el('span', null, (item.source_name || '').toLowerCase() + ' · ' + age(item.published_at) + wall));
+    // The click count is loaded only for the curator. Readers never see it.
+    var opened = state.clicks[item.id] ? ' · ' + state.clicks[item.id] + (state.clicks[item.id] === 1 ? ' click' : ' clicks') : '';
+    row.appendChild(el('span', null, (item.source_name || '').toLowerCase() + ' · ' + age(item.published_at) + wall + opened));
     var votes = el('div', 'votes');
     [[1, '↑', 'Upvote'], [-1, '↓', 'Downvote']].forEach(function (v) {
       var b = el('button', 'vote', v[1]);
@@ -202,6 +204,7 @@
     node.appendChild(el('h2', null, '> new research'));
     items.forEach(function (item) {
       var a = link(item.url, item.title);
+      a.dataset.clickId = item.id;
       a.appendChild(el('small', null, (item.source_name || '').toLowerCase() + ' · ' + age(item.published_at)));
       node.appendChild(a);
     });
@@ -323,6 +326,28 @@
     });
   }
 
+  // ---------- click counts ----------
+  // One record per story per visit: the story and the time, nothing about the reader.
+  // The curator's own clicks are not counted. Counts show which stories readers open.
+  var counted = {};
+  grid.addEventListener('click', function (e) {
+    var target = e.target.closest ? e.target.closest('a[href], button.play') : null;
+    if (!target || !cfg.supabaseUrl || !cfg.supabaseAnonKey || state.sample) return;
+    if (document.body.classList.contains('signed-in')) return;
+    var holder = target.closest('[data-click-id]') || target.closest('[data-id]');
+    var id = holder ? Number(holder.dataset.clickId || holder.dataset.id) : 0;
+    if (!id || counted[id]) return;
+    counted[id] = true;
+    try {
+      fetch(cfg.supabaseUrl + '/rest/v1/clicks', {
+        method: 'POST', keepalive: true,
+        headers: { apikey: cfg.supabaseAnonKey, Authorization: 'Bearer ' + cfg.supabaseAnonKey,
+                   'Content-Type': 'application/json', Prefer: 'return=minimal' },
+        body: JSON.stringify({ item_id: id })
+      }).catch(function () {});
+    } catch (err) { /* a failed count never blocks the link */ }
+  });
+
   moreBtn.addEventListener('click', function () { state.shown += cfg.pageStep || 12; render(); });
 
   // ---------- sign-in and votes (Supabase) ----------
@@ -430,6 +455,12 @@
               if (votes.error) return;
               state.votes = {};
               votes.data.forEach(function (v) { state.votes[v.item_id] = v.value; });
+              render();
+            });
+            state.db.rpc('click_counts', { days: 14 }).then(function (counts) {
+              if (counts.error) return;
+              state.clicks = {};
+              counts.data.forEach(function (c) { state.clicks[c.item_id] = c.clicks; });
               render();
             });
           });
