@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Outside Option</title>
+<meta name="description" content="Outdoor information and inspiration. A daily front page of links to original publishers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;1,400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+  <header class="masthead">
+    <div class="masthead-row">
+      <div class="masthead-name">
+        <a class="wordmark" href="./">the outside option</a>
+        <span class="mono muted">outdoor information and inspiration</span>
+      </div>
+      <span class="mono muted" id="built"></span>
+    </div>
+    <nav class="filters mono" id="filters" aria-label="Topics"></nav>
+  </header>
+
+  <p class="mono notice" id="notice" hidden></p>
+  <main class="grid" id="grid" aria-live="polite"></main>
+  <button class="mono more" id="more" hidden>[older]</button>
+
+  <footer class="footer mono muted">
+    <span>every item links to the original publisher. nothing is republished here.</span>
+    <span class="footer-links">
+      <button class="linklike" id="archive-toggle" aria-expanded="false" hidden>[archive]</button>
+      <button class="linklike" id="sources-toggle" aria-expanded="false">[sources]</button>
+      <button class="linklike" id="auth-toggle" hidden>[sign in]</button>
+    </span>
+    <form class="signin" id="signin" hidden>
+      <label for="email">email for a sign-in link</label>
+      <input id="email" type="email" autocomplete="email" required>
+      <button class="linklike" type="submit">[send]</button>
+      <span id="signin-status" role="status"></span>
+    </form>
+    <p class="sources" id="archive" hidden></p>
+    <p class="sources" id="sources" hidden></p>
+  </footer>
+</div>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
