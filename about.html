@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About | The Outside Option</title>
+<meta name="description" content="Outdoor information and inspiration. A daily front page of links to original publishers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;1,400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page plain-page">
+  <header class="masthead">
+    <div class="masthead-name">
+      <a class="wordmark" href="./">the outside option</a>
+      <span class="mono muted"><a href="./">[back to the front page]</a></span>
+    </div>
+  </header>
+  <main class="about">
+    <h1>About</h1>
+    <!-- Placeholder text. Rewrite before sharing the page. -->
+    <p>The Outside Option is a daily front page for outdoor culture. It lists new writing, films, podcasts, and research on adventure sports, public lands, conservation, and the towns nearby.</p>
+    <p>I am Casey Wichman, an environmental economist at Georgia Tech. I wanted one place to read about the outdoors and could not find one. I built this page for myself and then left the door open.</p>
+    <p>A program reads more than 100 sources each morning and ranks what is new. I add some links by hand. Every link points to the original publisher. The page carries no advertising.</p>
+    <p>The name is a term from economics. An outside option is what a person gets by walking away from the table.</p>
+
+    <h2 id="suggestion-box">&gt; suggestion box</h2>
+    <p>Suggest a source, report a broken link, or say what is missing.</p>
+    <form class="suggest" id="suggest">
+      <label for="message" class="mono muted">message</label>
+      <textarea id="message" rows="5" maxlength="2000" required></textarea>
+      <label for="reply-to" class="mono muted">email, for a reply (optional)</label>
+      <input id="reply-to" type="email" autocomplete="email" maxlength="200">
+      <!-- Left empty by people. A filled value marks an automated submission, which is dropped. -->
+      <input id="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" class="trap">
+      <span>
+        <button class="linklike mono" type="submit">[send]</button>
+        <span class="mono muted" id="suggest-status" role="status"></span>
+      </span>
+    </form>
+  </main>
+</div>
+<script src="config.js"></script>
+<script>
+// Suggestion box. A message is added to the `suggestions` table in Supabase.
+// Visitors can add a row and cannot read any. Only the curator reads them.
+(function () {
+  var cfg = window.OO_CONFIG || {};
+  var form = document.getElementById('suggest');
+  var status = document.getElementById('suggest-status');
+  if (!cfg.supabaseUrl || !cfg.supabaseAnonKey) { form.hidden = true; return; }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var message = document.getElementById('message').value.trim();
+    var email = document.getElementById('reply-to').value.trim();
+    if (document.getElementById('website').value) { status.textContent = 'sent. thanks.'; form.reset(); return; }
+    if (message.length < 3) { status.textContent = 'the message is empty.'; return; }
+    status.textContent = 'sending...';
+    fetch(cfg.supabaseUrl + '/rest/v1/suggestions', {
+      method: 'POST',
+      headers: { apikey: cfg.supabaseAnonKey, Authorization: 'Bearer ' + cfg.supabaseAnonKey,
+                 'Content-Type': 'application/json', Prefer: 'return=minimal' },
+      body: JSON.stringify({ message: message, email: email || null })
+    }).then(function (r) {
+      if (!r.ok) throw new Error(r.status);
+      status.textContent = 'sent. thanks.';
+      form.reset();
+    }).catch(function () { status.textContent = 'not sent. try again later.'; });
+  });
+})();
+</script>
+</body>
+</html>

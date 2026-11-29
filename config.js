@@ -22,6 +22,6 @@ window.OO_CONFIG = {
     "the digital environment"
   ],
   // Blocks shown before the [older] link, not counting the lead.
-  firstPage: 14,
+  firstPage: 24,
   pageStep: 12
 };

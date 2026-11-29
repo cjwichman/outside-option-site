@@ -178,12 +178,21 @@ a:hover { color: var(--accent); }
 .empty { grid-column: 1 / -1; padding: 48px 0; text-align: center; }
 
 .footer { border-top: 1px solid var(--rule); padding-top: 12px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 16px; }
-.footer-links { display: flex; gap: 16px; }
+.footer-links { display: flex; flex-wrap: wrap; gap: 0 16px; }
 .signin { flex-basis: 100%; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
 .signin input { font: inherit; color: var(--ink); background: transparent; border: 1px solid var(--rule); border-radius: 6px; padding: 10px 12px; min-width: 240px; }
 a.linklike { display: inline-flex; align-items: center; min-height: 44px; }
 
-/* Sources and archive pages. */
+/* About page and its suggestion box. */
+.about h1 { margin-bottom: 12px; }
+.about p + p { margin-top: 14px; }
+.suggest { display: flex; flex-direction: column; gap: 6px; margin-top: 14px; }
+.suggest textarea, .suggest input { font: 15px/1.5 var(--sans); color: var(--ink); background: transparent;
+  border: 1px solid var(--rule); border-radius: 6px; padding: 10px 12px; width: 100%; }
+.suggest label { margin-top: 8px; }
+.suggest .trap { position: absolute; left: -9999px; width: 1px; height: 1px; }
+
+/* Sources, archive, and about pages. */
 .plain-page { max-width: 760px; }
 .plain-page h1 { margin: 0; font: 500 24px/1.2 var(--sans); }
 .plain-page h2 { margin: 28px 0 6px; font: 500 13px var(--mono); color: var(--accent); }

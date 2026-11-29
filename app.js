@@ -372,7 +372,10 @@
       var toggle = document.getElementById('auth-toggle');
       var form = document.getElementById('signin');
       var status = document.getElementById('signin-status');
-      toggle.hidden = false;
+      // The sign-in link is for the curator. It shows only at the address ending in #signin,
+      // and as [sign out] after sign-in.
+      var asked = location.hash === '#signin';
+      toggle.hidden = !asked;
       toggle.addEventListener('click', function () {
         if (document.body.classList.contains('signed-in')) state.db.auth.signOut();
         else form.hidden = !form.hidden;
@@ -387,6 +390,7 @@
       });
       state.db.auth.onAuthStateChange(function (event, session) {
         setSignedIn(!!session);
+        toggle.hidden = !session && !asked;
         if (!session) { state.votes = {}; render(); return; }
         state.db.from('votes').select('item_id,value').then(function (res) {
           if (res.error) return;

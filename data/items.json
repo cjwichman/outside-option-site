@@ -1,17 +1,17 @@
 {
- "built_at": "2026-11-29T16:11:32.661603+00:00",
+ "built_at": "2026-11-29T17:09:23.698131+00:00",
  "sample": false,
  "items": [
   {
-   "id": 56,
-   "url": "https://semi-rad.com/2026/11/friday-inspiration-564",
-   "title": "Friday Inspiration 564",
-   "blurb": "A link roundup mixing a new book by an endurance athlete with unrelated pop culture items.",
+   "id": 96,
+   "url": "https://www.climbing.com/community/daryl-miller",
+   "title": "Daryl Miller Was a \u201cStraight Shooter\u201d on Denali and a Mentor to Climbers in Talkeetna",
+   "blurb": "An obituary for a Talkeetna climber remembered as a direct mentor to younger climbers on Denali.",
    "summary": null,
-   "source_name": "Semi-Rad",
-   "published_at": "2026-11-27T12:00:28+00:00",
+   "source_name": "Climbing",
+   "published_at": "2026-11-29T05:35:56+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://i0.wp.com/semi-rad.com/wp-content/uploads/2026/11/thumbnail-from-Skip-navigation-Search-or-ask-a-question-Create-Avatar-image-How-to-Live-on-Earth-Feature-Documentary-Presented-by-Benedict-Cumberbatch.jpg?fit=1500%2C844&ssl=1",
+   "thumbnail_url": "https://cdn.climbing.com/wp-content/uploads/2026/11/Daryl-Miller.jpg",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -19,102 +19,11 @@
    "tier": "lead",
    "explore": false,
    "topics": [
-    "culture"
-   ],
-   "format": "essay",
-   "paywall": "none"
-  },
-  {
-   "id": 17,
-   "url": "https://wyofile.com/elite-female-athletes-forged-on-the-anvil-of-the-teton-mountains",
-   "title": "Elite female athletes forged on the anvil of the Teton Mountains",
-   "blurb": "A Jackson Hole museum exhibit of black-and-white prints honoring female athletes, with a December talk to follow.",
-   "summary": null,
-   "source_name": "WyoFile",
-   "published_at": "2026-11-27T11:25:00+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://wyofile.com/wp-content/uploads/Cullinane-negs.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "featured",
-   "explore": false,
-   "topics": [
-    "culture",
+    "climbing",
     "mountain-towns"
    ],
-   "format": "notice",
-   "paywall": "none"
-  },
-  {
-   "id": 123,
-   "url": "https://atmos.earth/ecological-wisdom/a-thousand-trunks-one-root-on-clonal-aspens-and-conformity",
-   "title": "A Thousand Trunks, One Root: On Clonal Aspens and Conformity | Atmos",
-   "blurb": "An essay on clonal aspen groves, using them to ask what counts as one individual tree.",
-   "summary": null,
-   "source_name": "Atmos",
-   "published_at": "2026-11-27T09:00:36+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://atmos.earth/wp-content/uploads/2026/11/among-the-golden-aspens-xuebing-du_hor-1280x719.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "featured",
-   "explore": false,
-   "topics": [
-    "wildlife",
-    "culture"
-   ],
-   "format": "essay",
-   "paywall": "none"
-  },
-  {
-   "id": 97,
-   "url": "https://www.climbing.com/culture-climbing/9-moments-and-pioneers-from-the-evolution-of-yosemite-in-photos",
-   "title": "9 Moments and Pioneers From the Evolution of Yosemite, in Photos",
-   "blurb": "A photo set tracing early climbing milestones and equipment in Yosemite over several decades.",
-   "summary": null,
-   "source_name": "Climbing",
-   "published_at": "2026-11-27T15:45:14+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://cdn.climbing.com/wp-content/uploads/2014/09/dave-d-on-seperate-reailty2_gn-web-copy-e1795797882314.jpeg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "featured",
-   "explore": false,
-   "topics": [
-    "climbing",
-    "parks"
-   ],
-   "format": "photo",
+   "format": "news",
    "paywall": "metered"
-  },
-  {
-   "id": 110,
-   "url": "https://www.npr.org/2026/11/27/nx-s1-6048521/how-a-record-el-nino-is-hitting-your-wallet",
-   "title": "How a record El Ni\u00f1o is hitting your wallet",
-   "blurb": "An episode on how a strong El Ni\u00f1o is hurting Peru's anchovy fishery and raising costs worldwide.",
-   "summary": null,
-   "source_name": "The Indicator",
-   "published_at": "2026-11-27T08:00:00+00:00",
-   "media_type": "audio",
-   "thumbnail_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3377x1900+0+0/resize/1280/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff8%2F01%2F5cb044d14199be3bc8f37c986584%2Fb533f1db-60c2-4b5b-b3b8-064bf9396cd4.jpg",
-   "embed_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/56259755-0133-4d54-9752-66b9f8d2f49e/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=56259755-0133-4d54-9752-66b9f8d2f49e&feed=IFy3imsg&t=podcast&e=nx-s1-6048521&p=510325&d=605&size=9688777",
-   "duration_min": 10,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "featured",
-   "explore": false,
-   "topics": [
-    "climate",
-    "water"
-   ],
-   "format": "audio",
-   "paywall": "none"
   },
   {
    "id": 51,
@@ -160,6 +69,98 @@
     "culture"
    ],
    "format": "opinion",
+   "paywall": "none"
+  },
+  {
+   "id": 52,
+   "url": "https://www.outsideonline.com/adventure-travel/destinations/norway-northern-lights-trains",
+   "title": "The Real Northern Lights Train in Norway Is Better Than the Fake AI-Generated One",
+   "blurb": "Compares a real Norwegian northern lights train ride with viral AI-generated videos that misrepresented it, describing the actual Arctic night experience.",
+   "summary": null,
+   "source_name": "Outside",
+   "published_at": "2026-11-28T10:05:07+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://cdn.outsideonline.com/wp-content/uploads/2026/11/CROP-Northern-Lights-Train-at-Katterat-Station-photo-Michael-Ulriksen.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "featured",
+   "explore": false,
+   "topics": [
+    "mountain-towns",
+    "culture"
+   ],
+   "format": "news",
+   "paywall": "metered"
+  },
+  {
+   "id": 165,
+   "url": "https://www.powder.com/news/pre-season-training-skiing-op-ed",
+   "title": "Is Training Before Ski Season Worth It, or Have We Lost the Plot?",
+   "blurb": "A look at whether strength training before the ski season is useful, and when extra preparation stops helping.",
+   "summary": null,
+   "source_name": "Powder",
+   "published_at": "2026-11-29T09:33:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNTAw/untitled.jpg?profile=rss&x=52&y=91",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "featured",
+   "explore": false,
+   "topics": [
+    "snow",
+    "culture"
+   ],
+   "format": "opinion",
+   "paywall": "none"
+  },
+  {
+   "id": 95,
+   "url": "https://www.climbing.com/community/sarah-mallory-geis",
+   "title": "Sarah Mallory Geis, Lost to the Broad Peak Avalanche, \u201cAppreciated the Smallest, Quietest Moments\u201d",
+   "blurb": "An obituary for a climber killed in the Broad Peak avalanche, drawing on friends' memories of her.",
+   "summary": null,
+   "source_name": "Climbing",
+   "published_at": "2026-11-29T05:49:09+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://cdn.climbing.com/wp-content/uploads/2026/11/Sarah-Mallory-Geis.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "featured",
+   "explore": false,
+   "topics": [
+    "climbing",
+    "snow"
+   ],
+   "format": "news",
+   "paywall": "metered"
+  },
+  {
+   "id": 213,
+   "url": "https://thetrek.co/day-22-like-participating-in-over-tourism",
+   "title": "Day 22 \u2013 Like Participating in Over Tourism",
+   "blurb": "A Camino walker describes crowding on the route and how late-arriving pilgrims try to learn its customs.",
+   "summary": null,
+   "source_name": "The Trek",
+   "published_at": "2026-11-28T23:16:20+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://photos.thetrek.co/wp-content/uploads/2026/11/28155020/PXL_20261007_072450250.MP_-700x394.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "featured",
+   "explore": false,
+   "topics": [
+    "hiking",
+    "culture"
+   ],
+   "format": "essay",
    "paywall": "none"
   },
   {
@@ -274,84 +275,15 @@
    "paywall": "none"
   },
   {
-   "id": 165,
-   "url": "https://www.powder.com/news/pre-season-training-skiing-op-ed",
-   "title": "Is Training Before Ski Season Worth It, or Have We Lost the Plot?",
-   "blurb": "A look at whether strength training before the ski season is useful, and when extra preparation stops helping.",
-   "summary": null,
-   "source_name": "Powder",
-   "published_at": "2026-11-29T09:33:00+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNTAw/untitled.jpg?profile=rss&x=52&y=91",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "topics": [
-    "snow",
-    "culture"
-   ],
-   "format": "opinion",
-   "paywall": "none"
-  },
-  {
-   "id": 95,
-   "url": "https://www.climbing.com/community/sarah-mallory-geis",
-   "title": "Sarah Mallory Geis, Lost to the Broad Peak Avalanche, \u201cAppreciated the Smallest, Quietest Moments\u201d",
-   "blurb": "An obituary for a climber killed in the Broad Peak avalanche, drawing on friends' memories of her.",
-   "summary": null,
-   "source_name": "Climbing",
-   "published_at": "2026-11-29T05:49:09+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://cdn.climbing.com/wp-content/uploads/2026/11/Sarah-Mallory-Geis.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "topics": [
-    "climbing",
-    "snow"
-   ],
-   "format": "news",
-   "paywall": "metered"
-  },
-  {
-   "id": 96,
-   "url": "https://www.climbing.com/community/daryl-miller",
-   "title": "Daryl Miller Was a \u201cStraight Shooter\u201d on Denali and a Mentor to Climbers in Talkeetna",
-   "blurb": "An obituary for a Talkeetna climber remembered as a direct mentor to younger climbers on Denali.",
-   "summary": null,
-   "source_name": "Climbing",
-   "published_at": "2026-11-29T05:35:56+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://cdn.climbing.com/wp-content/uploads/2026/11/Daryl-Miller.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "topics": [
-    "climbing",
-    "mountain-towns"
-   ],
-   "format": "news",
-   "paywall": "metered"
-  },
-  {
-   "id": 213,
-   "url": "https://thetrek.co/day-22-like-participating-in-over-tourism",
-   "title": "Day 22 \u2013 Like Participating in Over Tourism",
-   "blurb": "A Camino walker describes crowding on the route and how late-arriving pilgrims try to learn its customs.",
+   "id": 212,
+   "url": "https://thetrek.co/pacific-crest-trail/pct-days-130-to-138-the-final-installment",
+   "title": "PCT Days 130 to 138: The Final Installment",
+   "blurb": "The final installment of a Pacific Crest Trail blog covers the last days of a hike and the difficulty of writing them up.",
    "summary": null,
    "source_name": "The Trek",
-   "published_at": "2026-11-28T23:16:20+00:00",
+   "published_at": "2026-11-29T06:43:02+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://photos.thetrek.co/wp-content/uploads/2026/11/28155020/PXL_20261007_072450250.MP_-700x394.jpg",
+   "thumbnail_url": "https://photos.thetrek.co/wp-content/uploads/2026/11/28234253/IMG_9136-700x525.jpg",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -359,8 +291,7 @@
    "tier": "river",
    "explore": false,
    "topics": [
-    "hiking",
-    "culture"
+    "hiking"
    ],
    "format": "essay",
    "paywall": "none"
@@ -435,29 +366,6 @@
    "paywall": "none"
   },
   {
-   "id": 52,
-   "url": "https://www.outsideonline.com/adventure-travel/destinations/norway-northern-lights-trains",
-   "title": "The Real Northern Lights Train in Norway Is Better Than the Fake AI-Generated One",
-   "blurb": "Compares a real Norwegian northern lights train ride with viral AI-generated videos that misrepresented it, describing the actual Arctic night experience.",
-   "summary": null,
-   "source_name": "Outside",
-   "published_at": "2026-11-28T10:05:07+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://cdn.outsideonline.com/wp-content/uploads/2026/11/CROP-Northern-Lights-Train-at-Katterat-Station-photo-Michael-Ulriksen.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "topics": [
-    "mountain-towns",
-    "culture"
-   ],
-   "format": "news",
-   "paywall": "metered"
-  },
-  {
    "id": 156,
    "url": "https://ourpubliclandsandwaters.substack.com/p/one-million-spacex-data-center-satellites",
    "title": "One Million SpaceX Data Center Satellites Could Outnumber Visible Stars, Forever Altering Primeval Night Sky Viewing Experience on Public Lands",
@@ -505,26 +413,27 @@
    "paywall": "none"
   },
   {
-   "id": 247,
-   "url": "https://www.youtube.com/shorts/9KnZkYhQS7k",
-   "title": "Ryan Lapp Throws a Big Boy 360",
-   "blurb": "A short clip of a skier landing a large spin off a jump.",
+   "id": 97,
+   "url": "https://www.climbing.com/culture-climbing/9-moments-and-pioneers-from-the-evolution-of-yosemite-in-photos",
+   "title": "9 Moments and Pioneers From the Evolution of Yosemite, in Photos",
+   "blurb": "A photo set tracing early climbing milestones and equipment in Yosemite over several decades.",
    "summary": null,
-   "source_name": "Teton Gravity Research (YouTube)",
-   "published_at": "2026-11-27T15:03:00+00:00",
-   "media_type": "film",
-   "thumbnail_url": "https://i2.ytimg.com/vi/9KnZkYhQS7k/hqdefault.jpg",
-   "embed_url": "https://www.youtube.com/embed/9KnZkYhQS7k",
+   "source_name": "Climbing",
+   "published_at": "2026-11-27T15:45:14+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://cdn.climbing.com/wp-content/uploads/2014/09/dave-d-on-seperate-reailty2_gn-web-copy-e1795797882314.jpeg",
+   "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
    "curator_note": null,
    "tier": "river",
    "explore": false,
    "topics": [
-    "snow"
+    "climbing",
+    "parks"
    ],
-   "format": "film",
-   "paywall": "none"
+   "format": "photo",
+   "paywall": "metered"
   },
   {
    "id": 98,
@@ -619,6 +528,73 @@
    "paywall": "metered"
   },
   {
+   "id": 56,
+   "url": "https://semi-rad.com/2026/11/friday-inspiration-564",
+   "title": "Friday Inspiration 564",
+   "blurb": "A link roundup mixing a new book by an endurance athlete with unrelated pop culture items.",
+   "summary": null,
+   "source_name": "Semi-Rad",
+   "published_at": "2026-11-27T12:00:28+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://i0.wp.com/semi-rad.com/wp-content/uploads/2026/11/thumbnail-from-Skip-navigation-Search-or-ask-a-question-Create-Avatar-image-How-to-Live-on-Earth-Feature-Documentary-Presented-by-Benedict-Cumberbatch.jpg?fit=1500%2C844&ssl=1",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "culture"
+   ],
+   "format": "essay",
+   "paywall": "none"
+  },
+  {
+   "id": 17,
+   "url": "https://wyofile.com/elite-female-athletes-forged-on-the-anvil-of-the-teton-mountains",
+   "title": "Elite female athletes forged on the anvil of the Teton Mountains",
+   "blurb": "A Jackson Hole museum exhibit of black-and-white prints honoring female athletes, with a December talk to follow.",
+   "summary": null,
+   "source_name": "WyoFile",
+   "published_at": "2026-11-27T11:25:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://wyofile.com/wp-content/uploads/Cullinane-negs.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "culture",
+    "mountain-towns"
+   ],
+   "format": "notice",
+   "paywall": "none"
+  },
+  {
+   "id": 53,
+   "url": "https://www.outsideonline.com/outdoor-adventure/snow-sports/free-lift-tickets-ski-perks-2026-2027",
+   "title": "6 Ways to Score Free Ski Lift Tickets and Mountain Perks This Winter",
+   "blurb": "Outlines practical ways skiers can reduce lift ticket costs through travel perks and volunteer ski patrol programs this season.",
+   "summary": null,
+   "source_name": "Outside",
+   "published_at": "2026-11-27T11:09:16+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://cdn.outsideonline.com/wp-content/uploads/2026/11/GettyImages-1427630413.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "snow"
+   ],
+   "format": "news",
+   "paywall": "metered"
+  },
+  {
    "id": 54,
    "url": "https://www.outsideonline.com/adventure-travel/destinations/north-america/cut-your-own-christmas-tree-locations",
    "title": "The Best Spots to Choose-and-Cut Your Own Christmas Tree This Year",
@@ -665,15 +641,15 @@
    "paywall": "metered"
   },
   {
-   "id": 47,
-   "url": "https://undark.org/2026/11/27/review-frenchman-flat",
-   "title": "Review: The Pernicious Fallout From the Early Atomic Testing Era",
-   "blurb": "Reviews a book on early atomic weapons testing in Nevada and the lasting radioactive fallout across the surrounding land.",
+   "id": 123,
+   "url": "https://atmos.earth/ecological-wisdom/a-thousand-trunks-one-root-on-clonal-aspens-and-conformity",
+   "title": "A Thousand Trunks, One Root: On Clonal Aspens and Conformity | Atmos",
+   "blurb": "An essay on clonal aspen groves, using them to ask what counts as one individual tree.",
    "summary": null,
-   "source_name": "Undark",
-   "published_at": "2026-11-27T08:00:00+00:00",
+   "source_name": "Atmos",
+   "published_at": "2026-11-27T09:00:36+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://undark.org/wp-content/uploads/2026/11/priscilla-pbs_web.jpg",
+   "thumbnail_url": "https://atmos.earth/wp-content/uploads/2026/11/among-the-golden-aspens-xuebing-du_hor-1280x719.jpg",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -681,10 +657,33 @@
    "tier": "river",
    "explore": false,
    "topics": [
-    "public-lands",
+    "wildlife",
     "culture"
    ],
-   "format": "book",
+   "format": "essay",
+   "paywall": "none"
+  },
+  {
+   "id": 110,
+   "url": "https://www.npr.org/2026/11/27/nx-s1-6048521/how-a-record-el-nino-is-hitting-your-wallet",
+   "title": "How a record El Ni\u00f1o is hitting your wallet",
+   "blurb": "An episode on how a strong El Ni\u00f1o is hurting Peru's anchovy fishery and raising costs worldwide.",
+   "summary": null,
+   "source_name": "The Indicator",
+   "published_at": "2026-11-27T08:00:00+00:00",
+   "media_type": "audio",
+   "thumbnail_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3377x1900+0+0/resize/1280/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff8%2F01%2F5cb044d14199be3bc8f37c986584%2Fb533f1db-60c2-4b5b-b3b8-064bf9396cd4.jpg",
+   "embed_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/56259755-0133-4d54-9752-66b9f8d2f49e/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=56259755-0133-4d54-9752-66b9f8d2f49e&feed=IFy3imsg&t=podcast&e=nx-s1-6048521&p=510325&d=605&size=9688777",
+   "duration_min": 10,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "climate",
+    "water"
+   ],
+   "format": "audio",
    "paywall": "none"
   },
   {
@@ -708,6 +707,29 @@
     "water"
    ],
    "format": "news",
+   "paywall": "none"
+  },
+  {
+   "id": 47,
+   "url": "https://undark.org/2026/11/27/review-frenchman-flat",
+   "title": "Review: The Pernicious Fallout From the Early Atomic Testing Era",
+   "blurb": "Reviews a book on early atomic weapons testing in Nevada and the lasting radioactive fallout across the surrounding land.",
+   "summary": null,
+   "source_name": "Undark",
+   "published_at": "2026-11-27T08:00:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://undark.org/wp-content/uploads/2026/11/priscilla-pbs_web.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "public-lands",
+    "culture"
+   ],
+   "format": "book",
    "paywall": "none"
   },
   {
@@ -872,15 +894,15 @@
    "paywall": "none"
   },
   {
-   "id": 90,
-   "url": "https://backcountrymagazine.com/stories/online-or-in-person",
-   "title": "Online or In-Person?",
-   "blurb": "Asks whether online courses can teach backcountry travel skills as well as in-person instruction does.",
+   "id": 99,
+   "url": "https://www.climbing.com/culture-climbing/climber-falls-asleep-while-belaying",
+   "title": "A Very Serious Story About Falling Asleep While Belaying",
+   "blurb": "A first-person account of dozing off while belaying on a long alpine route in Canada and the safety questions it raised.",
    "summary": null,
-   "source_name": "Backcountry Magazine",
-   "published_at": "2026-11-26T01:00:00+00:00",
+   "source_name": "Climbing",
+   "published_at": "2026-11-25T22:26:30+00:00",
    "media_type": "article",
-   "thumbnail_url": null,
+   "thumbnail_url": "https://cdn.climbing.com/wp-content/uploads/2026/11/Copy-of-2400x1350-10.png",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -888,11 +910,11 @@
    "tier": "river",
    "explore": false,
    "topics": [
-    "snow",
+    "climbing",
     "culture"
    ],
    "format": "essay",
-   "paywall": "none"
+   "paywall": "metered"
   },
   {
    "id": 124,
@@ -941,60 +963,15 @@
    "paywall": "none"
   },
   {
-   "id": 224,
-   "url": "https://www.backpacker.com/skills/beginner-skills/youve-heard-be-bold-start-cold-but-how-cold-is-too-cold",
-   "title": "You\u2019ve Heard \u201cBe Bold, Start Cold.\u201d But How Cold is Too Cold?",
-   "blurb": "An explainer on judging whether a cold-weather start in an insulated jacket will feel too warm once hiking begins.",
-   "summary": null,
-   "source_name": "Backpacker",
-   "published_at": "2026-11-25T12:05:16+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://cdn.backpacker.com/wp-content/uploads/2026/11/feature-1366654170-2560x1440-1.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": true,
-   "topics": [
-    "snow",
-    "gear"
-   ],
-   "format": "news",
-   "paywall": "metered"
-  },
-  {
-   "id": 18,
-   "url": "https://wyofile.com/he-once-pumped-gas-at-yellowstone-now-hes-running-the-park",
-   "title": "He once pumped gas at Yellowstone. Now he\u2019s running the park.",
-   "blurb": "Barclay Trimble, who once worked at Yellowstone as a young man, now serves as the park's interim superintendent.",
-   "summary": null,
-   "source_name": "WyoFile",
-   "published_at": "2026-11-25T11:23:00+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://wyofile.com/wp-content/uploads/YNPactingsupeBarclay.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "topics": [
-    "parks"
-   ],
-   "format": "news",
-   "paywall": "none"
-  },
-  {
-   "id": 175,
-   "url": "https://www.powder.com/news/jackson-hole-confirms-2026-27-opening-day",
-   "title": "Jackson Hole Confirms 2026-27 Opening Day",
-   "blurb": "Jackson Hole confirms its 2026-27 opening day, scheduled for just after Thanksgiving.",
+   "id": 172,
+   "url": "https://www.powder.com/news/fight-breaks-out-killington-opening-weekend",
+   "title": "Fight Breaks Out at Killington Ski Resort, Prompting Pass Restrictions",
+   "blurb": "A fight at Killington prompts the resort to restrict some passes and ask guests to behave respectfully.",
    "summary": null,
    "source_name": "Powder",
-   "published_at": "2026-11-24T17:19:19+00:00",
+   "published_at": "2026-11-25T10:00:00+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNTU0/jackson-hole.jpg?profile=rss",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNTY2/untitled-design-1267.png?profile=rss",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -1009,62 +986,15 @@
    "paywall": "none"
   },
   {
-   "id": 118,
-   "url": "https://www.backcountryhunters.org/news/details/ruck-for-trails",
-   "title": "Ruck for Trails",
-   "blurb": "A Northern Idaho hunting group describes how staff cuts and a winter windstorm hit national forest trails and recreation areas.",
+   "id": 231,
+   "url": "https://sectionhiker.com/26winter-bivy-sack-guide",
+   "title": "Winter Bivy Sack Guide (2026)",
+   "blurb": "An explainer on winter bivy sacks, their origins, and when they suit backpackers, hunters, and backcountry skiers.",
    "summary": null,
-   "source_name": "Backcountry Hunters & Anglers",
-   "published_at": "2026-11-24T15:23:00+00:00",
+   "source_name": "Section Hiker",
+   "published_at": "2026-11-25T06:30:19+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://www.backcountryhunters.org/Portals/0/EasyDNNnews/7141/9161.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": true,
-   "topics": [
-    "hiking",
-    "public-lands",
-    "policy"
-   ],
-   "format": "essay",
-   "paywall": "none"
-  },
-  {
-   "id": 10,
-   "url": "https://coloradosun.com/2026/11/19/knowles-wildland-fire-report-survivor-account-colorado",
-   "title": "\u201cYou can\u2019t land where we\u2019re at anymore\u201d: Inside the death of 4 wildland firefighters in Colorado",
-   "blurb": "A federal report recounts the failed helicopter rescue and chaotic events before four wildland firefighters died in a Colorado burnover.",
-   "summary": null,
-   "source_name": "The Outsider (Colorado Sun)",
-   "published_at": "2026-11-19T11:20:00+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2026/11/Screenshot-2026-11-18-at-8.33.08-PM-e1795059274227.png",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": true,
-   "topics": [
-    "wildfire",
-    "policy"
-   ],
-   "format": "news",
-   "paywall": "none"
-  },
-  {
-   "id": 228,
-   "url": "https://www.halfwayanywhere.com/gear/van-life-gift-guide",
-   "title": "Van Life Gift Guide: The Best Gifts for Van Lifers (2026)",
-   "blurb": "A budget-sorted gift roundup for van lifers, with picks drawn from full-time van living.",
-   "summary": null,
-   "source_name": "Halfway Anywhere",
-   "published_at": "2026-11-18T11:53:45+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://www.halfwayanywhere.com/wp-content/uploads/2026/11/Facebook-Van-Life-Gift-Guide-2026.jpg",
+   "thumbnail_url": "https://sectionhiker.com/wp-content/uploads/thumbskeep/2020/12/Winter-Bivy-Sack-Guide.jpg",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -1073,9 +1003,78 @@
    "explore": true,
    "topics": [
     "gear",
+    "snow"
+   ],
+   "format": "essay",
+   "paywall": "none"
+  },
+  {
+   "id": 281,
+   "url": "https://www.powder.com/news/first-look-alta-renovated-albion-lodge",
+   "title": "First Look: Alta To Open Newly Renovated Lodge This Ski Season (Photos)",
+   "blurb": "A tour of Alta's renovated Albion Lodge, which adds employee housing and a lounge at snow level.",
+   "summary": null,
+   "source_name": "Powder",
+   "published_at": "2026-11-22T10:04:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxMzkx/pj_11-16-26-31-2100x1400-58731a25-ac7a-4ea7-96cf-0d1e909b9b61.jpg?profile=rss",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": true,
+   "topics": [
+    "snow",
+    "mountain-towns"
+   ],
+   "format": "photo",
+   "paywall": "none"
+  },
+  {
+   "id": 25,
+   "url": "https://protectourwinters.org/strive",
+   "title": "The Strive Project: Where You Live Shapes How You Move",
+   "blurb": "STRIVE Project examines how redlining and inequity shape people's access to physical activity and recreation, using research, storytelling, and an online platform.",
+   "summary": null,
+   "source_name": "Protect Our Winters",
+   "published_at": "2026-11-17T16:09:55+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://protectourwinters.org/wp-content/uploads/2026/11/Frame-342-1024x685.png",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": true,
+   "topics": [
+    "parks",
     "culture"
    ],
-   "format": "news",
+   "format": "research",
+   "paywall": "none"
+  },
+  {
+   "id": 241,
+   "url": "https://www.youtube.com/watch?v=-l4EVNx3KXQ",
+   "title": "Sailing Across the Atlantic in a 50-Year-Old Catamaran with Kiana Weltzien",
+   "blurb": "A sailor describes crossing oceans on a 50-year-old wooden catamaran and a 2022 voyage to raise awareness of ocean pollution.",
+   "summary": null,
+   "source_name": "REI (YouTube)",
+   "published_at": "2026-11-17T11:12:25+00:00",
+   "media_type": "film",
+   "thumbnail_url": "https://i2.ytimg.com/vi/-l4EVNx3KXQ/hqdefault.jpg",
+   "embed_url": "https://www.youtube.com/embed/-l4EVNx3KXQ",
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": true,
+   "topics": [
+    "water",
+    "conservation"
+   ],
+   "format": "audio",
    "paywall": "none"
   },
   {
@@ -1127,13 +1126,13 @@
    "field": "science"
   },
   {
-   "id": 266,
-   "url": "https://doi.org/10.1038/s41558-026-02804-9",
-   "title": "Adapting minds to live with climate change",
-   "blurb": "Perspective on how people psychologically adapt to living with a changing climate and what gets in the way.",
+   "id": 265,
+   "url": "https://doi.org/10.1038/s41558-026-02814-7",
+   "title": "Climate change signals for adaptation action",
+   "blurb": "Commentary on which climate change signals should guide adaptation decisions, aimed at practitioners planning responses.",
    "summary": null,
    "source_name": "Nature Climate Change",
-   "published_at": "2026-11-25T10:03:38+00:00",
+   "published_at": "2026-11-27T10:03:31+00:00",
    "media_type": "research",
    "thumbnail_url": null,
    "embed_url": null,
@@ -1144,35 +1143,11 @@
    "explore": false,
    "topics": [
     "climate",
-    "culture"
+    "policy"
    ],
    "format": "essay",
    "paywall": "none",
    "field": "science"
-  },
-  {
-   "id": 161,
-   "url": "https://doi.org/10.1016/j.jort.2026.101125",
-   "title": "Adaptive monitoring of recurrent visitor pressure in Himalayan nature-based destinations: A destination-scale carrying-capacity framework",
-   "blurb": "Proposes a framework for repeatedly monitoring visitor pressure and carrying capacity at nature destinations in the Himalayas.",
-   "summary": null,
-   "source_name": "Journal of Outdoor Recreation and Tourism",
-   "published_at": "2026-11-28T10:32:21+00:00",
-   "media_type": "research",
-   "thumbnail_url": null,
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "research",
-   "explore": false,
-   "topics": [
-    "parks",
-    "conservation"
-   ],
-   "format": "research",
-   "paywall": "none",
-   "field": "economics"
   },
   {
    "id": 256,
@@ -1199,13 +1174,13 @@
    "field": "economics"
   },
   {
-   "id": 115,
-   "url": "https://www.perc.org/2026/11/24/explore-percs-summer-internship-openings",
-   "title": "Explore PERC\u2019s Summer Internship Openings",
-   "blurb": "A job posting for summer internships at a conservation policy think tank, aimed at undergraduates.",
+   "id": 116,
+   "url": "https://www.perc.org/2026/11/19/fire-exterminates-owls-unlike-forest-management-ever-could",
+   "title": "Fire exterminates owls unlike forest management ever could",
+   "blurb": "An argument that wildfire can reduce owl populations in ways forest management has not, and that permitting reform involves tradeoffs.",
    "summary": null,
    "source_name": "PERC",
-   "published_at": "2026-11-24T20:20:07+00:00",
+   "published_at": "2026-11-19T23:34:27+00:00",
    "media_type": "research",
    "thumbnail_url": null,
    "embed_url": null,
@@ -1215,36 +1190,37 @@
    "tier": "research",
    "explore": false,
    "topics": [
-    "conservation",
+    "wildfire",
+    "wildlife",
     "policy"
    ],
-   "format": "notice",
+   "format": "opinion",
    "paywall": "none",
    "field": "economics"
   },
   {
-   "id": 264,
-   "url": "https://doi.org/10.1038/s41558-026-02806-7",
-   "title": "Frequent co-occurring atmospheric phenomena amplify precipitation extremes",
-   "blurb": "Study finds that frequently co-occurring atmospheric phenomena intensify precipitation extremes, with implications for flood risk under climate change.",
+   "id": 162,
+   "url": "https://doi.org/10.1016/j.jort.2026.101124",
+   "title": "Quantitative insights into visitor profiles: Implications for small ski areas",
+   "blurb": "Uses visitor data to profile skiers and riders at small ski areas and what that means for those operators.",
    "summary": null,
-   "source_name": "Nature Climate Change",
-   "published_at": "2026-11-27T10:03:33+00:00",
+   "source_name": "Journal of Outdoor Recreation and Tourism",
+   "published_at": "2026-11-16T08:15:29+00:00",
    "media_type": "research",
    "thumbnail_url": null,
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
    "curator_note": null,
-   "tier": "research_more",
+   "tier": "research",
    "explore": false,
    "topics": [
-    "climate",
-    "water"
+    "snow",
+    "mountain-towns"
    ],
    "format": "research",
    "paywall": "none",
-   "field": "science"
+   "field": "economics"
   },
   {
    "id": 261,
@@ -1265,102 +1241,6 @@
    "topics": [
     "water",
     "climate"
-   ],
-   "format": "research",
-   "paywall": "none",
-   "field": "science"
-  },
-  {
-   "id": 265,
-   "url": "https://doi.org/10.1038/s41558-026-02814-7",
-   "title": "Climate change signals for adaptation action",
-   "blurb": "Commentary on which climate change signals should guide adaptation decisions, aimed at practitioners planning responses.",
-   "summary": null,
-   "source_name": "Nature Climate Change",
-   "published_at": "2026-11-27T10:03:31+00:00",
-   "media_type": "research",
-   "thumbnail_url": null,
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "research_more",
-   "explore": false,
-   "topics": [
-    "climate",
-    "policy"
-   ],
-   "format": "essay",
-   "paywall": "none",
-   "field": "science"
-  },
-  {
-   "id": 257,
-   "url": "https://doi.org/10.1073/pnas.2536327123",
-   "title": "Sea-fishing cultures show rare blend of tight social ties and openness to strangers",
-   "blurb": "Social science study finding sea-fishing communities combine strong internal ties with unusual openness to outsiders, tested across many regions.",
-   "summary": null,
-   "source_name": "Proceedings of the National Academy of Sciences",
-   "published_at": "2026-11-24T18:50:52+00:00",
-   "media_type": "research",
-   "thumbnail_url": null,
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "research_more",
-   "explore": false,
-   "topics": [
-    "fishing-hunting",
-    "culture"
-   ],
-   "format": "research",
-   "paywall": "none",
-   "field": "science"
-  },
-  {
-   "id": 262,
-   "url": "https://doi.org/10.1126/science.aed3374",
-   "title": "Integrating established and emerging tools to assess wildlife condition from the ground, up",
-   "blurb": "Review compares traditional and drone-based methods for assessing wildlife body condition and proposes a framework combining both for conservation work.",
-   "summary": null,
-   "source_name": "Science",
-   "published_at": "2026-11-26T19:00:52+00:00",
-   "media_type": "research",
-   "thumbnail_url": null,
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "research_more",
-   "explore": false,
-   "topics": [
-    "wildlife",
-    "conservation"
-   ],
-   "format": "research",
-   "paywall": "none",
-   "field": "science"
-  },
-  {
-   "id": 290,
-   "url": "https://doi.org/10.1126/sciadv.aeh2224",
-   "title": "Unseen but not unheard: Animal-borne audio recorders reveal missing interactions between seabirds and untracked vessels",
-   "blurb": "Audio recorders on three seabird species show frequent vessel encounters that satellite ship-tracking systems failed to record.",
-   "summary": null,
-   "source_name": "Science Advances",
-   "published_at": "2026-11-25T18:59:51+00:00",
-   "media_type": "research",
-   "thumbnail_url": null,
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "research_more",
-   "explore": false,
-   "topics": [
-    "wildlife",
-    "water"
    ],
    "format": "research",
    "paywall": "none",
@@ -1414,6 +1294,78 @@
    "field": "science"
   },
   {
+   "id": 264,
+   "url": "https://doi.org/10.1038/s41558-026-02806-7",
+   "title": "Frequent co-occurring atmospheric phenomena amplify precipitation extremes",
+   "blurb": "Study finds that frequently co-occurring atmospheric phenomena intensify precipitation extremes, with implications for flood risk under climate change.",
+   "summary": null,
+   "source_name": "Nature Climate Change",
+   "published_at": "2026-11-27T10:03:33+00:00",
+   "media_type": "research",
+   "thumbnail_url": null,
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "research_more",
+   "explore": false,
+   "topics": [
+    "climate",
+    "water"
+   ],
+   "format": "research",
+   "paywall": "none",
+   "field": "science"
+  },
+  {
+   "id": 290,
+   "url": "https://doi.org/10.1126/sciadv.aeh2224",
+   "title": "Unseen but not unheard: Animal-borne audio recorders reveal missing interactions between seabirds and untracked vessels",
+   "blurb": "Audio recorders on three seabird species show frequent vessel encounters that satellite ship-tracking systems failed to record.",
+   "summary": null,
+   "source_name": "Science Advances",
+   "published_at": "2026-11-25T18:59:51+00:00",
+   "media_type": "research",
+   "thumbnail_url": null,
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "research_more",
+   "explore": false,
+   "topics": [
+    "wildlife",
+    "water"
+   ],
+   "format": "research",
+   "paywall": "none",
+   "field": "science"
+  },
+  {
+   "id": 266,
+   "url": "https://doi.org/10.1038/s41558-026-02804-9",
+   "title": "Adapting minds to live with climate change",
+   "blurb": "Perspective on how people psychologically adapt to living with a changing climate and what gets in the way.",
+   "summary": null,
+   "source_name": "Nature Climate Change",
+   "published_at": "2026-11-25T10:03:38+00:00",
+   "media_type": "research",
+   "thumbnail_url": null,
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "research_more",
+   "explore": false,
+   "topics": [
+    "climate",
+    "culture"
+   ],
+   "format": "essay",
+   "paywall": "none",
+   "field": "science"
+  },
+  {
    "id": 258,
    "url": "https://doi.org/10.1038/d41586-026-03828-z",
    "title": "Orangutans face bleak future after Indonesia\u2019s devastating wildfires",
@@ -1463,6 +1415,30 @@
    "field": "science"
   },
   {
+   "id": 262,
+   "url": "https://doi.org/10.1126/science.aed3374",
+   "title": "Integrating established and emerging tools to assess wildlife condition from the ground, up",
+   "blurb": "Review compares traditional and drone-based methods for assessing wildlife body condition and proposes a framework combining both for conservation work.",
+   "summary": null,
+   "source_name": "Science",
+   "published_at": "2026-11-26T19:00:52+00:00",
+   "media_type": "research",
+   "thumbnail_url": null,
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "research_more",
+   "explore": false,
+   "topics": [
+    "wildlife",
+    "conservation"
+   ],
+   "format": "research",
+   "paywall": "none",
+   "field": "science"
+  },
+  {
    "id": 260,
    "url": "https://doi.org/10.1038/d41586-026-03825-2",
    "title": "Himalayan disasters demand biodiversity conservation across borders",
@@ -1483,30 +1459,6 @@
     "wildlife"
    ],
    "format": "opinion",
-   "paywall": "none",
-   "field": "science"
-  },
-  {
-   "id": 267,
-   "url": "https://doi.org/10.1038/s41558-026-02808-5",
-   "title": "Climate and glacier geometry dominate global glacier\u2013lake interactions",
-   "blurb": "Global study finds climate and glacier shape control how glaciers interact with the lakes they feed, relevant to lake hazards.",
-   "summary": null,
-   "source_name": "Nature Climate Change",
-   "published_at": "2026-11-20T10:01:59+00:00",
-   "media_type": "research",
-   "thumbnail_url": null,
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "research_more",
-   "explore": false,
-   "topics": [
-    "climate",
-    "water"
-   ],
-   "format": "research",
    "paywall": "none",
    "field": "science"
   },
@@ -1535,13 +1487,13 @@
    "field": "science"
   },
   {
-   "id": 116,
-   "url": "https://www.perc.org/2026/11/19/fire-exterminates-owls-unlike-forest-management-ever-could",
-   "title": "Fire exterminates owls unlike forest management ever could",
-   "blurb": "An argument that wildfire can reduce owl populations in ways forest management has not, and that permitting reform involves tradeoffs.",
+   "id": 269,
+   "url": "https://doi.org/10.1038/s41558-026-02796-6",
+   "title": "Hazardous glacial lakes need reservoir governance",
+   "blurb": "Argues that glacial lakes posing outburst flood hazards need formal reservoir-style governance and oversight.",
    "summary": null,
-   "source_name": "PERC",
-   "published_at": "2026-11-19T23:34:27+00:00",
+   "source_name": "Nature Climate Change",
+   "published_at": "2026-11-16T10:03:20+00:00",
    "media_type": "research",
    "thumbnail_url": null,
    "embed_url": null,
@@ -1551,57 +1503,11 @@
    "tier": "research_more",
    "explore": false,
    "topics": [
-    "wildfire",
-    "wildlife",
+    "climate",
+    "water",
     "policy"
    ],
    "format": "opinion",
-   "paywall": "none",
-   "field": "economics"
-  },
-  {
-   "id": 160,
-   "url": "https://doi.org/10.1016/j.jeem.2026.103445",
-   "title": "Modeling Seasonal Recreation Demand with Large Choice Sets: Importance Sampling in the Repeated Nested Logit Framework",
-   "blurb": "A methods paper on modeling seasonal demand for outdoor recreation when people choose among many possible sites.",
-   "summary": null,
-   "source_name": "JEEM",
-   "published_at": "2026-11-18T16:06:57+00:00",
-   "media_type": "research",
-   "thumbnail_url": null,
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "research_more",
-   "explore": false,
-   "topics": [
-    "parks"
-   ],
-   "format": "research",
-   "paywall": "none",
-   "field": "economics"
-  },
-  {
-   "id": 263,
-   "url": "https://doi.org/10.1126/science.aeb9995",
-   "title": "Rising risk of deforestation in Indonesia\u2019s pulp sector",
-   "blurb": "Analysis finds rising deforestation risk linked to Indonesia's pulp sector, reversing earlier progress toward zero-deforestation supply chains.",
-   "summary": null,
-   "source_name": "Science",
-   "published_at": "2026-11-19T19:00:51+00:00",
-   "media_type": "research",
-   "thumbnail_url": null,
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "research_more",
-   "explore": false,
-   "topics": [
-    "conservation"
-   ],
-   "format": "research",
    "paywall": "none",
    "field": "science"
   },
@@ -1647,30 +1553,6 @@
    "explore": false,
    "topics": [
     "parks"
-   ],
-   "format": "research",
-   "paywall": "none",
-   "field": "economics"
-  },
-  {
-   "id": 162,
-   "url": "https://doi.org/10.1016/j.jort.2026.101124",
-   "title": "Quantitative insights into visitor profiles: Implications for small ski areas",
-   "blurb": "Uses visitor data to profile skiers and riders at small ski areas and what that means for those operators.",
-   "summary": null,
-   "source_name": "Journal of Outdoor Recreation and Tourism",
-   "published_at": "2026-11-16T08:15:29+00:00",
-   "media_type": "research",
-   "thumbnail_url": null,
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "research_more",
-   "explore": false,
-   "topics": [
-    "snow",
-    "mountain-towns"
    ],
    "format": "research",
    "paywall": "none",
@@ -1754,6 +1636,60 @@
    "name": "Blister",
    "site_url": "https://blisterreview.com",
    "category": "culture",
+   "paywall": "none"
+  },
+  {
+   "name": "American Economic Review: Insights",
+   "site_url": "https://www.aeaweb.org/journals/aeri",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "American Economic Review",
+   "site_url": "https://www.aeaweb.org/journals/aer",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "Review of Economic Studies",
+   "site_url": "https://academic.oup.com/restud",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "Journal of Political Economy",
+   "site_url": "https://www.journals.uchicago.edu/toc/jpe/current",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "The Economic Journal",
+   "site_url": "https://academic.oup.com/ej",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "Proceedings of the National Academy of Sciences",
+   "site_url": "https://www.pnas.org",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "Nature",
+   "site_url": "https://www.nature.com/nature",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "Science",
+   "site_url": "https://www.science.org/journal/science",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "Nature Human Behaviour",
+   "site_url": "https://www.nature.com/nathumbehav",
+   "category": "research",
    "paywall": "none"
   },
   {
@@ -2159,58 +2095,40 @@
    "paywall": "none"
   },
   {
-   "name": "American Economic Review: Insights",
-   "site_url": "https://www.aeaweb.org/journals/aeri",
-   "category": "research",
+   "name": "SnowBrains",
+   "site_url": "https://snowbrains.com",
+   "category": "culture",
    "paywall": "none"
   },
   {
-   "name": "American Economic Review",
-   "site_url": "https://www.aeaweb.org/journals/aer",
-   "category": "research",
+   "name": "Torment Magazine",
+   "site_url": "https://tormentmag.com",
+   "category": "culture",
    "paywall": "none"
   },
   {
-   "name": "Review of Economic Studies",
-   "site_url": "https://academic.oup.com/restud",
-   "category": "research",
+   "name": "Slush",
+   "site_url": "https://slushthemagazine.com",
+   "category": "culture",
    "paywall": "none"
   },
   {
-   "name": "Journal of Political Economy",
-   "site_url": "https://www.journals.uchicago.edu/toc/jpe/current",
-   "category": "research",
+   "name": "The Snowboarder's Journal",
+   "site_url": "https://thesnowboardersjournal.com",
+   "category": "culture",
    "paywall": "none"
   },
   {
-   "name": "The Economic Journal",
-   "site_url": "https://academic.oup.com/ej",
-   "category": "research",
+   "name": "Jones Snowboards",
+   "site_url": "https://www.jonessnowboards.com/pages/jones-blog",
+   "category": "culture",
    "paywall": "none"
   },
   {
-   "name": "Proceedings of the National Academy of Sciences",
-   "site_url": "https://www.pnas.org",
-   "category": "research",
-   "paywall": "none"
-  },
-  {
-   "name": "Nature",
-   "site_url": "https://www.nature.com/nature",
-   "category": "research",
-   "paywall": "none"
-  },
-  {
-   "name": "Science",
-   "site_url": "https://www.science.org/journal/science",
-   "category": "research",
-   "paywall": "none"
-  },
-  {
-   "name": "Nature Human Behaviour",
-   "site_url": "https://www.nature.com/nathumbehav",
-   "category": "research",
-   "paywall": "none"
+   "name": "The Storm Skiing Journal",
+   "site_url": "https://www.stormskiing.com",
+   "category": "news",
+   "paywall": "metered"
   },
   {
    "name": "Living on Earth",
@@ -2259,42 +2177,6 @@
    "site_url": "https://www.sciencedirect.com/journal/journal-of-public-economics",
    "category": "research",
    "paywall": "none"
-  },
-  {
-   "name": "SnowBrains",
-   "site_url": "https://snowbrains.com",
-   "category": "culture",
-   "paywall": "none"
-  },
-  {
-   "name": "Torment Magazine",
-   "site_url": "https://tormentmag.com",
-   "category": "culture",
-   "paywall": "none"
-  },
-  {
-   "name": "Slush",
-   "site_url": "https://slushthemagazine.com",
-   "category": "culture",
-   "paywall": "none"
-  },
-  {
-   "name": "The Snowboarder's Journal",
-   "site_url": "https://thesnowboardersjournal.com",
-   "category": "culture",
-   "paywall": "none"
-  },
-  {
-   "name": "Jones Snowboards",
-   "site_url": "https://www.jonessnowboards.com/pages/jones-blog",
-   "category": "culture",
-   "paywall": "none"
-  },
-  {
-   "name": "The Storm Skiing Journal",
-   "site_url": "https://www.stormskiing.com",
-   "category": "news",
-   "paywall": "metered"
   },
   {
    "name": "Nature Climate Change",
