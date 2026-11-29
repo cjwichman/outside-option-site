@@ -29,12 +29,20 @@
   <footer class="footer mono muted">
     <span>all links point to the original publisher.</span>
     <span class="footer-links">
+      <button class="linklike" id="subscribe-toggle" hidden>[weekly email]</button>
       <a class="linklike" href="about.html">[about]</a>
       <a class="linklike" href="about.html#suggestion-box">[suggestion box]</a>
+      <a class="linklike" href="https://ko-fi.com/outsideoption" target="_blank" rel="noopener">[tip jar]</a>
       <a class="linklike" href="archive.html">[archive]</a>
       <a class="linklike" href="sources.html">[sources]</a>
       <button class="linklike" id="auth-toggle" hidden>[sign in]</button>
     </span>
+    <form class="signin" id="subscribe" hidden>
+      <label for="subscribe-email">the weekly overlook: ten links, every friday</label>
+      <input id="subscribe-email" type="email" autocomplete="email" required>
+      <button class="linklike" type="submit">[subscribe]</button>
+      <span id="subscribe-status" role="status"></span>
+    </form>
     <form class="signin" id="signin" hidden>
       <label for="email">email for a sign-in link</label>
       <input id="email" type="email" autocomplete="email" required>

@@ -376,6 +376,22 @@
       // and as [sign out] after sign-in.
       var asked = location.hash === '#signin';
       toggle.hidden = !asked;
+
+      // Weekly email. A reader confirms the address through the same emailed link the
+      // curator signs in with. The digest goes to every confirmed address.
+      var subToggle = document.getElementById('subscribe-toggle');
+      var subForm = document.getElementById('subscribe');
+      var subStatus = document.getElementById('subscribe-status');
+      subToggle.hidden = false;
+      subToggle.addEventListener('click', function () { subForm.hidden = !subForm.hidden; });
+      subForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        subStatus.textContent = 'sending...';
+        state.db.auth.signInWithOtp({
+          email: document.getElementById('subscribe-email').value,
+          options: { emailRedirectTo: location.origin + location.pathname }
+        }).then(function (res) { subStatus.textContent = res.error ? res.error.message : 'check email to confirm.'; });
+      });
       toggle.addEventListener('click', function () {
         if (document.body.classList.contains('signed-in')) state.db.auth.signOut();
         else form.hidden = !form.hidden;
@@ -389,15 +405,35 @@
         }).then(function (res) { status.textContent = res.error ? res.error.message : 'link sent. check email.'; });
       });
       state.db.auth.onAuthStateChange(function (event, session) {
-        setSignedIn(!!session);
-        toggle.hidden = !session && !asked;
-        if (!session) { state.votes = {}; render(); return; }
-        state.db.from('votes').select('item_id,value').then(function (res) {
-          if (res.error) return;
+        if (!session) {
+          setSignedIn(false);
+          toggle.hidden = !asked;
           state.votes = {};
-          res.data.forEach(function (v) { state.votes[v.item_id] = v.value; });
           render();
-        });
+          return;
+        }
+        // Supabase calls made inside this callback can stall, so the rest runs after it returns.
+        setTimeout(function () {
+          state.db.rpc('is_curator').then(function (res) {
+            // A reader who is not the curator arrived from the confirmation email. The address
+            // is confirmed, so the reader is told and signed out. Only the curator stays signed in.
+            if (!res.error && res.data === false) {
+              state.flash = 'subscribed. the weekly overlook arrives on fridays.';
+              showNotice(state.flash);
+              subForm.hidden = true;
+              state.db.auth.signOut();
+              return;
+            }
+            setSignedIn(true);
+            toggle.hidden = false;
+            state.db.from('votes').select('item_id,value').then(function (votes) {
+              if (votes.error) return;
+              state.votes = {};
+              votes.data.forEach(function (v) { state.votes[v.item_id] = v.value; });
+              render();
+            });
+          });
+        }, 0);
       });
     };
     document.head.appendChild(s);
@@ -426,7 +462,7 @@
               : { weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }).toLowerCase();
         }
         showNotice(state.sample ? 'sample data. headlines are placeholders, not real articles.'
-          : day ? 'a past edition. links may have moved.' : '');
+          : day ? 'a past edition. links may have moved.' : (state.flash || ''));
         renderFilters();
         render();
       })

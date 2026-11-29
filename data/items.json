@@ -1,5 +1,5 @@
 {
- "built_at": "2026-11-29T17:09:23.698131+00:00",
+ "built_at": "2026-11-29T18:45:42.809797+00:00",
  "sample": false,
  "items": [
   {
@@ -1669,30 +1669,6 @@
    "paywall": "none"
   },
   {
-   "name": "Proceedings of the National Academy of Sciences",
-   "site_url": "https://www.pnas.org",
-   "category": "research",
-   "paywall": "none"
-  },
-  {
-   "name": "Nature",
-   "site_url": "https://www.nature.com/nature",
-   "category": "research",
-   "paywall": "none"
-  },
-  {
-   "name": "Science",
-   "site_url": "https://www.science.org/journal/science",
-   "category": "research",
-   "paywall": "none"
-  },
-  {
-   "name": "Nature Human Behaviour",
-   "site_url": "https://www.nature.com/nathumbehav",
-   "category": "research",
-   "paywall": "none"
-  },
-  {
    "name": "RE:PUBLIC",
    "site_url": null,
    "category": "news",
@@ -1828,6 +1804,12 @@
    "name": "The Wild with Chris Morgan",
    "site_url": "https://www.kuow.org/podcasts/thewild",
    "category": "audio",
+   "paywall": "none"
+  },
+  {
+   "name": "Proceedings of the National Academy of Sciences",
+   "site_url": "https://www.pnas.org",
+   "category": "research",
    "paywall": "none"
   },
   {
@@ -1969,6 +1951,12 @@
    "paywall": "none"
   },
   {
+   "name": "Nature",
+   "site_url": "https://www.nature.com/nature",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
    "name": "Longreads",
    "site_url": "https://longreads.com",
    "category": "culture",
@@ -2095,6 +2083,24 @@
    "paywall": "none"
   },
   {
+   "name": "Science",
+   "site_url": "https://www.science.org/journal/science",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "Nature Human Behaviour",
+   "site_url": "https://www.nature.com/nathumbehav",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "Nature Climate Change",
+   "site_url": "https://www.nature.com/nclimate",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
    "name": "SnowBrains",
    "site_url": "https://snowbrains.com",
    "category": "culture",
@@ -2175,12 +2181,6 @@
   {
    "name": "Journal of Public Economics",
    "site_url": "https://www.sciencedirect.com/journal/journal-of-public-economics",
-   "category": "research",
-   "paywall": "none"
-  },
-  {
-   "name": "Nature Climate Change",
-   "site_url": "https://www.nature.com/nclimate",
    "category": "research",
    "paywall": "none"
   },
