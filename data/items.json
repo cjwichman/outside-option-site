@@ -1,5 +1,5 @@
 {
- "built_at": "2026-11-29T21:16:54.250786+00:00",
+ "built_at": "2026-11-29T21:19:09.757667+00:00",
  "sample": false,
  "items": [
   {
@@ -1913,29 +1913,6 @@
    "paywall": "none"
   },
   {
-   "id": 78,
-   "url": "https://bikepacking.com/plog/to-the-country-we-rushed-through-video",
-   "title": "To the Country We Rushed Through (Video)",
-   "blurb": "A video reflecting on a bikepacking couple's hurried passage through North Macedonia during their England-to-India ride.",
-   "summary": null,
-   "source_name": "Bikepacking.com",
-   "published_at": "2026-11-27T12:26:26+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://bikepacking.com/wp-content/uploads/2026/11/To-The-Country-We-Rushed-Through-Video_19.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "topics": [
-    "cycling",
-    "culture"
-   ],
-   "format": "film",
-   "paywall": "none"
-  },
-  {
    "id": 93,
    "url": "https://backcountrymagazine.com/stories/taken-at-scale-1000-miles-in-kazakhstan",
    "title": "Taken at Scale: 1,000 Miles in Kazakhstan",
@@ -1957,6 +1934,29 @@
     "culture"
    ],
    "format": "essay",
+   "paywall": "none"
+  },
+  {
+   "id": 78,
+   "url": "https://bikepacking.com/plog/to-the-country-we-rushed-through-video",
+   "title": "To the Country We Rushed Through (Video)",
+   "blurb": "A video reflecting on a bikepacking couple's hurried passage through North Macedonia during their England-to-India ride.",
+   "summary": null,
+   "source_name": "Bikepacking.com",
+   "published_at": "2026-11-27T12:26:26+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://bikepacking.com/wp-content/uploads/2026/11/To-The-Country-We-Rushed-Through-Video_19.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "cycling",
+    "culture"
+   ],
+   "format": "film",
    "paywall": "none"
   },
   {
@@ -7437,6 +7437,18 @@
    "paywall": "none"
   },
   {
+   "name": "Journal of Political Economy",
+   "site_url": "https://www.journals.uchicago.edu/toc/jpe/current",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "The Economic Journal",
+   "site_url": "https://academic.oup.com/ej",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
    "name": "Undark",
    "site_url": "https://undark.org",
    "category": "culture",
@@ -7494,18 +7506,6 @@
    "name": "Freeskier",
    "site_url": "https://freeskier.com",
    "category": "culture",
-   "paywall": "none"
-  },
-  {
-   "name": "Journal of Political Economy",
-   "site_url": "https://www.journals.uchicago.edu/toc/jpe/current",
-   "category": "research",
-   "paywall": "none"
-  },
-  {
-   "name": "The Economic Journal",
-   "site_url": "https://academic.oup.com/ej",
-   "category": "research",
    "paywall": "none"
   },
   {
@@ -7785,12 +7785,6 @@
    "paywall": "hard"
   },
   {
-   "name": "Journal of the Association of Environmental and Resource Economists",
-   "site_url": "https://www.journals.uchicago.edu/toc/jaere/current",
-   "category": "research",
-   "paywall": "none"
-  },
-  {
    "name": "Longreads",
    "site_url": "https://longreads.com",
    "category": "culture",
@@ -7929,21 +7923,33 @@
    "paywall": "none"
   },
   {
-   "name": "Nature Human Behaviour",
-   "site_url": "https://www.nature.com/nathumbehav",
-   "category": "research",
+   "name": "The Avalanche Hour",
+   "site_url": "https://www.theavalanchehour.com",
+   "category": "audio",
    "paywall": "none"
   },
   {
-   "name": "RePEc NEP: Environmental Economics",
-   "site_url": "https://nep.repec.org/nep-env.html",
-   "category": "research",
+   "name": "Backpacker Radio",
+   "site_url": "https://thetrek.co/backpacker-radio/",
+   "category": "audio",
    "paywall": "none"
   },
   {
-   "name": "RePEc NEP: Tourism Economics",
-   "site_url": "https://nep.repec.org/nep-tur.html",
-   "category": "research",
+   "name": "YETI (YouTube)",
+   "site_url": "https://www.youtube.com/@yeticoolers",
+   "category": "film",
+   "paywall": "none"
+  },
+  {
+   "name": "Arc'teryx (YouTube)",
+   "site_url": "https://www.youtube.com/@arcteryx",
+   "category": "film",
+   "paywall": "none"
+  },
+  {
+   "name": "REI (YouTube)",
+   "site_url": "https://www.youtube.com/@REI",
+   "category": "film",
    "paywall": "none"
   },
   {
@@ -7961,18 +7967,6 @@
   {
    "name": "Proceedings of the National Academy of Sciences",
    "site_url": "https://www.pnas.org",
-   "category": "research",
-   "paywall": "none"
-  },
-  {
-   "name": "Nature",
-   "site_url": "https://www.nature.com/nature",
-   "category": "research",
-   "paywall": "none"
-  },
-  {
-   "name": "Nature Climate Change",
-   "site_url": "https://www.nature.com/nclimate",
    "category": "research",
    "paywall": "none"
   },
@@ -8019,33 +8013,15 @@
    "paywall": "none"
   },
   {
-   "name": "The Avalanche Hour",
-   "site_url": "https://www.theavalanchehour.com",
-   "category": "audio",
+   "name": "Nature",
+   "site_url": "https://www.nature.com/nature",
+   "category": "research",
    "paywall": "none"
   },
   {
-   "name": "Backpacker Radio",
-   "site_url": "https://thetrek.co/backpacker-radio/",
-   "category": "audio",
-   "paywall": "none"
-  },
-  {
-   "name": "YETI (YouTube)",
-   "site_url": "https://www.youtube.com/@yeticoolers",
-   "category": "film",
-   "paywall": "none"
-  },
-  {
-   "name": "Arc'teryx (YouTube)",
-   "site_url": "https://www.youtube.com/@arcteryx",
-   "category": "film",
-   "paywall": "none"
-  },
-  {
-   "name": "REI (YouTube)",
-   "site_url": "https://www.youtube.com/@REI",
-   "category": "film",
+   "name": "Nature Climate Change",
+   "site_url": "https://www.nature.com/nclimate",
+   "category": "research",
    "paywall": "none"
   },
   {
@@ -8057,6 +8033,18 @@
   {
    "name": "RePEc NEP: Urban and Real Estate Economics",
    "site_url": "https://nep.repec.org/nep-ure.html",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "Journal of the Association of Environmental and Resource Economists",
+   "site_url": "https://www.journals.uchicago.edu/toc/jaere/current",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "Nature Human Behaviour",
+   "site_url": "https://www.nature.com/nathumbehav",
    "category": "research",
    "paywall": "none"
   },
@@ -8099,6 +8087,18 @@
   {
    "name": "Headwaters Economics",
    "site_url": "https://headwaterseconomics.org",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "RePEc NEP: Environmental Economics",
+   "site_url": "https://nep.repec.org/nep-env.html",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "RePEc NEP: Tourism Economics",
+   "site_url": "https://nep.repec.org/nep-tur.html",
    "category": "research",
    "paywall": "none"
   }
