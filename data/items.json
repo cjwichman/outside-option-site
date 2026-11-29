@@ -1,5 +1,5 @@
 {
- "built_at": "2026-11-29T14:39:08.005117+00:00",
+ "built_at": "2026-11-29T14:50:17.193395+00:00",
  "sample": false,
  "items": [
   {
@@ -417,28 +417,6 @@
    "paywall": "none"
   },
   {
-   "id": 48,
-   "url": "https://undark.org/2026/11/27/sea-level-rise",
-   "title": "The Strange History of Future Sea Level Rise",
-   "blurb": "Explores whether ancient ice sheet records could improve sea level projections that now rely mostly on a short satellite record.",
-   "source_name": "Undark",
-   "published_at": "2026-11-27T08:00:00+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://undark.org/wp-content/uploads/2026/11/cover_v2_web-crop2.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "topics": [
-    "climate",
-    "water"
-   ],
-   "format": "news",
-   "paywall": "none"
-  },
-  {
    "id": 47,
    "url": "https://undark.org/2026/11/27/review-frenchman-flat",
    "title": "Review: The Pernicious Fallout From the Early Atomic Testing Era",
@@ -458,6 +436,28 @@
     "culture"
    ],
    "format": "book",
+   "paywall": "none"
+  },
+  {
+   "id": 48,
+   "url": "https://undark.org/2026/11/27/sea-level-rise",
+   "title": "The Strange History of Future Sea Level Rise",
+   "blurb": "Explores whether ancient ice sheet records could improve sea level projections that now rely mostly on a short satellite record.",
+   "source_name": "Undark",
+   "published_at": "2026-11-27T08:00:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://undark.org/wp-content/uploads/2026/11/cover_v2_web-crop2.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "climate",
+    "water"
+   ],
+   "format": "news",
    "paywall": "none"
   },
   {
@@ -1126,144 +1126,6 @@
  ],
  "sources": [
   {
-   "name": "RE:PUBLIC",
-   "site_url": null,
-   "category": "news",
-   "paywall": "none"
-  },
-  {
-   "name": "High Country News",
-   "site_url": "https://www.hcn.org",
-   "category": "news",
-   "paywall": "metered"
-  },
-  {
-   "name": "The Outsider (Colorado Sun)",
-   "site_url": "https://coloradosun.com/category/outdoors/",
-   "category": "news",
-   "paywall": "none"
-  },
-  {
-   "name": "Our Public Lands & Waters",
-   "site_url": "https://ourpubliclandsandwaters.substack.com",
-   "category": "news",
-   "paywall": "none"
-  },
-  {
-   "name": "Outside Forces",
-   "site_url": "https://outsideforces.substack.com",
-   "category": "news",
-   "paywall": "metered"
-  },
-  {
-   "name": "WyoFile",
-   "site_url": "https://wyofile.com",
-   "category": "news",
-   "paywall": "none"
-  },
-  {
-   "name": "Outdoor Life: Public Lands",
-   "site_url": "https://www.outdoorlife.com/category/public-lands-and-waters/",
-   "category": "news",
-   "paywall": "none"
-  },
-  {
-   "name": "Backcountry Hunters & Anglers",
-   "site_url": "https://www.backcountryhunters.org/media",
-   "category": "news",
-   "paywall": "none"
-  },
-  {
-   "name": "Protect Our Winters",
-   "site_url": "https://protectourwinters.org",
-   "category": "news",
-   "paywall": "none"
-  },
-  {
-   "name": "Outdoor Alliance",
-   "site_url": "https://www.outdooralliance.org/blog",
-   "category": "news",
-   "paywall": "none"
-  },
-  {
-   "name": "Public Domain",
-   "site_url": "https://www.publicdomain.media",
-   "category": "news",
-   "paywall": "metered"
-  },
-  {
-   "name": "Mountain Journal",
-   "site_url": "https://mountainjournal.org",
-   "category": "news",
-   "paywall": "none"
-  },
-  {
-   "name": "Blue Ridge Outdoors",
-   "site_url": "https://www.blueridgeoutdoors.com",
-   "category": "news",
-   "paywall": "none"
-  },
-  {
-   "name": "Federal Register: National Park Service",
-   "site_url": "https://www.federalregister.gov/agencies/national-park-service",
-   "category": "news",
-   "paywall": "none"
-  },
-  {
-   "name": "Federal Register: Bureau of Land Management",
-   "site_url": "https://www.federalregister.gov/agencies/land-management-bureau",
-   "category": "news",
-   "paywall": "none"
-  },
-  {
-   "name": "Federal Register: Forest Service",
-   "site_url": "https://www.federalregister.gov/agencies/forest-service",
-   "category": "news",
-   "paywall": "none"
-  },
-  {
-   "name": "bioGraphic",
-   "site_url": "https://www.biographic.com",
-   "category": "culture",
-   "paywall": "none"
-  },
-  {
-   "name": "Sierra",
-   "site_url": "https://www.sierraclub.org/sierra",
-   "category": "culture",
-   "paywall": "none"
-  },
-  {
-   "name": "Emergence Magazine",
-   "site_url": "https://emergencemagazine.org",
-   "category": "culture",
-   "paywall": "none"
-  },
-  {
-   "name": "Atmos",
-   "site_url": "https://atmos.earth",
-   "category": "culture",
-   "paywall": "none"
-  },
-  {
-   "name": "Orion",
-   "site_url": "https://orionmagazine.org",
-   "category": "culture",
-   "paywall": "none"
-  },
-  {
-   "name": "Terrain.org",
-   "site_url": "https://www.terrain.org",
-   "category": "culture",
-   "paywall": "none"
-  },
-  {
-   "name": "Yale Environment 360",
-   "site_url": "https://e360.yale.edu",
-   "category": "culture",
-   "paywall": "none"
-  },
-  {
    "name": "Undark",
    "site_url": "https://undark.org",
    "category": "culture",
@@ -1278,36 +1140,6 @@
   {
    "name": "The Bitter Southerner",
    "site_url": "https://bittersoutherner.com",
-   "category": "culture",
-   "paywall": "none"
-  },
-  {
-   "name": "Longreads",
-   "site_url": "https://longreads.com",
-   "category": "culture",
-   "paywall": "none"
-  },
-  {
-   "name": "Adventure Journal",
-   "site_url": "https://www.adventure-journal.com",
-   "category": "culture",
-   "paywall": "metered"
-  },
-  {
-   "name": "Mountain Gazette",
-   "site_url": "https://mountaingazette.com",
-   "category": "culture",
-   "paywall": "hard"
-  },
-  {
-   "name": "Outside",
-   "site_url": "https://www.outsideonline.com",
-   "category": "culture",
-   "paywall": "metered"
-  },
-  {
-   "name": "Semi-Rad",
-   "site_url": "https://semi-rad.com",
    "category": "culture",
    "paywall": "none"
   },
@@ -1555,6 +1387,168 @@
    "name": "Headwaters Economics",
    "site_url": "https://headwaterseconomics.org",
    "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "RE:PUBLIC",
+   "site_url": null,
+   "category": "news",
+   "paywall": "none"
+  },
+  {
+   "name": "High Country News",
+   "site_url": "https://www.hcn.org",
+   "category": "news",
+   "paywall": "metered"
+  },
+  {
+   "name": "The Outsider (Colorado Sun)",
+   "site_url": "https://coloradosun.com/category/outdoors/",
+   "category": "news",
+   "paywall": "none"
+  },
+  {
+   "name": "Our Public Lands & Waters",
+   "site_url": "https://ourpubliclandsandwaters.substack.com",
+   "category": "news",
+   "paywall": "none"
+  },
+  {
+   "name": "WyoFile",
+   "site_url": "https://wyofile.com",
+   "category": "news",
+   "paywall": "none"
+  },
+  {
+   "name": "Outdoor Life: Public Lands",
+   "site_url": "https://www.outdoorlife.com/category/public-lands-and-waters/",
+   "category": "news",
+   "paywall": "none"
+  },
+  {
+   "name": "Backcountry Hunters & Anglers",
+   "site_url": "https://www.backcountryhunters.org/media",
+   "category": "news",
+   "paywall": "none"
+  },
+  {
+   "name": "Protect Our Winters",
+   "site_url": "https://protectourwinters.org",
+   "category": "news",
+   "paywall": "none"
+  },
+  {
+   "name": "Outdoor Alliance",
+   "site_url": "https://www.outdooralliance.org/blog",
+   "category": "news",
+   "paywall": "none"
+  },
+  {
+   "name": "Public Domain",
+   "site_url": "https://www.publicdomain.media",
+   "category": "news",
+   "paywall": "metered"
+  },
+  {
+   "name": "Mountain Journal",
+   "site_url": "https://mountainjournal.org",
+   "category": "news",
+   "paywall": "none"
+  },
+  {
+   "name": "Blue Ridge Outdoors",
+   "site_url": "https://www.blueridgeoutdoors.com",
+   "category": "news",
+   "paywall": "none"
+  },
+  {
+   "name": "Federal Register: National Park Service",
+   "site_url": "https://www.federalregister.gov/agencies/national-park-service",
+   "category": "news",
+   "paywall": "none"
+  },
+  {
+   "name": "Federal Register: Bureau of Land Management",
+   "site_url": "https://www.federalregister.gov/agencies/land-management-bureau",
+   "category": "news",
+   "paywall": "none"
+  },
+  {
+   "name": "Federal Register: Forest Service",
+   "site_url": "https://www.federalregister.gov/agencies/forest-service",
+   "category": "news",
+   "paywall": "none"
+  },
+  {
+   "name": "bioGraphic",
+   "site_url": "https://www.biographic.com",
+   "category": "culture",
+   "paywall": "none"
+  },
+  {
+   "name": "Sierra",
+   "site_url": "https://www.sierraclub.org/sierra",
+   "category": "culture",
+   "paywall": "none"
+  },
+  {
+   "name": "Emergence Magazine",
+   "site_url": "https://emergencemagazine.org",
+   "category": "culture",
+   "paywall": "none"
+  },
+  {
+   "name": "Atmos",
+   "site_url": "https://atmos.earth",
+   "category": "culture",
+   "paywall": "none"
+  },
+  {
+   "name": "Orion",
+   "site_url": "https://orionmagazine.org",
+   "category": "culture",
+   "paywall": "none"
+  },
+  {
+   "name": "Terrain.org",
+   "site_url": "https://www.terrain.org",
+   "category": "culture",
+   "paywall": "none"
+  },
+  {
+   "name": "Yale Environment 360",
+   "site_url": "https://e360.yale.edu",
+   "category": "culture",
+   "paywall": "none"
+  },
+  {
+   "name": "Longreads",
+   "site_url": "https://longreads.com",
+   "category": "culture",
+   "paywall": "none"
+  },
+  {
+   "name": "Adventure Journal",
+   "site_url": "https://www.adventure-journal.com",
+   "category": "culture",
+   "paywall": "metered"
+  },
+  {
+   "name": "Mountain Gazette",
+   "site_url": "https://mountaingazette.com",
+   "category": "culture",
+   "paywall": "hard"
+  },
+  {
+   "name": "Outside",
+   "site_url": "https://www.outsideonline.com",
+   "category": "culture",
+   "paywall": "metered"
+  },
+  {
+   "name": "Semi-Rad",
+   "site_url": "https://semi-rad.com",
+   "category": "culture",
    "paywall": "none"
   },
   {
