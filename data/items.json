@@ -1,5 +1,5 @@
 {
- "built_at": "2026-11-29T18:45:42.809797+00:00",
+ "built_at": "2026-11-29T18:47:26.494204+00:00",
  "sample": false,
  "items": [
   {
@@ -1807,12 +1807,6 @@
    "paywall": "none"
   },
   {
-   "name": "Proceedings of the National Academy of Sciences",
-   "site_url": "https://www.pnas.org",
-   "category": "research",
-   "paywall": "none"
-  },
-  {
    "name": "The River Radius",
    "site_url": "https://www.theriverradius.com",
    "category": "audio",
@@ -1951,42 +1945,6 @@
    "paywall": "none"
   },
   {
-   "name": "Nature",
-   "site_url": "https://www.nature.com/nature",
-   "category": "research",
-   "paywall": "none"
-  },
-  {
-   "name": "Longreads",
-   "site_url": "https://longreads.com",
-   "category": "culture",
-   "paywall": "none"
-  },
-  {
-   "name": "Adventure Journal",
-   "site_url": "https://www.adventure-journal.com",
-   "category": "culture",
-   "paywall": "metered"
-  },
-  {
-   "name": "Mountain Gazette",
-   "site_url": "https://mountaingazette.com",
-   "category": "culture",
-   "paywall": "hard"
-  },
-  {
-   "name": "Outside",
-   "site_url": "https://www.outsideonline.com",
-   "category": "culture",
-   "paywall": "metered"
-  },
-  {
-   "name": "Semi-Rad",
-   "site_url": "https://semi-rad.com",
-   "category": "culture",
-   "paywall": "none"
-  },
-  {
    "name": "The Trek",
    "site_url": "https://thetrek.co",
    "category": "culture",
@@ -2095,6 +2053,36 @@
    "paywall": "none"
   },
   {
+   "name": "Longreads",
+   "site_url": "https://longreads.com",
+   "category": "culture",
+   "paywall": "none"
+  },
+  {
+   "name": "Adventure Journal",
+   "site_url": "https://www.adventure-journal.com",
+   "category": "culture",
+   "paywall": "metered"
+  },
+  {
+   "name": "Mountain Gazette",
+   "site_url": "https://mountaingazette.com",
+   "category": "culture",
+   "paywall": "hard"
+  },
+  {
+   "name": "Outside",
+   "site_url": "https://www.outsideonline.com",
+   "category": "culture",
+   "paywall": "metered"
+  },
+  {
+   "name": "Semi-Rad",
+   "site_url": "https://semi-rad.com",
+   "category": "culture",
+   "paywall": "none"
+  },
+  {
    "name": "Nature Climate Change",
    "site_url": "https://www.nature.com/nclimate",
    "category": "research",
@@ -2181,6 +2169,18 @@
   {
    "name": "Journal of Public Economics",
    "site_url": "https://www.sciencedirect.com/journal/journal-of-public-economics",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "Proceedings of the National Academy of Sciences",
+   "site_url": "https://www.pnas.org",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "Nature",
+   "site_url": "https://www.nature.com/nature",
    "category": "research",
    "paywall": "none"
   },
