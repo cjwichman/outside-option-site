@@ -8,13 +8,25 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;1,400&display=swap">
 <link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="48x48" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Outside Option">
+<meta property="og:title" content="The Outside Option">
+<meta property="og:description" content="Outdoor information and inspiration. A daily front page of links to original publishers.">
+<meta property="og:url" content="https://outsideoption.org/">
+<meta property="og:image" content="https://outsideoption.org/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
 <div class="page">
   <header class="masthead">
     <div class="masthead-row">
       <div class="masthead-name">
-        <a class="wordmark" href="./">the outside option</a>
+        <a class="wordmark" href="./"><img class="mark" src="favicon.svg" alt="" width="34" height="34">the outside option</a>
         <span class="mono muted tagline" id="tagline">outdoor information and inspiration</span>
       </div>
       <span class="mono muted" id="built"></span>
@@ -29,16 +41,16 @@
   <footer class="footer mono muted">
     <span>all links point to the original publisher.</span>
     <span class="footer-links">
-      <button class="linklike" id="subscribe-toggle" hidden>[weekly email]</button>
       <a class="linklike" href="about.html">[about]</a>
-      <a class="linklike" href="about.html#suggestion-box">[suggestion box]</a>
+      <button class="linklike" id="subscribe-toggle" hidden>[weekly email<span class="beta">beta</span>]</button>
       <a class="linklike" href="https://ko-fi.com/outsideoption" target="_blank" rel="noopener">[tip jar]</a>
+      <a class="linklike" href="https://bsky.app/profile/outsideoption.bsky.social" target="_blank" rel="noopener">[bluesky]</a>
       <a class="linklike" href="archive.html">[archive]</a>
       <a class="linklike" href="sources.html">[sources]</a>
       <button class="linklike" id="auth-toggle" hidden>[sign in]</button>
     </span>
     <form class="signin" id="subscribe" hidden>
-      <label for="subscribe-email">get the outside in your inbox</label>
+      <label for="subscribe-email">get the outside in your inbox<span class="beta">beta</span></label>
       <input id="subscribe-email" type="email" autocomplete="email" required>
       <button class="linklike" type="submit">[subscribe]</button>
       <span id="subscribe-status" role="status"></span>
