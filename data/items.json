@@ -1,7 +1,30 @@
 {
- "built_at": "2026-11-29T21:19:09.757667+00:00",
+ "built_at": "2026-11-30T03:04:28.352810+00:00",
  "sample": false,
  "items": [
+  {
+   "id": 47,
+   "url": "https://undark.org/2026/11/27/review-frenchman-flat",
+   "title": "Review: The Pernicious Fallout From the Early Atomic Testing Era",
+   "blurb": "Reviews a book on early atomic weapons testing in Nevada and the lasting radioactive fallout across the surrounding land.",
+   "summary": null,
+   "source_name": "Undark",
+   "published_at": "2026-11-27T08:00:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://undark.org/wp-content/uploads/2026/11/priscilla-pbs_web.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "lead",
+   "explore": false,
+   "topics": [
+    "public-lands",
+    "culture"
+   ],
+   "format": "book",
+   "paywall": "none"
+  },
   {
    "id": 48,
    "url": "https://undark.org/2026/11/27/sea-level-rise",
@@ -16,7 +39,7 @@
    "duration_min": null,
    "hand_picked": false,
    "curator_note": null,
-   "tier": "lead",
+   "tier": "featured",
    "explore": false,
    "topics": [
     "climate",
@@ -47,29 +70,6 @@
     "snow"
    ],
    "format": "news",
-   "paywall": "none"
-  },
-  {
-   "id": 47,
-   "url": "https://undark.org/2026/11/27/review-frenchman-flat",
-   "title": "Review: The Pernicious Fallout From the Early Atomic Testing Era",
-   "blurb": "Reviews a book on early atomic weapons testing in Nevada and the lasting radioactive fallout across the surrounding land.",
-   "summary": null,
-   "source_name": "Undark",
-   "published_at": "2026-11-27T08:00:00+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://undark.org/wp-content/uploads/2026/11/priscilla-pbs_web.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "featured",
-   "explore": false,
-   "topics": [
-    "public-lands",
-    "culture"
-   ],
-   "format": "book",
    "paywall": "none"
   },
   {
@@ -554,29 +554,6 @@
    "paywall": "none"
   },
   {
-   "id": 246,
-   "url": "https://www.youtube.com/shorts/oyPodppZSzQ",
-   "title": "Whistler Days with Maggie Voisin \ud83c\udde8\ud83c\udde6",
-   "blurb": "A skier profile segment set in Whistler, B.C., taken from a ski film.",
-   "summary": null,
-   "source_name": "Teton Gravity Research (YouTube)",
-   "published_at": "2026-11-28T15:05:47+00:00",
-   "media_type": "film",
-   "thumbnail_url": "https://i4.ytimg.com/vi/oyPodppZSzQ/hqdefault.jpg",
-   "embed_url": "https://www.youtube.com/embed/oyPodppZSzQ",
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "topics": [
-    "snow",
-    "mountain-towns"
-   ],
-   "format": "film",
-   "paywall": "none"
-  },
-  {
    "id": 125,
    "url": "https://atmos.earth/ecological-wisdom/the-world-hasnt-lost-its-magic-weve-stopped-paying-attention",
    "title": "The World Hasn\u2019t Lost Its Magic. We\u2019ve Stopped Paying Attention. | Atmos",
@@ -600,26 +577,26 @@
    "paywall": "none"
   },
   {
-   "id": 9,
-   "url": "https://coloradosun.com/2026/11/26/christmas-tree-permits-colorado",
-   "title": "Want a real Colorado Christmas tree? Here\u2019s where and how to cut your own.",
-   "blurb": "A guide to Colorado's permits for cutting your own Christmas tree on national forest and BLM land.",
+   "id": 246,
+   "url": "https://www.youtube.com/shorts/oyPodppZSzQ",
+   "title": "Whistler Days with Maggie Voisin \ud83c\udde8\ud83c\udde6",
+   "blurb": "A skier profile segment set in Whistler, B.C., taken from a ski film.",
    "summary": null,
-   "source_name": "The Outsider (Colorado Sun)",
-   "published_at": "2026-11-26T11:02:00+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2026/11/San-Isabel_Patricia-Hentosh_23665-scaled.jpg?fit=2560%2C1771&ssl=1",
-   "embed_url": null,
+   "source_name": "Teton Gravity Research (YouTube)",
+   "published_at": "2026-11-28T15:05:47+00:00",
+   "media_type": "film",
+   "thumbnail_url": "https://i4.ytimg.com/vi/oyPodppZSzQ/hqdefault.jpg",
+   "embed_url": "https://www.youtube.com/embed/oyPodppZSzQ",
    "duration_min": null,
    "hand_picked": false,
    "curator_note": null,
    "tier": "river",
    "explore": false,
    "topics": [
-    "public-lands",
-    "hiking"
+    "snow",
+    "mountain-towns"
    ],
-   "format": "news",
+   "format": "film",
    "paywall": "none"
   },
   {
@@ -645,6 +622,29 @@
    ],
    "format": "news",
    "paywall": "metered"
+  },
+  {
+   "id": 9,
+   "url": "https://coloradosun.com/2026/11/26/christmas-tree-permits-colorado",
+   "title": "Want a real Colorado Christmas tree? Here\u2019s where and how to cut your own.",
+   "blurb": "A guide to Colorado's permits for cutting your own Christmas tree on national forest and BLM land.",
+   "summary": null,
+   "source_name": "The Outsider (Colorado Sun)",
+   "published_at": "2026-11-26T11:02:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2026/11/San-Isabel_Patricia-Hentosh_23665-scaled.jpg?fit=2560%2C1771&ssl=1",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "public-lands",
+    "hiking"
+   ],
+   "format": "news",
+   "paywall": "none"
   },
   {
    "id": 166,
@@ -809,29 +809,6 @@
    "paywall": "none"
   },
   {
-   "id": 114,
-   "url": "https://vimeo.com/channels/staffpicks/1249436870",
-   "title": "Ram\u00f3n Who Speaks to Ghosts",
-   "blurb": "A short film follows a man walking the volcanic island of La Palma after an eruption, searching for ghosts with a microphone.",
-   "summary": null,
-   "source_name": "Vimeo Staff Picks",
-   "published_at": "2026-11-25T13:25:10+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://i.vimeocdn.com/video/2230203672-55ae7cae93faf407f4014ba0bcd31160534b1beff96b7f8417d25218c3c61266-d_960?region=us",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "topics": [
-    "culture",
-    "climate"
-   ],
-   "format": "film",
-   "paywall": "none"
-  },
-  {
    "id": 45,
    "url": "https://e360.yale.edu/features/lake-victoria-photo-essay",
    "title": "Troubled Waters: Lake Victoria Faces an Ecological Reckoning",
@@ -852,6 +829,29 @@
     "conservation"
    ],
    "format": "news",
+   "paywall": "none"
+  },
+  {
+   "id": 114,
+   "url": "https://vimeo.com/channels/staffpicks/1249436870",
+   "title": "Ram\u00f3n Who Speaks to Ghosts",
+   "blurb": "A short film follows a man walking the volcanic island of La Palma after an eruption, searching for ghosts with a microphone.",
+   "summary": null,
+   "source_name": "Vimeo Staff Picks",
+   "published_at": "2026-11-25T13:25:10+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://i.vimeocdn.com/video/2230203672-55ae7cae93faf407f4014ba0bcd31160534b1beff96b7f8417d25218c3c61266-d_960?region=us",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "culture",
+    "climate"
+   ],
+   "format": "film",
    "paywall": "none"
   },
   {
@@ -878,6 +878,51 @@
    "paywall": "metered"
   },
   {
+   "id": 30,
+   "url": "https://www.blueridgeoutdoors.com/sponsored-content/24-hours-of-mountain-adventure-in-front-royal-va",
+   "title": "24 Hours of Mountain Adventure in Front Royal, VA",
+   "blurb": "Visitor guide to Front Royal, Virginia, covering nearby trails, Shenandoah National Park access, caves, and the historic downtown.",
+   "summary": null,
+   "source_name": "Blue Ridge Outdoors",
+   "published_at": "2026-11-23T19:46:08+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://www.blueridgeoutdoors.com/wp-content/uploads/2026/11/drone-town-1-scaled.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "mountain-towns",
+    "hiking"
+   ],
+   "format": "essay",
+   "paywall": "none"
+  },
+  {
+   "id": 341,
+   "url": "https://thetrek.co/te-araroa-into-auckland-we-go",
+   "title": "Te Araroa: into Auckland we go!",
+   "blurb": "A hiker reports final rest days and resupply planning before finishing the Te Araroa trail in Auckland.",
+   "summary": null,
+   "source_name": "The Trek",
+   "published_at": "2026-11-30T02:40:30+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://photos.thetrek.co/wp-content/uploads/2026/11/29192514/fa294336-f87b-40b3-8cce-713d71c5911b-700x933.jpeg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "hiking"
+   ],
+   "format": "essay",
+   "paywall": "none"
+  },
+  {
    "id": 62,
    "url": "https://theradavist.com/roll-models-a-bristol-based-bikepacking-mentorship-wtnb-riders",
    "title": "Roll Models: Bristol-Based Bikepacking Mentorship for WTNB Riders \u2013 Hailey Moore",
@@ -899,29 +944,6 @@
     "culture"
    ],
    "format": "news",
-   "paywall": "none"
-  },
-  {
-   "id": 30,
-   "url": "https://www.blueridgeoutdoors.com/sponsored-content/24-hours-of-mountain-adventure-in-front-royal-va",
-   "title": "24 Hours of Mountain Adventure in Front Royal, VA",
-   "blurb": "Visitor guide to Front Royal, Virginia, covering nearby trails, Shenandoah National Park access, caves, and the historic downtown.",
-   "summary": null,
-   "source_name": "Blue Ridge Outdoors",
-   "published_at": "2026-11-23T19:46:08+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://www.blueridgeoutdoors.com/wp-content/uploads/2026/11/drone-town-1-scaled.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "topics": [
-    "mountain-towns",
-    "hiking"
-   ],
-   "format": "essay",
    "paywall": "none"
   },
   {
@@ -949,29 +971,6 @@
    "paywall": "none"
   },
   {
-   "id": 76,
-   "url": "https://bikepacking.com/news/drifts-podcast-intro",
-   "title": "Introducing the Drifts Podcast",
-   "blurb": "A new podcast featuring people whose lives were changed by cycling, told as personal stories.",
-   "summary": null,
-   "source_name": "Bikepacking.com",
-   "published_at": "2026-11-27T14:11:29+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://bikepacking.com/wp-content/uploads/2026/11/drifts-podcast_share.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "topics": [
-    "cycling",
-    "culture"
-   ],
-   "format": "audio",
-   "paywall": "none"
-  },
-  {
    "id": 43,
    "url": "https://biographic.com/how-humans-are-helping-golden-jackals-conquer-europe",
    "title": "How Humans Are Helping Golden Jackals Conquer Europe",
@@ -995,15 +994,15 @@
    "paywall": "none"
   },
   {
-   "id": 165,
-   "url": "https://www.powder.com/news/pre-season-training-skiing-op-ed",
-   "title": "Is Training Before Ski Season Worth It, or Have We Lost the Plot?",
-   "blurb": "A look at whether strength training before the ski season is useful, and when extra preparation stops helping.",
+   "id": 76,
+   "url": "https://bikepacking.com/news/drifts-podcast-intro",
+   "title": "Introducing the Drifts Podcast",
+   "blurb": "A new podcast featuring people whose lives were changed by cycling, told as personal stories.",
    "summary": null,
-   "source_name": "Powder",
-   "published_at": "2026-11-29T09:33:00+00:00",
+   "source_name": "Bikepacking.com",
+   "published_at": "2026-11-27T14:11:29+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNTAw/untitled.jpg?profile=rss&x=52&y=91",
+   "thumbnail_url": "https://bikepacking.com/wp-content/uploads/2026/11/drifts-podcast_share.jpg",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -1011,32 +1010,10 @@
    "tier": "river",
    "explore": false,
    "topics": [
-    "snow",
+    "cycling",
     "culture"
    ],
-   "format": "opinion",
-   "paywall": "none"
-  },
-  {
-   "id": 210,
-   "url": "https://thetrek.co/the-addiction-only-long-distance-hikers-will-understand",
-   "title": "The \u201cAddiction\u201d Only Long-Distance Hikers Will Understand",
-   "blurb": "A hiker reflects on finishing a Camino walk and recalls the last day of a long Appalachian Trail hike.",
-   "summary": null,
-   "source_name": "The Trek",
-   "published_at": "2026-11-29T14:57:27+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://photos.thetrek.co/wp-content/uploads/2026/11/21091516/IMG_20260622_170644718_HDR-scaled-e1795277855225-700x480.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "topics": [
-    "hiking"
-   ],
-   "format": "essay",
+   "format": "audio",
    "paywall": "none"
   },
   {
@@ -1060,6 +1037,29 @@
     "policy"
    ],
    "format": "maps-data",
+   "paywall": "none"
+  },
+  {
+   "id": 165,
+   "url": "https://www.powder.com/news/pre-season-training-skiing-op-ed",
+   "title": "Is Training Before Ski Season Worth It, or Have We Lost the Plot?",
+   "blurb": "A look at whether strength training before the ski season is useful, and when extra preparation stops helping.",
+   "summary": null,
+   "source_name": "Powder",
+   "published_at": "2026-11-29T09:33:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNTAw/untitled.jpg?profile=rss&x=52&y=91",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "snow",
+    "culture"
+   ],
+   "format": "opinion",
    "paywall": "none"
   },
   {
@@ -1341,15 +1341,15 @@
    "paywall": "none"
   },
   {
-   "id": 34,
-   "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23998/written-determination-bicycle-use-at-kennesaw-mountain-national-battlefield-park",
-   "title": "Written Determination: Bicycle Use at Kennesaw Mountain National Battlefield Park",
-   "blurb": "Park Service finding allowing bikes on about 0.85 miles of multi-use trails at Kennesaw Mountain battlefield park.",
+   "id": 210,
+   "url": "https://thetrek.co/the-addiction-only-long-distance-hikers-will-understand",
+   "title": "The \u201cAddiction\u201d Only Long-Distance Hikers Will Understand",
+   "blurb": "A hiker reflects on finishing a Camino walk and recalls the last day of a long Appalachian Trail hike.",
    "summary": null,
-   "source_name": "Federal Register: National Park Service",
-   "published_at": "2026-11-25T05:00:00+00:00",
+   "source_name": "The Trek",
+   "published_at": "2026-11-29T14:57:27+00:00",
    "media_type": "article",
-   "thumbnail_url": null,
+   "thumbnail_url": "https://photos.thetrek.co/wp-content/uploads/2026/11/21091516/IMG_20260622_170644718_HDR-scaled-e1795277855225-700x480.jpg",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -1357,34 +1357,9 @@
    "tier": "river",
    "explore": false,
    "topics": [
-    "cycling",
-    "parks",
-    "public-lands"
+    "hiking"
    ],
-   "format": "notice",
-   "paywall": "none"
-  },
-  {
-   "id": 337,
-   "url": "https://open.spotify.com/episode/5snHQc7aGCJEUOsquK4x4U",
-   "title": "The Living Legacy of Doug Fesler, Founder of The Alaska Avalanche School",
-   "blurb": "Jill Fredston recounts the early years of the Alaska Avalanche School and the field methods Doug Fesler helped develop.",
-   "summary": null,
-   "source_name": "The Avalanche Hour",
-   "published_at": "2026-11-25T00:00:00+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://i.scdn.co/image/ab6765630000ba8aa2c5714163e9b7cd0a518b3e",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "topics": [
-    "snow",
-    "culture"
-   ],
-   "format": "audio",
+   "format": "essay",
    "paywall": "none"
   },
   {
@@ -1411,6 +1386,30 @@
    "paywall": "none"
   },
   {
+   "id": 34,
+   "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23998/written-determination-bicycle-use-at-kennesaw-mountain-national-battlefield-park",
+   "title": "Written Determination: Bicycle Use at Kennesaw Mountain National Battlefield Park",
+   "blurb": "Park Service finding allowing bikes on about 0.85 miles of multi-use trails at Kennesaw Mountain battlefield park.",
+   "summary": null,
+   "source_name": "Federal Register: National Park Service",
+   "published_at": "2026-11-25T05:00:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": null,
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "cycling",
+    "parks",
+    "public-lands"
+   ],
+   "format": "notice",
+   "paywall": "none"
+  },
+  {
    "id": 232,
    "url": "https://www.pcta.org/2026/volunteer-spotlight-meet-abel-rivera-99067",
    "title": "Volunteer Spotlight: Meet Abel Rivera",
@@ -1434,15 +1433,15 @@
    "paywall": "none"
   },
   {
-   "id": 211,
-   "url": "https://thetrek.co/appalachian-trail/harper-larker",
-   "title": "Harper Larker",
-   "blurb": "A hiker logs a trail day covering miles near the end of a hike and meets familiar people on the way.",
+   "id": 337,
+   "url": "https://open.spotify.com/episode/5snHQc7aGCJEUOsquK4x4U",
+   "title": "The Living Legacy of Doug Fesler, Founder of The Alaska Avalanche School",
+   "blurb": "Jill Fredston recounts the early years of the Alaska Avalanche School and the field methods Doug Fesler helped develop.",
    "summary": null,
-   "source_name": "The Trek",
-   "published_at": "2026-11-29T12:00:10+00:00",
+   "source_name": "The Avalanche Hour",
+   "published_at": "2026-11-25T00:00:00+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://photos.thetrek.co/wp-content/uploads/2026/11/22062405/IMG_5609-700x394.jpeg",
+   "thumbnail_url": "https://i.scdn.co/image/ab6765630000ba8aa2c5714163e9b7cd0a518b3e",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -1450,9 +1449,10 @@
    "tier": "river",
    "explore": false,
    "topics": [
-    "hiking"
+    "snow",
+    "culture"
    ],
-   "format": "essay",
+   "format": "audio",
    "paywall": "none"
   },
   {
@@ -1546,52 +1546,6 @@
    "paywall": "none"
   },
   {
-   "id": 55,
-   "url": "https://www.outsideonline.com/outdoor-adventure/hiking-and-backpacking/unapproved-trail-work",
-   "title": "My Local Trail Is Crumbling. Should I Fix It Without Approval?",
-   "blurb": "An expert advises on when informal trail repair by volunteers is acceptable, prompted by a debate over a Mount Baldy incident.",
-   "summary": null,
-   "source_name": "Outside",
-   "published_at": "2026-11-27T09:01:28+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://cdn.outsideonline.com/wp-content/uploads/2026/11/Trail1.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "topics": [
-    "public-lands",
-    "hiking"
-   ],
-   "format": "opinion",
-   "paywall": "metered"
-  },
-  {
-   "id": 230,
-   "url": "https://sectionhiker.com/black-friday-25-great-backpacking-gifts",
-   "title": "25 Great Backpacking Gifts for $25 or Less",
-   "blurb": "A list of 25 backpacking gear items priced at $25 or less, with brief notes on each item's usefulness.",
-   "summary": null,
-   "source_name": "Section Hiker",
-   "published_at": "2026-11-27T06:30:26+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://sectionhiker.com/wp-content/uploads/thumbskeep/2021/10/25-Gift-Ideas-300.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "topics": [
-    "gear",
-    "hiking"
-   ],
-   "format": "news",
-   "paywall": "none"
-  },
-  {
    "id": 4,
    "url": "https://www.hcn.org/articles/oil-and-gas-leases-in-western-wyoming-mountains-threaten-treasured-wildlife-habitat",
    "title": "Oil and gas leases in western Wyoming mountains threaten treasured wildlife habitat",
@@ -1616,6 +1570,29 @@
    "paywall": "metered"
   },
   {
+   "id": 55,
+   "url": "https://www.outsideonline.com/outdoor-adventure/hiking-and-backpacking/unapproved-trail-work",
+   "title": "My Local Trail Is Crumbling. Should I Fix It Without Approval?",
+   "blurb": "An expert advises on when informal trail repair by volunteers is acceptable, prompted by a debate over a Mount Baldy incident.",
+   "summary": null,
+   "source_name": "Outside",
+   "published_at": "2026-11-27T09:01:28+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://cdn.outsideonline.com/wp-content/uploads/2026/11/Trail1.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "public-lands",
+    "hiking"
+   ],
+   "format": "opinion",
+   "paywall": "metered"
+  },
+  {
    "id": 184,
    "url": "https://www.skimag.com/gear/ski-boot-reviews/ski-boots-that-fit-bootfitter-search",
    "title": "The 7 Most Desperate Things I\u2019ve Done in My Search for Ski Boots That Fit",
@@ -1637,6 +1614,29 @@
    ],
    "format": "essay",
    "paywall": "metered"
+  },
+  {
+   "id": 230,
+   "url": "https://sectionhiker.com/black-friday-25-great-backpacking-gifts",
+   "title": "25 Great Backpacking Gifts for $25 or Less",
+   "blurb": "A list of 25 backpacking gear items priced at $25 or less, with brief notes on each item's usefulness.",
+   "summary": null,
+   "source_name": "Section Hiker",
+   "published_at": "2026-11-27T06:30:26+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://sectionhiker.com/wp-content/uploads/thumbskeep/2021/10/25-Gift-Ideas-300.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "gear",
+    "hiking"
+   ],
+   "format": "news",
+   "paywall": "none"
   },
   {
    "id": 126,
@@ -1730,6 +1730,30 @@
    "paywall": "none"
   },
   {
+   "id": 274,
+   "url": "https://www.onxmaps.com/hunt/blog/flooded-corn-field-duck-hunting",
+   "title": "Flooded Corn | Field Duck Hunting | onX Hunt",
+   "blurb": "Explains the science, law, and arguments around hunting ducks over flooded cornfields.",
+   "summary": null,
+   "source_name": "onX",
+   "published_at": "2026-11-23T20:27:22+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://www.onxmaps.com/wp-content/uploads/sites/15/2026/11/Ht-26-FloodedCorn-Blog-FeatureImage-907x474-1.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "fishing-hunting",
+    "wildlife",
+    "policy"
+   ],
+   "format": "essay",
+   "paywall": "none"
+  },
+  {
    "id": 248,
    "url": "https://www.youtube.com/shorts/2FpiqIO6zro",
    "title": "Nick McNutt's Whistler Home Turf",
@@ -1753,15 +1777,15 @@
    "paywall": "none"
   },
   {
-   "id": 274,
-   "url": "https://www.onxmaps.com/hunt/blog/flooded-corn-field-duck-hunting",
-   "title": "Flooded Corn | Field Duck Hunting | onX Hunt",
-   "blurb": "Explains the science, law, and arguments around hunting ducks over flooded cornfields.",
+   "id": 342,
+   "url": "https://snowbrains.com/lucas-braathen-wins-giant-slalom-at-copper-mountain-co",
+   "title": "Lucas Braathen Wins Giant Slalom at Copper Mountain, CO",
+   "blurb": "Lucas Braathen wins the giant slalom at Copper Mountain, Colorado, after overnight crews slipped snow off the course.",
    "summary": null,
-   "source_name": "onX",
-   "published_at": "2026-11-23T20:27:22+00:00",
+   "source_name": "SnowBrains",
+   "published_at": "2026-11-30T01:16:02+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://www.onxmaps.com/wp-content/uploads/sites/15/2026/11/Ht-26-FloodedCorn-Blog-FeatureImage-907x474-1.jpg",
+   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/11/IMG_5252-e1796001122729.jpeg",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -1769,11 +1793,9 @@
    "tier": "river",
    "explore": false,
    "topics": [
-    "fishing-hunting",
-    "wildlife",
-    "policy"
+    "snow"
    ],
-   "format": "essay",
+   "format": "news",
    "paywall": "none"
   },
   {
@@ -1846,15 +1868,15 @@
    "paywall": "none"
   },
   {
-   "id": 306,
-   "url": "https://snowbrains.com/snowbrains-forecast-the-week-ahead-in-western-north-america-brings-early-snow-to-the-sierra-and-cascades",
-   "title": "SnowBrains Forecast: The Week Ahead in Western North America Brings Early Snow to the Sierra and Cascades",
-   "blurb": "SnowBrains forecasts early-week snow for the Sierra, Oregon Cascades, southern British Columbia, and Idaho.",
+   "id": 211,
+   "url": "https://thetrek.co/appalachian-trail/harper-larker",
+   "title": "Harper Larker",
+   "blurb": "A hiker logs a trail day covering miles near the end of a hike and meets familiar people on the way.",
    "summary": null,
-   "source_name": "SnowBrains",
-   "published_at": "2026-11-29T16:04:48+00:00",
+   "source_name": "The Trek",
+   "published_at": "2026-11-29T12:00:10+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/11/forecast-81.png",
+   "thumbnail_url": "https://photos.thetrek.co/wp-content/uploads/2026/11/22062405/IMG_5609-700x394.jpeg",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -1862,9 +1884,9 @@
    "tier": "river",
    "explore": false,
    "topics": [
-    "snow"
+    "hiking"
    ],
-   "format": "news",
+   "format": "essay",
    "paywall": "none"
   },
   {
@@ -1888,28 +1910,6 @@
     "culture"
    ],
    "format": "notice",
-   "paywall": "none"
-  },
-  {
-   "id": 212,
-   "url": "https://thetrek.co/pacific-crest-trail/pct-days-130-to-138-the-final-installment",
-   "title": "PCT Days 130 to 138: The Final Installment",
-   "blurb": "The final installment of a Pacific Crest Trail blog covers the last days of a hike and the difficulty of writing them up.",
-   "summary": null,
-   "source_name": "The Trek",
-   "published_at": "2026-11-29T06:43:02+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://photos.thetrek.co/wp-content/uploads/2026/11/28234253/IMG_9136-700x525.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "topics": [
-    "hiking"
-   ],
-   "format": "essay",
    "paywall": "none"
   },
   {
@@ -1983,6 +1983,52 @@
    "paywall": "none"
   },
   {
+   "id": 5,
+   "url": "https://www.hcn.org/issues/58-11/sabotaging-squirrels-screams-vs-screens-geek-week-and-fungus-fests",
+   "title": "Sabotaging squirrels, screams vs. screens, Geek Week and Fungus Fests",
+   "blurb": "A regional roundup of miscellaneous local news items, from squirrel mischief to festivals.",
+   "summary": null,
+   "source_name": "High Country News",
+   "published_at": "2026-11-19T08:45:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://www.hcn.org/wp-content/uploads/2026/10/heard-58-11_1.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "culture"
+   ],
+   "format": "news",
+   "paywall": "metered"
+  },
+  {
+   "id": 329,
+   "url": "https://www.republic.land/the-parks-that-never-were",
+   "title": "The Parks that Never Were",
+   "blurb": "A documentary tours American landscapes that were proposed as national parks but never received the designation.",
+   "summary": null,
+   "source_name": "RE:PUBLIC",
+   "published_at": "2026-11-17T12:00:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://storage.ghost.io/c/b7/09/b709423e-b79b-4d73-8928-f72bc49bbb9e/content/images/2026/11/Lake-Tahoe.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "parks",
+    "public-lands",
+    "culture"
+   ],
+   "format": "film",
+   "paywall": "none"
+  },
+  {
    "id": 299,
    "url": "https://www.youtube.com/watch?v=IAubMqwPl2g",
    "title": "RONGO | Off the road again.",
@@ -2004,6 +2050,29 @@
     "culture"
    ],
    "format": "film",
+   "paywall": "none"
+  },
+  {
+   "id": 231,
+   "url": "https://sectionhiker.com/26winter-bivy-sack-guide",
+   "title": "Winter Bivy Sack Guide (2026)",
+   "blurb": "An explainer on winter bivy sacks, their origins, and when they suit backpackers, hunters, and backcountry skiers.",
+   "summary": null,
+   "source_name": "Section Hiker",
+   "published_at": "2026-11-25T06:30:19+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://sectionhiker.com/wp-content/uploads/thumbskeep/2020/12/Winter-Bivy-Sack-Guide.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "gear",
+    "snow"
+   ],
+   "format": "essay",
    "paywall": "none"
   },
   {
@@ -2052,15 +2121,15 @@
    "paywall": "none"
   },
   {
-   "id": 5,
-   "url": "https://www.hcn.org/issues/58-11/sabotaging-squirrels-screams-vs-screens-geek-week-and-fungus-fests",
-   "title": "Sabotaging squirrels, screams vs. screens, Geek Week and Fungus Fests",
-   "blurb": "A regional roundup of miscellaneous local news items, from squirrel mischief to festivals.",
+   "id": 58,
+   "url": "https://semi-rad.com/2026/11/you-can-put-anything-in-a-frame",
+   "title": "You Can Put Anything In A Frame",
+   "blurb": "A personal essay about unexpected finds, with no clear connection to outdoor life.",
    "summary": null,
-   "source_name": "High Country News",
-   "published_at": "2026-11-19T08:45:00+00:00",
+   "source_name": "Semi-Rad",
+   "published_at": "2026-11-19T12:00:29+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://www.hcn.org/wp-content/uploads/2026/10/heard-58-11_1.jpg",
+   "thumbnail_url": "https://i0.wp.com/semi-rad.com/wp-content/uploads/2026/11/vine-1.jpg?fit=1500%2C844&ssl=1",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -2069,53 +2138,6 @@
    "explore": false,
    "topics": [
     "culture"
-   ],
-   "format": "news",
-   "paywall": "metered"
-  },
-  {
-   "id": 329,
-   "url": "https://www.republic.land/the-parks-that-never-were",
-   "title": "The Parks that Never Were",
-   "blurb": "A documentary tours American landscapes that were proposed as national parks but never received the designation.",
-   "summary": null,
-   "source_name": "RE:PUBLIC",
-   "published_at": "2026-11-17T12:00:00+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://storage.ghost.io/c/b7/09/b709423e-b79b-4d73-8928-f72bc49bbb9e/content/images/2026/11/Lake-Tahoe.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "topics": [
-    "parks",
-    "public-lands",
-    "culture"
-   ],
-   "format": "film",
-   "paywall": "none"
-  },
-  {
-   "id": 231,
-   "url": "https://sectionhiker.com/26winter-bivy-sack-guide",
-   "title": "Winter Bivy Sack Guide (2026)",
-   "blurb": "An explainer on winter bivy sacks, their origins, and when they suit backpackers, hunters, and backcountry skiers.",
-   "summary": null,
-   "source_name": "Section Hiker",
-   "published_at": "2026-11-25T06:30:19+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://sectionhiker.com/wp-content/uploads/thumbskeep/2020/12/Winter-Bivy-Sack-Guide.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "topics": [
-    "gear",
-    "snow"
    ],
    "format": "essay",
    "paywall": "none"
@@ -2141,28 +2163,6 @@
     "gear"
    ],
    "format": "news",
-   "paywall": "none"
-  },
-  {
-   "id": 58,
-   "url": "https://semi-rad.com/2026/11/you-can-put-anything-in-a-frame",
-   "title": "You Can Put Anything In A Frame",
-   "blurb": "A personal essay about unexpected finds, with no clear connection to outdoor life.",
-   "summary": null,
-   "source_name": "Semi-Rad",
-   "published_at": "2026-11-19T12:00:29+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://i0.wp.com/semi-rad.com/wp-content/uploads/2026/11/vine-1.jpg?fit=1500%2C844&ssl=1",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "topics": [
-    "culture"
-   ],
-   "format": "essay",
    "paywall": "none"
   },
   {
@@ -2211,6 +2211,29 @@
    "paywall": "none"
   },
   {
+   "id": 102,
+   "url": "https://www.climbing.com/skills/intrusive-thoughts",
+   "title": "What Climbers Should Know About Intrusive Thoughts",
+   "blurb": "Advice on how climbers can handle unwanted, intrusive thoughts that arise while on a wall.",
+   "summary": null,
+   "source_name": "Climbing",
+   "published_at": "2026-11-24T10:26:11+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://cdn.climbing.com/wp-content/uploads/2026/11/IMG_3990.jpeg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "climbing",
+    "culture"
+   ],
+   "format": "essay",
+   "paywall": "metered"
+  },
+  {
    "id": 221,
    "url": "https://www.backpacker.com/trips/the-9-best-hiking-towns-to-spend-your-holidays-in",
    "title": "The 9 Best Hiking Towns to Spend Your Holidays In",
@@ -2234,15 +2257,15 @@
    "paywall": "metered"
   },
   {
-   "id": 102,
-   "url": "https://www.climbing.com/skills/intrusive-thoughts",
-   "title": "What Climbers Should Know About Intrusive Thoughts",
-   "blurb": "Advice on how climbers can handle unwanted, intrusive thoughts that arise while on a wall.",
+   "id": 306,
+   "url": "https://snowbrains.com/snowbrains-forecast-the-week-ahead-in-western-north-america-brings-early-snow-to-the-sierra-and-cascades",
+   "title": "SnowBrains Forecast: The Week Ahead in Western North America Brings Early Snow to the Sierra and Cascades",
+   "blurb": "SnowBrains forecasts early-week snow for the Sierra, Oregon Cascades, southern British Columbia, and Idaho.",
    "summary": null,
-   "source_name": "Climbing",
-   "published_at": "2026-11-24T10:26:11+00:00",
+   "source_name": "SnowBrains",
+   "published_at": "2026-11-29T16:04:48+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://cdn.climbing.com/wp-content/uploads/2026/11/IMG_3990.jpeg",
+   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/11/forecast-81.png",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -2250,11 +2273,32 @@
    "tier": "river",
    "explore": false,
    "topics": [
-    "climbing",
-    "culture"
+    "snow"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
+   "id": 212,
+   "url": "https://thetrek.co/pacific-crest-trail/pct-days-130-to-138-the-final-installment",
+   "title": "PCT Days 130 to 138: The Final Installment",
+   "blurb": "The final installment of a Pacific Crest Trail blog covers the last days of a hike and the difficulty of writing them up.",
+   "summary": null,
+   "source_name": "The Trek",
+   "published_at": "2026-11-29T06:43:02+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://photos.thetrek.co/wp-content/uploads/2026/11/28234253/IMG_9136-700x525.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "hiking"
    ],
    "format": "essay",
-   "paywall": "metered"
+   "paywall": "none"
   },
   {
    "id": 304,
@@ -2280,28 +2324,6 @@
    "paywall": "none"
   },
   {
-   "id": 188,
-   "url": "https://snowbrains.com/wheres-the-snow-north-americas-7-day-powder-finder-forecast-nov-29-26",
-   "title": "Where\u2019s the Snow? North America\u2019s 7-Day Powder Finder Forecast",
-   "blurb": "A seven-day snowfall forecast for North American ski areas, showing where fresh powder is likely.",
-   "summary": null,
-   "source_name": "SnowBrains",
-   "published_at": "2026-11-29T13:41:19+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/02/kirkwood-powder-sun.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "topics": [
-    "snow"
-   ],
-   "format": "news",
-   "paywall": "none"
-  },
-  {
    "id": 339,
    "url": "https://backpackerradio.libsyn.com/ultralight-tips-gear-and-philosophies-with-ezra-from-extra-ultralight-bpr-384",
    "title": "Ultralight Tips, Gear, and Philosophies with Ezra from Extra Ultralight (BPR #384)",
@@ -2322,29 +2344,6 @@
     "gear"
    ],
    "format": "audio",
-   "paywall": "none"
-  },
-  {
-   "id": 200,
-   "url": "https://slushthemagazine.com/blogs/features/rome-snowboards-presents-bedlam",
-   "title": "Rome Snowboards Presents \"Bedlam\"",
-   "blurb": "A snowboard video featuring a group of riders filmed for a board brand's team.",
-   "summary": null,
-   "source_name": "Slush",
-   "published_at": "2026-11-24T22:58:00+00:00",
-   "media_type": "article",
-   "thumbnail_url": "http://slushthemagazine.com/cdn/shop/articles/DSe4DduM-uo-HD_1200x1200.jpg?v=1795549278",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "topics": [
-    "snow",
-    "culture"
-   ],
-   "format": "film",
    "paywall": "none"
   },
   {
@@ -2372,15 +2371,15 @@
    "paywall": "none"
   },
   {
-   "id": 214,
-   "url": "https://thetrek.co/overdue-for-a-long-hike",
-   "title": "Overdue for a long hike!",
-   "blurb": "A hiker announces plans for a thru-hike of the Eastern Continental Trail beginning in February 2027.",
+   "id": 200,
+   "url": "https://slushthemagazine.com/blogs/features/rome-snowboards-presents-bedlam",
+   "title": "Rome Snowboards Presents \"Bedlam\"",
+   "blurb": "A snowboard video featuring a group of riders filmed for a board brand's team.",
    "summary": null,
-   "source_name": "The Trek",
-   "published_at": "2026-11-28T15:44:03+00:00",
+   "source_name": "Slush",
+   "published_at": "2026-11-24T22:58:00+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://photos.thetrek.co/wp-content/uploads/2026/11/28081351/IMG_3231-700x525.jpeg",
+   "thumbnail_url": "http://slushthemagazine.com/cdn/shop/articles/DSe4DduM-uo-HD_1200x1200.jpg?v=1795549278",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -2388,10 +2387,34 @@
    "tier": "river",
    "explore": false,
    "topics": [
-    "hiking"
+    "snow",
+    "culture"
    ],
-   "format": "essay",
+   "format": "film",
    "paywall": "none"
+  },
+  {
+   "id": 3,
+   "url": "https://www.hcn.org/issues/58-11/how-wyoming-won-the-battle-against-blowing-snow",
+   "title": "How Wyoming won the battle against blowing snow",
+   "blurb": "A look at how Wyoming settled on a snow fence design that works, after many failed attempts.",
+   "summary": null,
+   "source_name": "High Country News",
+   "published_at": "2026-11-20T09:00:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://i0.wp.com/www.hcn.org/wp-content/uploads/2026/10/snow-fence-58-11_1.jpg?fit=2400%2C1855&quality=100&ssl=1",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "snow",
+    "policy"
+   ],
+   "format": "news",
+   "paywall": "metered"
   },
   {
    "id": 170,
@@ -2485,29 +2508,6 @@
    "paywall": "none"
   },
   {
-   "id": 3,
-   "url": "https://www.hcn.org/issues/58-11/how-wyoming-won-the-battle-against-blowing-snow",
-   "title": "How Wyoming won the battle against blowing snow",
-   "blurb": "A look at how Wyoming settled on a snow fence design that works, after many failed attempts.",
-   "summary": null,
-   "source_name": "High Country News",
-   "published_at": "2026-11-20T09:00:00+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://i0.wp.com/www.hcn.org/wp-content/uploads/2026/10/snow-fence-58-11_1.jpg?fit=2400%2C1855&quality=100&ssl=1",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "topics": [
-    "snow",
-    "policy"
-   ],
-   "format": "news",
-   "paywall": "metered"
-  },
-  {
    "id": 336,
    "url": "https://dirtbagdiaries.com/craig-matthews",
    "title": "Craig Matthews: The Optimist",
@@ -2532,28 +2532,6 @@
    "paywall": "none"
   },
   {
-   "id": 63,
-   "url": "https://theradavist.com/were-thankful-for-our-readership",
-   "title": "We\u2019re Thankful For Our Readership!",
-   "blurb": "A thank-you message from a cycling publication announcing a day off and asking for reader support.",
-   "summary": null,
-   "source_name": "The Radavist",
-   "published_at": "2026-11-26T16:44:20+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://images.theradavist.com/uploads/2026/11/Mount-Lemmon-2026-6.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "topics": [
-    "culture"
-   ],
-   "format": "notice",
-   "paywall": "none"
-  },
-  {
    "id": 107,
    "url": "https://paddlingmag.com/skills/trip-planning/weather-forecasting",
    "title": "How To Read The Weather: 4 Forecasting Clues Every Paddler Should Know",
@@ -2574,6 +2552,28 @@
     "water"
    ],
    "format": "essay",
+   "paywall": "none"
+  },
+  {
+   "id": 63,
+   "url": "https://theradavist.com/were-thankful-for-our-readership",
+   "title": "We\u2019re Thankful For Our Readership!",
+   "blurb": "A thank-you message from a cycling publication announcing a day off and asking for reader support.",
+   "summary": null,
+   "source_name": "The Radavist",
+   "published_at": "2026-11-26T16:44:20+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://images.theradavist.com/uploads/2026/11/Mount-Lemmon-2026-6.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "culture"
+   ],
+   "format": "notice",
    "paywall": "none"
   },
   {
@@ -2669,6 +2669,29 @@
    "paywall": "none"
   },
   {
+   "id": 275,
+   "url": "https://www.onxmaps.com/hunt/blog/extend-your-hunting-season",
+   "title": "Late-Season Hunting: 5 Ways to Extend Your Season",
+   "blurb": "A planning guide to five late-season hunting options, covering season timing, tags, and land access.",
+   "summary": null,
+   "source_name": "onX",
+   "published_at": "2026-11-20T21:55:06+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://www.onxmaps.com/wp-content/uploads/sites/15/2026/11/Ht-26-4-Late-Season-Hunts-Blog-FeatureImage-907x474-1.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "fishing-hunting",
+    "public-lands"
+   ],
+   "format": "essay",
+   "paywall": "none"
+  },
+  {
    "id": 109,
    "url": "https://loe.org/shows/shows.html?programID=26-P13-00047",
    "title": "Climate Voters in the Midterms, Oceans at \u2018The Blue COP\u2019, A Native Perspective of the First Thanksgiving and more.",
@@ -2693,15 +2716,15 @@
    "paywall": "none"
   },
   {
-   "id": 275,
-   "url": "https://www.onxmaps.com/hunt/blog/extend-your-hunting-season",
-   "title": "Late-Season Hunting: 5 Ways to Extend Your Season",
-   "blurb": "A planning guide to five late-season hunting options, covering season timing, tags, and land access.",
+   "id": 188,
+   "url": "https://snowbrains.com/wheres-the-snow-north-americas-7-day-powder-finder-forecast-nov-29-26",
+   "title": "Where\u2019s the Snow? North America\u2019s 7-Day Powder Finder Forecast",
+   "blurb": "A seven-day snowfall forecast for North American ski areas, showing where fresh powder is likely.",
    "summary": null,
-   "source_name": "onX",
-   "published_at": "2026-11-20T21:55:06+00:00",
+   "source_name": "SnowBrains",
+   "published_at": "2026-11-29T13:41:19+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://www.onxmaps.com/wp-content/uploads/sites/15/2026/11/Ht-26-4-Late-Season-Hunts-Blog-FeatureImage-907x474-1.jpg",
+   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/02/kirkwood-powder-sun.jpg",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -2709,10 +2732,9 @@
    "tier": "river",
    "explore": false,
    "topics": [
-    "fishing-hunting",
-    "public-lands"
+    "snow"
    ],
-   "format": "essay",
+   "format": "news",
    "paywall": "none"
   },
   {
@@ -2740,37 +2762,15 @@
    "paywall": "metered"
   },
   {
-   "id": 190,
-   "url": "https://snowbrains.com/shiffrin-moltzan-killington-world-cup-giant-slalom-podium-alice-robinson",
-   "title": "Shiffrin and Moltzan Put Team USA on the Killington GS Podium Behind New Zealand\u2019s Alice Robinson",
-   "blurb": "Race report from a World Cup giant slalom at Killington, with results and muddy base conditions noted.",
-   "summary": null,
-   "source_name": "SnowBrains",
-   "published_at": "2026-11-29T07:15:16+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/11/Stifel-World-Cup-Killington-Vermont-2026-e1795917138382.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "topics": [
-    "snow"
-   ],
-   "format": "news",
-   "paywall": "none"
-  },
-  {
-   "id": 215,
-   "url": "https://thetrek.co/700-camino-miles-secret-shortcuts-and-our-final-walk-to-esposende",
-   "title": "700 Camino Miles, Secret Shortcuts, and Our Final Walk to Esposende",
-   "blurb": "A daily Camino log covers the final walk into Esposende, including shortcuts and miles walked that day.",
+   "id": 214,
+   "url": "https://thetrek.co/overdue-for-a-long-hike",
+   "title": "Overdue for a long hike!",
+   "blurb": "A hiker announces plans for a thru-hike of the Eastern Continental Trail beginning in February 2027.",
    "summary": null,
    "source_name": "The Trek",
-   "published_at": "2026-11-28T15:07:21+00:00",
+   "published_at": "2026-11-28T15:44:03+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://photos.thetrek.co/wp-content/uploads/2026/11/21084844/IMG_20260620_110040636_HDR-scaled-e1795276418906-700x891.jpg",
+   "thumbnail_url": "https://photos.thetrek.co/wp-content/uploads/2026/11/28081351/IMG_3231-700x525.jpeg",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -2989,6 +2989,50 @@
    "paywall": "none"
   },
   {
+   "id": 190,
+   "url": "https://snowbrains.com/shiffrin-moltzan-killington-world-cup-giant-slalom-podium-alice-robinson",
+   "title": "Shiffrin and Moltzan Put Team USA on the Killington GS Podium Behind New Zealand\u2019s Alice Robinson",
+   "blurb": "Race report from a World Cup giant slalom at Killington, with results and muddy base conditions noted.",
+   "summary": null,
+   "source_name": "SnowBrains",
+   "published_at": "2026-11-29T07:15:16+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/11/Stifel-World-Cup-Killington-Vermont-2026-e1795917138382.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "snow"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
+   "id": 215,
+   "url": "https://thetrek.co/700-camino-miles-secret-shortcuts-and-our-final-walk-to-esposende",
+   "title": "700 Camino Miles, Secret Shortcuts, and Our Final Walk to Esposende",
+   "blurb": "A daily Camino log covers the final walk into Esposende, including shortcuts and miles walked that day.",
+   "summary": null,
+   "source_name": "The Trek",
+   "published_at": "2026-11-28T15:07:21+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://photos.thetrek.co/wp-content/uploads/2026/11/21084844/IMG_20260620_110040636_HDR-scaled-e1795276418906-700x891.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "hiking"
+   ],
+   "format": "essay",
+   "paywall": "none"
+  },
+  {
    "id": 330,
    "url": "https:www.theriverradius.com",
    "title": "Rivers That Never Meet the Ocean - What is a River 2026",
@@ -3035,28 +3079,6 @@
    "paywall": "none"
   },
   {
-   "id": 216,
-   "url": "https://thetrek.co/day-41-the-next-chapter",
-   "title": "Day 41: The Next Chapter",
-   "blurb": "A hiker describes returning home from the Camino and recovering from illness in her own bed.",
-   "summary": null,
-   "source_name": "The Trek",
-   "published_at": "2026-11-28T14:21:24+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://photos.thetrek.co/wp-content/uploads/2026/11/14102609/drinks-w-michael-scaled-e1794677303307-700x638.jpeg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "topics": [
-    "hiking"
-   ],
-   "format": "essay",
-   "paywall": "none"
-  },
-  {
    "id": 250,
    "url": "https://www.youtube.com/shorts/ji3oOgb2J1o",
    "title": "The Japanese Powder Dream",
@@ -3098,28 +3120,6 @@
    "topics": [
     "public-lands",
     "policy"
-   ],
-   "format": "news",
-   "paywall": "none"
-  },
-  {
-   "id": 191,
-   "url": "https://snowbrains.com/snowbrains-forecast-bc-alberta-storm-brings-nearly-20-cm-to-revelstoke",
-   "title": "SnowBrains Forecast: BC/Alberta Storm Brings Nearly 20cm to Revelstoke",
-   "blurb": "A forecast for a British Columbia and Alberta storm, with Revelstoke expected to get the deepest snow.",
-   "summary": null,
-   "source_name": "SnowBrains",
-   "published_at": "2026-11-29T02:03:39+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/11/forecast-78.png",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "topics": [
-    "snow"
    ],
    "format": "news",
    "paywall": "none"
@@ -3354,6 +3354,28 @@
    "paywall": "none"
   },
   {
+   "id": 216,
+   "url": "https://thetrek.co/day-41-the-next-chapter",
+   "title": "Day 41: The Next Chapter",
+   "blurb": "A hiker describes returning home from the Camino and recovering from illness in her own bed.",
+   "summary": null,
+   "source_name": "The Trek",
+   "published_at": "2026-11-28T14:21:24+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://photos.thetrek.co/wp-content/uploads/2026/11/14102609/drinks-w-michael-scaled-e1794677303307-700x638.jpeg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "hiking"
+   ],
+   "format": "essay",
+   "paywall": "none"
+  },
+  {
    "id": 31,
    "url": "https://www.blueridgeoutdoors.com/go-outside/skijoring-in-the-south",
    "title": "Skijoring: Can this winter fringe sport gain traction in the South?",
@@ -3374,51 +3396,6 @@
     "culture"
    ],
    "format": "news",
-   "paywall": "none"
-  },
-  {
-   "id": 335,
-   "url": "https://prefix.up.audio/s/www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/tcQd6Q6C0RUUlOHq1Ytj/mgln.ai/e/51/pscrb.fm/rss/p/traffic.megaphone.fm/TPG5998725079.mp3",
-   "title": "Is the wild-caught salmon on your plate actually wild?",
-   "blurb": "Nate Hegyi investigates ocean ranching in Alaska and reports that many wild-caught Pacific salmon begin life in hatcheries.",
-   "summary": null,
-   "source_name": "Outside/In",
-   "published_at": "2026-11-18T09:00:00+00:00",
-   "media_type": "audio",
-   "thumbnail_url": "https://megaphone-images.spotifycdn.com/podcasts/927b1db2-fb1b-11f0-b1a6-bb2c7d6c3f18/image/1cadfda4458fdfb6b22946209e069592.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "embed_url": "https://prefix.up.audio/s/www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/tcQd6Q6C0RUUlOHq1Ytj/mgln.ai/e/51/pscrb.fm/rss/p/traffic.megaphone.fm/TPG5998725079.mp3",
-   "duration_min": 31,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "topics": [
-    "fishing-hunting",
-    "water"
-   ],
-   "format": "audio",
-   "paywall": "none"
-  },
-  {
-   "id": 217,
-   "url": "https://thetrek.co/appalachian-trail/life-goes-on-2",
-   "title": "Life Goes On",
-   "blurb": "A hiker describes a difficult decision in the final days of a long trail hike.",
-   "summary": null,
-   "source_name": "The Trek",
-   "published_at": "2026-11-28T12:00:31+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://photos.thetrek.co/wp-content/uploads/2026/11/22062202/image000000-700x395.jpeg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "topics": [
-    "hiking"
-   ],
-   "format": "essay",
    "paywall": "none"
   },
   {
@@ -3445,15 +3422,38 @@
    "paywall": "metered"
   },
   {
-   "id": 194,
-   "url": "https://snowbrains.com/mt-ashland-or-fully-funds-chairlift-replacement-construction-to-start-in-2027",
-   "title": "Mt. Ashland, OR, Fully Funds Chairlift Replacement; Construction to Start in 2027",
-   "blurb": "Mt. Ashland in Oregon has fully funded a chairlift replacement through community donations, with construction set for 2027.",
+   "id": 335,
+   "url": "https://prefix.up.audio/s/www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/tcQd6Q6C0RUUlOHq1Ytj/mgln.ai/e/51/pscrb.fm/rss/p/traffic.megaphone.fm/TPG5998725079.mp3",
+   "title": "Is the wild-caught salmon on your plate actually wild?",
+   "blurb": "Nate Hegyi investigates ocean ranching in Alaska and reports that many wild-caught Pacific salmon begin life in hatcheries.",
+   "summary": null,
+   "source_name": "Outside/In",
+   "published_at": "2026-11-18T09:00:00+00:00",
+   "media_type": "audio",
+   "thumbnail_url": "https://megaphone-images.spotifycdn.com/podcasts/927b1db2-fb1b-11f0-b1a6-bb2c7d6c3f18/image/1cadfda4458fdfb6b22946209e069592.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "embed_url": "https://prefix.up.audio/s/www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/tcQd6Q6C0RUUlOHq1Ytj/mgln.ai/e/51/pscrb.fm/rss/p/traffic.megaphone.fm/TPG5998725079.mp3",
+   "duration_min": 31,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "fishing-hunting",
+    "water"
+   ],
+   "format": "audio",
+   "paywall": "none"
+  },
+  {
+   "id": 191,
+   "url": "https://snowbrains.com/snowbrains-forecast-bc-alberta-storm-brings-nearly-20-cm-to-revelstoke",
+   "title": "SnowBrains Forecast: BC/Alberta Storm Brings Nearly 20cm to Revelstoke",
+   "blurb": "A forecast for a British Columbia and Alberta storm, with Revelstoke expected to get the deepest snow.",
    "summary": null,
    "source_name": "SnowBrains",
-   "published_at": "2026-11-28T12:00:52+00:00",
+   "published_at": "2026-11-29T02:03:39+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://i0.wp.com/snowbrains.com/wp-content/uploads/2026/11/ashland-e1795629090204.png?fit=1100%2C676&ssl=1",
+   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/11/forecast-78.png",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -3461,11 +3461,33 @@
    "tier": "river",
    "explore": false,
    "topics": [
-    "snow",
-    "mountain-towns"
+    "snow"
    ],
    "format": "news",
    "paywall": "none"
+  },
+  {
+   "id": 103,
+   "url": "https://www.climbing.com/culture-climbing/how-my-first-multi-pitch-climb-became-a-midnight-barefoot-epic",
+   "title": "How My First Multi-Pitch Climb Became a Midnight Barefoot Epic",
+   "blurb": "A first-person account of a long multi-pitch climb on Squamish granite that ran past midnight.",
+   "summary": null,
+   "source_name": "Climbing",
+   "published_at": "2026-11-20T10:00:20+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://cdn.climbing.com/wp-content/uploads/2026/11/multipitch-squamish-lucy.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "climbing",
+    "culture"
+   ],
+   "format": "essay",
+   "paywall": "metered"
   },
   {
    "id": 24,
@@ -3490,30 +3512,6 @@
    ],
    "format": "film",
    "paywall": "none"
-  },
-  {
-   "id": 101,
-   "url": "https://www.climbing.com/culture-climbing/blm-accessible-trails-map-quinn-brett",
-   "title": "A 100-Foot Fall Stole Her Mobility. Now, Former Climbing Ranger Quinn Brett Is Rebranding Trails for Everyone.",
-   "blurb": "Profiles a former climbing ranger working with the BLM to map accessible backcountry trails on public land.",
-   "summary": null,
-   "source_name": "Climbing",
-   "published_at": "2026-11-24T15:10:01+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://cdn.climbing.com/wp-content/uploads/2026/11/unnamed-3-1.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "topics": [
-    "hiking",
-    "public-lands",
-    "culture"
-   ],
-   "format": "news",
-   "paywall": "metered"
   },
   {
    "id": 245,
@@ -3950,6 +3948,28 @@
    "paywall": "none"
   },
   {
+   "id": 217,
+   "url": "https://thetrek.co/appalachian-trail/life-goes-on-2",
+   "title": "Life Goes On",
+   "blurb": "A hiker describes a difficult decision in the final days of a long trail hike.",
+   "summary": null,
+   "source_name": "The Trek",
+   "published_at": "2026-11-28T12:00:31+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://photos.thetrek.co/wp-content/uploads/2026/11/22062202/image000000-700x395.jpeg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "hiking"
+   ],
+   "format": "essay",
+   "paywall": "none"
+  },
+  {
    "id": 321,
    "url": "https://backpackerradio.libsyn.com/skurkas-2027-gear-list-popular-trails-we-dont-want-to-hike-and-the-triple-crown-of-the-worst-birds",
    "title": "[Segments #383] Skurka's 2027 Gear List, Popular Trails We Don't Want to Hike, and The Triple Crown of the Worst Birds",
@@ -3997,6 +4017,28 @@
    "paywall": "none"
   },
   {
+   "id": 8,
+   "url": "https://www.hcn.org/articles/voters-defeat-measures-that-could-limit-native-voting-access",
+   "title": "Voters defeat measures that could limit Native voting access",
+   "blurb": "Voters rejected most ballot measures that would have restricted Native voting, though one Nevada measure passed.",
+   "summary": null,
+   "source_name": "High Country News",
+   "published_at": "2026-11-16T09:00:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://i0.wp.com/www.hcn.org/wp-content/uploads/2026/11/Election_2026_Arizona_House_26307828741970-scaled.jpg?fit=2560%2C1707&quality=100&ssl=1",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "policy"
+   ],
+   "format": "news",
+   "paywall": "metered"
+  },
+  {
    "id": 21,
    "url": "https://www.outdoorlife.com/conservation/interior-plan-to-sell-public-lands",
    "title": "Public-Land Sales, Energy Dominance, and Data Centers: What Interior\u2019s Master Plan Really Means for Outdoorsmen",
@@ -4020,37 +4062,15 @@
    "paywall": "none"
   },
   {
-   "id": 218,
-   "url": "https://thetrek.co/te-araroa-day-33-beautiful-but-brutal",
-   "title": "Te Araroa day 33: Beautiful but brutal",
-   "blurb": "A Te Araroa trail diary describes a 24.5 km day between two huts and its hard terrain.",
-   "summary": null,
-   "source_name": "The Trek",
-   "published_at": "2026-11-28T07:41:58+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://photos.thetrek.co/wp-content/uploads/2026/11/27235458/20261124_163051-700x525.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "topics": [
-    "hiking"
-   ],
-   "format": "essay",
-   "paywall": "none"
-  },
-  {
-   "id": 195,
-   "url": "https://snowbrains.com/mount-bohemia-mi-new-runs-sauna-2026-27",
-   "title": "Mount Bohemia, MI, Adds 13 New Runs, a Swim-Through Sauna, and a $99 Pass for 2026-27",
-   "blurb": "Mount Bohemia in Michigan lists its 2026-27 season upgrades, including new runs, a sauna, and season pass pricing.",
+   "id": 194,
+   "url": "https://snowbrains.com/mt-ashland-or-fully-funds-chairlift-replacement-construction-to-start-in-2027",
+   "title": "Mt. Ashland, OR, Fully Funds Chairlift Replacement; Construction to Start in 2027",
+   "blurb": "Mt. Ashland in Oregon has fully funded a chairlift replacement through community donations, with construction set for 2027.",
    "summary": null,
    "source_name": "SnowBrains",
-   "published_at": "2026-11-28T11:00:42+00:00",
+   "published_at": "2026-11-28T12:00:52+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://i0.wp.com/snowbrains.com/wp-content/uploads/2026/11/KeweenawWinter2026-57893-2-Large.jpeg?fit=1280%2C853&ssl=1",
+   "thumbnail_url": "https://i0.wp.com/snowbrains.com/wp-content/uploads/2026/11/ashland-e1795629090204.png?fit=1100%2C676&ssl=1",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -4087,37 +4107,15 @@
    "paywall": "none"
   },
   {
-   "id": 8,
-   "url": "https://www.hcn.org/articles/voters-defeat-measures-that-could-limit-native-voting-access",
-   "title": "Voters defeat measures that could limit Native voting access",
-   "blurb": "Voters rejected most ballot measures that would have restricted Native voting, though one Nevada measure passed.",
-   "summary": null,
-   "source_name": "High Country News",
-   "published_at": "2026-11-16T09:00:00+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://i0.wp.com/www.hcn.org/wp-content/uploads/2026/11/Election_2026_Arizona_House_26307828741970-scaled.jpg?fit=2560%2C1707&quality=100&ssl=1",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "topics": [
-    "policy"
-   ],
-   "format": "news",
-   "paywall": "metered"
-  },
-  {
-   "id": 103,
-   "url": "https://www.climbing.com/culture-climbing/how-my-first-multi-pitch-climb-became-a-midnight-barefoot-epic",
-   "title": "How My First Multi-Pitch Climb Became a Midnight Barefoot Epic",
-   "blurb": "A first-person account of a long multi-pitch climb on Squamish granite that ran past midnight.",
+   "id": 101,
+   "url": "https://www.climbing.com/culture-climbing/blm-accessible-trails-map-quinn-brett",
+   "title": "A 100-Foot Fall Stole Her Mobility. Now, Former Climbing Ranger Quinn Brett Is Rebranding Trails for Everyone.",
+   "blurb": "Profiles a former climbing ranger working with the BLM to map accessible backcountry trails on public land.",
    "summary": null,
    "source_name": "Climbing",
-   "published_at": "2026-11-20T10:00:20+00:00",
+   "published_at": "2026-11-24T15:10:01+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://cdn.climbing.com/wp-content/uploads/2026/11/multipitch-squamish-lucy.jpg",
+   "thumbnail_url": "https://cdn.climbing.com/wp-content/uploads/2026/11/unnamed-3-1.jpg",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -4125,10 +4123,11 @@
    "tier": "river",
    "explore": false,
    "topics": [
-    "climbing",
+    "hiking",
+    "public-lands",
     "culture"
    ],
-   "format": "essay",
+   "format": "news",
    "paywall": "metered"
   },
   {
@@ -4291,6 +4290,28 @@
    "paywall": "none"
   },
   {
+   "id": 218,
+   "url": "https://thetrek.co/te-araroa-day-33-beautiful-but-brutal",
+   "title": "Te Araroa day 33: Beautiful but brutal",
+   "blurb": "A Te Araroa trail diary describes a 24.5 km day between two huts and its hard terrain.",
+   "summary": null,
+   "source_name": "The Trek",
+   "published_at": "2026-11-28T07:41:58+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://photos.thetrek.co/wp-content/uploads/2026/11/27235458/20261124_163051-700x525.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "hiking"
+   ],
+   "format": "essay",
+   "paywall": "none"
+  },
+  {
    "id": 185,
    "url": "https://www.skimag.com/ski-resort-life/resort-guide-2027/10-best-parking-west",
    "title": "10 Best Resorts in the West for Parking (2027)",
@@ -4312,6 +4333,29 @@
    ],
    "format": "news",
    "paywall": "metered"
+  },
+  {
+   "id": 195,
+   "url": "https://snowbrains.com/mount-bohemia-mi-new-runs-sauna-2026-27",
+   "title": "Mount Bohemia, MI, Adds 13 New Runs, a Swim-Through Sauna, and a $99 Pass for 2026-27",
+   "blurb": "Mount Bohemia in Michigan lists its 2026-27 season upgrades, including new runs, a sauna, and season pass pricing.",
+   "summary": null,
+   "source_name": "SnowBrains",
+   "published_at": "2026-11-28T11:00:42+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://i0.wp.com/snowbrains.com/wp-content/uploads/2026/11/KeweenawWinter2026-57893-2-Large.jpeg?fit=1280%2C853&ssl=1",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "snow",
+    "mountain-towns"
+   ],
+   "format": "news",
+   "paywall": "none"
   },
   {
    "id": 121,
@@ -4378,30 +4422,6 @@
    "topics": [
     "gear",
     "mountain-towns"
-   ],
-   "format": "news",
-   "paywall": "none"
-  },
-  {
-   "id": 196,
-   "url": "https://snowbrains.com/canadian-armed-forces-to-continue-howitzer-avalanche-control-in-rogers-pass-bc",
-   "title": "Canadian Armed Forces to Continue Howitzer Avalanche Control in Rogers Pass, BC",
-   "blurb": "Parks Canada and the military will keep using howitzers for avalanche control on the Trans-Canada highway at Rogers Pass.",
-   "summary": null,
-   "source_name": "SnowBrains",
-   "published_at": "2026-11-28T10:05:00+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://i0.wp.com/snowbrains.com/wp-content/uploads/2026/11/howitzer-rogers-pass.jpg?fit=2048%2C1365&ssl=1",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "topics": [
-    "snow",
-    "parks",
-    "policy"
    ],
    "format": "news",
    "paywall": "none"
@@ -4657,6 +4677,30 @@
    "paywall": "none"
   },
   {
+   "id": 196,
+   "url": "https://snowbrains.com/canadian-armed-forces-to-continue-howitzer-avalanche-control-in-rogers-pass-bc",
+   "title": "Canadian Armed Forces to Continue Howitzer Avalanche Control in Rogers Pass, BC",
+   "blurb": "Parks Canada and the military will keep using howitzers for avalanche control on the Trans-Canada highway at Rogers Pass.",
+   "summary": null,
+   "source_name": "SnowBrains",
+   "published_at": "2026-11-28T10:05:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://i0.wp.com/snowbrains.com/wp-content/uploads/2026/11/howitzer-rogers-pass.jpg?fit=2048%2C1365&ssl=1",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "snow",
+    "parks",
+    "policy"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
    "id": 226,
    "url": "https://www.backpacker.com/news-and-events/news/hiker-dies-mount-baden-powell-500-foot-fall",
    "title": "A Hiker Died Along the PCT After Winter Ice Turned a Popular Trail Dangerous",
@@ -4842,28 +4886,6 @@
    "paywall": "none"
   },
   {
-   "id": 197,
-   "url": "https://snowbrains.com/snowbrains-forecast-around-5-inches-for-utahs-cottonwoods-saturday",
-   "title": "SnowBrains Forecast: Around 5 Inches for Utah\u2019s Cottonwoods Saturday",
-   "blurb": "A forecast of about five inches of snow for Alta and Brighton in Utah's Cottonwood Canyons on Saturday.",
-   "summary": null,
-   "source_name": "SnowBrains",
-   "published_at": "2026-11-28T08:04:05+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/11/forecast-77.png",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "topics": [
-    "snow"
-   ],
-   "format": "news",
-   "paywall": "none"
-  },
-  {
    "id": 129,
    "url": "https://theradavist.com/the-radavist-podcast-ep10-tom-ritchey-memoir",
    "title": "The Radavist Podcast Ep 10: Tom Ritchey \u2014 The Man, the Myth, the Maker Has a New Memoir!",
@@ -5025,15 +5047,15 @@
    "paywall": "none"
   },
   {
-   "id": 294,
-   "url": "https://snowbrains.com/monarch-mountain-independent-ski-area",
-   "title": "No Fake Snow, No Mega-Pass: Monarch Mountain, CO, Opens Saturday on Pure Colorado Powder",
-   "blurb": "Monarch Mountain in Colorado opens for the season on natural snow, as early storms favored the high elevations of the state.",
+   "id": 197,
+   "url": "https://snowbrains.com/snowbrains-forecast-around-5-inches-for-utahs-cottonwoods-saturday",
+   "title": "SnowBrains Forecast: Around 5 Inches for Utah\u2019s Cottonwoods Saturday",
+   "blurb": "A forecast of about five inches of snow for Alta and Brighton in Utah's Cottonwood Canyons on Saturday.",
    "summary": null,
    "source_name": "SnowBrains",
-   "published_at": "2026-11-27T17:46:19+00:00",
+   "published_at": "2026-11-28T08:04:05+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/11/Monarch-opening-day-picture-1.jpg",
+   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/11/forecast-77.png",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -5041,8 +5063,7 @@
    "tier": "river",
    "explore": false,
    "topics": [
-    "snow",
-    "mountain-towns"
+    "snow"
    ],
    "format": "news",
    "paywall": "none"
@@ -5211,6 +5232,29 @@
    "paywall": "none"
   },
   {
+   "id": 294,
+   "url": "https://snowbrains.com/monarch-mountain-independent-ski-area",
+   "title": "No Fake Snow, No Mega-Pass: Monarch Mountain, CO, Opens Saturday on Pure Colorado Powder",
+   "blurb": "Monarch Mountain in Colorado opens for the season on natural snow, as early storms favored the high elevations of the state.",
+   "summary": null,
+   "source_name": "SnowBrains",
+   "published_at": "2026-11-27T17:46:19+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/11/Monarch-opening-day-picture-1.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "snow",
+    "mountain-towns"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
    "id": 177,
    "url": "https://www.powder.com/news/quiz-how-well-do-you-know-palisades-tahoe",
    "title": "Quiz: How Well Do You Know Palisades Tahoe, California?",
@@ -5229,30 +5273,6 @@
    "topics": [
     "snow",
     "culture"
-   ],
-   "format": "news",
-   "paywall": "none"
-  },
-  {
-   "id": 295,
-   "url": "https://snowbrains.com/nederland-eldora-ski-resort-purchase-stalls",
-   "title": "Can a Town of 1,500 Buy Its Own Ski Resort? Nederland\u2019s $120M Eldora, CO, Deal Faces Tough Questions",
-   "blurb": "The small town of Nederland, Colorado, is negotiating to buy its local ski area, and questions about the finances are being raised.",
-   "summary": null,
-   "source_name": "SnowBrains",
-   "published_at": "2026-11-27T13:00:00+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://i0.wp.com/snowbrains.com/wp-content/uploads/2019/11/IMG_0451-min.jpg?fit=1700%2C1275&ssl=1",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "topics": [
-    "snow",
-    "mountain-towns",
-    "policy"
    ],
    "format": "news",
    "paywall": "none"
@@ -5326,6 +5346,30 @@
    "paywall": "none"
   },
   {
+   "id": 295,
+   "url": "https://snowbrains.com/nederland-eldora-ski-resort-purchase-stalls",
+   "title": "Can a Town of 1,500 Buy Its Own Ski Resort? Nederland\u2019s $120M Eldora, CO, Deal Faces Tough Questions",
+   "blurb": "The small town of Nederland, Colorado, is negotiating to buy its local ski area, and questions about the finances are being raised.",
+   "summary": null,
+   "source_name": "SnowBrains",
+   "published_at": "2026-11-27T13:00:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://i0.wp.com/snowbrains.com/wp-content/uploads/2019/11/IMG_0451-min.jpg?fit=1700%2C1275&ssl=1",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "snow",
+    "mountain-towns",
+    "policy"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
    "id": 316,
    "url": "https://www.powder.com/skiers/i-went-to-blizzards-moving-canvas-art-show",
    "title": "160 Miles to Denver: En Route to Blizzard\u2019s Moving Canvas Art Show",
@@ -5345,28 +5389,6 @@
     "snow",
     "mountain-towns",
     "culture"
-   ],
-   "format": "essay",
-   "paywall": "none"
-  },
-  {
-   "id": 198,
-   "url": "https://snowbrains.com/alta-opening-day-report-2026",
-   "title": "Alta, UT, Opening Day Report: 4 Fav Runs of the Day = Colliwood, High Rustler, Mambo to Nina\u2019s, Devil\u2019s Elbow",
-   "blurb": "A first-person opening-day report from Alta, Utah, covering crowds, powder, and the author's favorite runs.",
-   "summary": null,
-   "source_name": "SnowBrains",
-   "published_at": "2026-11-27T17:52:23+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/11/PXL_20261125_192846901.RAW-01-1.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "topics": [
-    "snow"
    ],
    "format": "essay",
    "paywall": "none"
@@ -5464,15 +5486,15 @@
    "paywall": "none"
   },
   {
-   "id": 298,
-   "url": "https://snowbrains.com/red-mountain-resort-the-josie-hotel",
-   "title": "RED Mountain Resort, BC, Takes Stake in The Josie Hotel, Plans Nordic Spa and Slopeside Pool",
-   "blurb": "RED Mountain Resort in British Columbia is taking a stake in the hotel at its base and plans a spa and pool.",
+   "id": 198,
+   "url": "https://snowbrains.com/alta-opening-day-report-2026",
+   "title": "Alta, UT, Opening Day Report: 4 Fav Runs of the Day = Colliwood, High Rustler, Mambo to Nina\u2019s, Devil\u2019s Elbow",
+   "blurb": "A first-person opening-day report from Alta, Utah, covering crowds, powder, and the author's favorite runs.",
    "summary": null,
    "source_name": "SnowBrains",
-   "published_at": "2026-11-27T12:00:03+00:00",
+   "published_at": "2026-11-27T17:52:23+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://i0.wp.com/snowbrains.com/wp-content/uploads/2026/11/the-josie-hotel-red-mountain-guest-room-view.jpg?fit=2400%2C1600&ssl=1",
+   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/11/PXL_20261125_192846901.RAW-01-1.jpg",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -5480,10 +5502,9 @@
    "tier": "river",
    "explore": false,
    "topics": [
-    "snow",
-    "mountain-towns"
+    "snow"
    ],
-   "format": "news",
+   "format": "essay",
    "paywall": "none"
   },
   {
@@ -5578,15 +5599,15 @@
    "paywall": "none"
   },
   {
-   "id": 193,
-   "url": "https://snowbrains.com/holiday-gift-guide-skiers-snowboarders-gear-2026",
-   "title": "Holiday Gift Guide 2026: The Best Mountain Gear for Your Loved Ones",
-   "blurb": "A holiday gift roundup of ski and snowboard gear, with notes on Black Friday deals.",
+   "id": 298,
+   "url": "https://snowbrains.com/red-mountain-resort-the-josie-hotel",
+   "title": "RED Mountain Resort, BC, Takes Stake in The Josie Hotel, Plans Nordic Spa and Slopeside Pool",
+   "blurb": "RED Mountain Resort in British Columbia is taking a stake in the hotel at its base and plans a spa and pool.",
    "summary": null,
    "source_name": "SnowBrains",
-   "published_at": "2026-11-28T12:00:55+00:00",
+   "published_at": "2026-11-27T12:00:03+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://i0.wp.com/snowbrains.com/wp-content/uploads/2026/11/helly-hansen-fist-bump.jpg?fit=1920%2C1280&ssl=1",
+   "thumbnail_url": "https://i0.wp.com/snowbrains.com/wp-content/uploads/2026/11/the-josie-hotel-red-mountain-guest-room-view.jpg?fit=2400%2C1600&ssl=1",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -5594,8 +5615,8 @@
    "tier": "river",
    "explore": false,
    "topics": [
-    "gear",
-    "snow"
+    "snow",
+    "mountain-towns"
    ],
    "format": "news",
    "paywall": "none"
@@ -5668,6 +5689,29 @@
    "paywall": "none"
   },
   {
+   "id": 193,
+   "url": "https://snowbrains.com/holiday-gift-guide-skiers-snowboarders-gear-2026",
+   "title": "Holiday Gift Guide 2026: The Best Mountain Gear for Your Loved Ones",
+   "blurb": "A holiday gift roundup of ski and snowboard gear, with notes on Black Friday deals.",
+   "summary": null,
+   "source_name": "SnowBrains",
+   "published_at": "2026-11-28T12:00:55+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://i0.wp.com/snowbrains.com/wp-content/uploads/2026/11/helly-hansen-fist-bump.jpg?fit=1920%2C1280&ssl=1",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "gear",
+    "snow"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
    "id": 173,
    "url": "https://www.powder.com/gear/the-best-insulated-midlayers-puffy-jackets-fleeces-for-skiers",
    "title": "The Best Active Midlayers, Puffy Jackets & Fleeces For Skiers",
@@ -5685,28 +5729,6 @@
    "explore": false,
    "topics": [
     "gear",
-    "snow"
-   ],
-   "format": "news",
-   "paywall": "none"
-  },
-  {
-   "id": 296,
-   "url": "https://snowbrains.com/mission-ridge-will-kick-off-washingtons-ski-season-on-november-27",
-   "title": "Mission Ridge Will Kick Off Washington\u2019s Ski Season on November 27",
-   "blurb": "Mission Ridge in Washington will open for the 2026-27 season on November 27, using snowmaking after a cold spell.",
-   "summary": null,
-   "source_name": "SnowBrains",
-   "published_at": "2026-11-27T12:31:10+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2022/11/mission-ridge.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "topics": [
     "snow"
    ],
    "format": "news",
@@ -5781,15 +5803,15 @@
    "paywall": "none"
   },
   {
-   "id": 297,
-   "url": "https://snowbrains.com/british-skier-dropped-phone-fall-les-arcs-inquest",
-   "title": "British Skier, 25, Killed in 200-Foot Fall in the French Alps After Dropping His Phone, Inquest Hears",
-   "blurb": "An inquest hears how a British skier died in a fall of about 200 feet in the French Alps while retrieving a dropped phone off-piste.",
+   "id": 296,
+   "url": "https://snowbrains.com/mission-ridge-will-kick-off-washingtons-ski-season-on-november-27",
+   "title": "Mission Ridge Will Kick Off Washington\u2019s Ski Season on November 27",
+   "blurb": "Mission Ridge in Washington will open for the 2026-27 season on November 27, using snowmaking after a cold spell.",
    "summary": null,
    "source_name": "SnowBrains",
-   "published_at": "2026-11-27T12:25:31+00:00",
+   "published_at": "2026-11-27T12:31:10+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/02/PXL_20260224_105821301.RAW-01.jpg",
+   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2022/11/mission-ridge.jpg",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -5866,6 +5888,28 @@
    "topics": [
     "snow",
     "wildlife"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
+   "id": 297,
+   "url": "https://snowbrains.com/british-skier-dropped-phone-fall-les-arcs-inquest",
+   "title": "British Skier, 25, Killed in 200-Foot Fall in the French Alps After Dropping His Phone, Inquest Hears",
+   "blurb": "An inquest hears how a British skier died in a fall of about 200 feet in the French Alps while retrieving a dropped phone off-piste.",
+   "summary": null,
+   "source_name": "SnowBrains",
+   "published_at": "2026-11-27T12:25:31+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/02/PXL_20260224_105821301.RAW-01.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "topics": [
+    "snow"
    ],
    "format": "news",
    "paywall": "none"
@@ -7923,6 +7967,12 @@
    "paywall": "none"
   },
   {
+   "name": "Living on Earth",
+   "site_url": "https://www.loe.org",
+   "category": "audio",
+   "paywall": "none"
+  },
+  {
    "name": "The Avalanche Hour",
    "site_url": "https://www.theavalanchehour.com",
    "category": "audio",
@@ -7971,6 +8021,30 @@
    "paywall": "none"
   },
   {
+   "name": "Nature",
+   "site_url": "https://www.nature.com/nature",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "Nature Climate Change",
+   "site_url": "https://www.nature.com/nclimate",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "RePEc NEP: Resource Economics",
+   "site_url": "https://nep.repec.org/nep-res.html",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "RePEc NEP: Urban and Real Estate Economics",
+   "site_url": "https://nep.repec.org/nep-ure.html",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
    "name": "SnowBrains",
    "site_url": "https://snowbrains.com",
    "category": "culture",
@@ -8005,36 +8079,6 @@
    "site_url": "https://www.stormskiing.com",
    "category": "news",
    "paywall": "metered"
-  },
-  {
-   "name": "Living on Earth",
-   "site_url": "https://www.loe.org",
-   "category": "audio",
-   "paywall": "none"
-  },
-  {
-   "name": "Nature",
-   "site_url": "https://www.nature.com/nature",
-   "category": "research",
-   "paywall": "none"
-  },
-  {
-   "name": "Nature Climate Change",
-   "site_url": "https://www.nature.com/nclimate",
-   "category": "research",
-   "paywall": "none"
-  },
-  {
-   "name": "RePEc NEP: Resource Economics",
-   "site_url": "https://nep.repec.org/nep-res.html",
-   "category": "research",
-   "paywall": "none"
-  },
-  {
-   "name": "RePEc NEP: Urban and Real Estate Economics",
-   "site_url": "https://nep.repec.org/nep-ure.html",
-   "category": "research",
-   "paywall": "none"
   },
   {
    "name": "Journal of the Association of Environmental and Resource Economists",
