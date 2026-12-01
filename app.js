@@ -6,21 +6,34 @@
   var cfg = window.OO_CONFIG || {};
   var grid = document.getElementById('grid');
   var moreBtn = document.getElementById('more');
-  var state = { items: [], research: [], researchAll: [], filter: 'all', shown: cfg.firstPage || 14, votes: {}, clicks: {}, db: null, sample: false };
+  var state = { items: [], research: [], researchAll: [], filter: 'all', topic: null, builtAt: 0, shown: cfg.firstPage || 14, votes: {}, clicks: {}, db: null, sample: false };
 
   var ADVENTURE = ['snow', 'climbing', 'cycling', 'paddling', 'hiking', 'running', 'fishing-hunting', 'surf'];
-  var CONSERVATION = ['public-lands', 'conservation', 'wildlife', 'water', 'climate', 'wildfire', 'parks', 'policy'];
-  var CULTURE = ['culture', 'mountain-towns', 'gear', 'tech'];
+  function isMedia(i) { return i.media_type === 'film' || i.media_type === 'audio'; }
+  // Feeds. Adventure, culture, and media do not overlap: a film or podcast is media,
+  // a story about an activity is adventure, and every other story is culture.
   var FILTERS = [
     ['all', function () { return true; }],
-    ['adventure', function (i) { return overlap(i.topics, ADVENTURE); }],
-    ['conservation', function (i) { return overlap(i.topics, CONSERVATION); }],
-    ['culture', function (i) { return overlap(i.topics, CULTURE) || i.format === 'essay' || i.format === 'photo'; }],
-    ['film', function (i) { return i.media_type === 'film'; }],
-    ['audio', function (i) { return i.media_type === 'audio'; }],
+    ['adventure', function (i) { return !isMedia(i) && overlap(i.topics, ADVENTURE); }],
+    ['culture', function (i) { return !isMedia(i) && !overlap(i.topics, ADVENTURE); }],
+    ['media', isMedia],
     ['research', function (i) { return i.media_type === 'research'; }],
     ['hand-picked', function (i) { return i.hand_picked; }]
   ];
+  // Topics. A second row of filters, applied inside the open feed. A story can fall under several.
+  var TOPICS = [
+    ['snow', function (i) { return overlap(i.topics, ['snow']); }],
+    ['public lands', function (i) { return overlap(i.topics, ['public-lands', 'parks', 'policy', 'conservation', 'wildlife', 'climate', 'wildfire']); }],
+    ['gear', function (i) { return overlap(i.topics, ['gear', 'tech']); }],
+    ['bike', function (i) { return overlap(i.topics, ['cycling']); }],
+    ['long reads', function (i) { return i.format === 'essay' || !!i.longform; }],
+    ['hike', function (i) { return overlap(i.topics, ['hiking', 'running']); }],
+    ['climb', function (i) { return overlap(i.topics, ['climbing']); }]
+  ];
+  function testOf(list, name) {
+    var hit = list.filter(function (f) { return f[0] === name; })[0];
+    return hit ? hit[1] : function () { return true; };
+  }
 
   // ---------- small helpers ----------
   function el(tag, cls, text) {
@@ -137,7 +150,13 @@
     var wall = item.paywall === 'hard' ? ' · paywall' : item.paywall === 'metered' ? ' · metered' : '';
     // The click count is loaded only for the curator. Readers never see it.
     var opened = state.clicks[item.id] ? ' · ' + state.clicks[item.id] + (state.clicks[item.id] === 1 ? ' click' : ' clicks') : '';
-    row.appendChild(el('span', null, (item.source_name || '').toLowerCase() + ' · ' + age(item.published_at) + wall + opened));
+    var label = el('span');
+    // "new" marks a story added in the day before this edition was built.
+    if (state.builtAt && item.created_at && state.builtAt - Date.parse(item.created_at) < 86400000) {
+      label.appendChild(el('span', 'new-tag', 'new'));
+    }
+    label.appendChild(document.createTextNode((item.source_name || '').toLowerCase() + ' · ' + age(item.published_at) + wall + opened));
+    row.appendChild(label);
     var votes = el('div', 'votes');
     [[1, '↑', 'Upvote'], [-1, '↓', 'Downvote']].forEach(function (v) {
       var b = el('button', 'vote', v[1]);
@@ -252,7 +271,7 @@
   // Research view: every paper in the edition, full width, economics first.
   function researchView(items) {
     var node = el('section', 'research-view');
-    [['economics', '> economics'], ['science', '> science']].forEach(function (f) {
+    [['economics', '> economics'], ['policy', '> policy'], ['science', '> science']].forEach(function (f) {
       var papers = items.filter(function (i) { return (i.field || 'economics') === f[0]; });
       if (!papers.length) return;
       node.appendChild(el('h2', null, f[1]));
@@ -271,8 +290,8 @@
     : null;
 
   function render() {
-    var test = FILTERS.filter(function (f) { return f[0] === state.filter; })[0][1];
-    var all = state.filter === 'research' ? state.researchAll : state.items.filter(test);
+    var all = state.filter === 'research' ? state.researchAll : state.items.filter(testOf(FILTERS, state.filter));
+    if (state.topic && state.filter !== 'research') all = all.filter(testOf(TOPICS, state.topic));
     grid.textContent = '';
     if (!all.length) {
       grid.appendChild(el('p', 'empty mono muted', state.items.length ? 'nothing under this heading today.' : 'nothing yet. the first build has not run.'));
@@ -289,7 +308,7 @@
         var wide = item.tier === 'featured' && wideLeft > 0 && (!!item.thumbnail_url || item.media_type === 'film');
         if (wide) wideLeft--;
         grid.appendChild(block(item, wide));
-        if (n === 3 && state.filter === 'all' && state.research.length) grid.appendChild(researchBlock(state.research));
+        if (n === 3 && state.filter === 'all' && !state.topic && state.research.length) grid.appendChild(researchBlock(state.research));
       });
       moreBtn.hidden = all.length <= visible.length;
     }
@@ -318,12 +337,37 @@
       b.setAttribute('aria-pressed', String(f[0] === state.filter));
       b.addEventListener('click', function () {
         state.filter = f[0];
+        state.topic = null;
         state.shown = cfg.firstPage || 14;
         Array.prototype.forEach.call(nav.children, function (c) { c.setAttribute('aria-pressed', String(c === b)); });
+        renderTopics();
         render();
       });
       nav.appendChild(b);
     });
+    renderTopics();
+  }
+
+  // The topic row lists the topics that have a story in the open feed. A second press clears the topic.
+  function renderTopics() {
+    var nav = document.getElementById('topics');
+    if (!nav) return;
+    nav.textContent = '';
+    var inFeed = state.filter === 'research' ? [] : state.items.filter(testOf(FILTERS, state.filter));
+    TOPICS.forEach(function (t) {
+      if (!inFeed.some(t[1])) return;
+      var b = el('button', null, t[0]);
+      b.type = 'button';
+      b.setAttribute('aria-pressed', String(t[0] === state.topic));
+      b.addEventListener('click', function () {
+        state.topic = state.topic === t[0] ? null : t[0];
+        state.shown = cfg.firstPage || 14;
+        Array.prototype.forEach.call(nav.children, function (c) { c.setAttribute('aria-pressed', String(c === b && !!state.topic)); });
+        render();
+      });
+      nav.appendChild(b);
+    });
+    nav.hidden = !nav.children.length;
   }
 
   // ---------- click counts ----------
@@ -486,6 +530,8 @@
         state.researchAll = items.filter(function (i) { return i.tier === 'research' || i.tier === 'research_more'; });
         state.items = items.filter(function (i) { return i.tier !== 'research' && i.tier !== 'research_more'; });
         state.shown = cfg.firstPage || 14;
+        state.builtAt = data.built_at ? Date.parse(data.built_at) : 0;
+        state.topic = null;
         if (data.built_at) {
           document.getElementById('built').textContent = (day ? 'edition of ' : 'updated ') +
             new Date(data.built_at).toLocaleString('en-US', day
