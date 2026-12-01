@@ -18,7 +18,7 @@
     ['culture', function (i) { return !isMedia(i) && !overlap(i.topics, ADVENTURE); }],
     ['media', isMedia],
     ['research', function (i) { return i.media_type === 'research'; }],
-    ['hand-picked', function (i) { return i.hand_picked; }]
+    ['picks', function (i) { return i.hand_picked; }]
   ];
   // Topics. A second row of filters, applied inside the open feed. A story can fall under several.
   var TOPICS = [
@@ -134,7 +134,10 @@
   function textBox(item, keepBlurb) {
     var box = el('div', 'text');
     var lab = el('span', 'label');
-    if (item.hand_picked) lab.appendChild(el('span', 'picked', '◆ hand-picked · '));
+    // The pick mark is always in the label and hidden until the story is starred, so a star can show it without a redraw.
+    var pick = el('span', 'picked', '★ pick · ');
+    pick.hidden = !item.hand_picked;
+    lab.appendChild(pick);
     lab.appendChild(document.createTextNode((item.tier === 'lead' ? 'lead · ' : '') + label(item)));
     box.appendChild(lab);
     var title = el(item.tier === 'lead' ? 'h1' : 'h2', 'title');
@@ -158,6 +161,13 @@
     label.appendChild(document.createTextNode((item.source_name || '').toLowerCase() + ' · ' + age(item.published_at) + wall + opened));
     row.appendChild(label);
     var votes = el('div', 'votes');
+    // The star marks a pick. Readers see the mark after the next build.
+    var star = el('button', 'vote star', '★');
+    star.type = 'button';
+    star.setAttribute('aria-label', 'Pick: ' + item.title);
+    star.setAttribute('aria-pressed', String(!!item.hand_picked));
+    star.addEventListener('click', function () { togglePick(item); });
+    votes.appendChild(star);
     [[1, '↑', 'Upvote'], [-1, '↓', 'Downvote']].forEach(function (v) {
       var b = el('button', 'vote', v[1]);
       b.type = 'button';
@@ -247,6 +257,9 @@
     var node = el('article', 'paper');
     node.dataset.id = item.id;
     var title = el('h3', 'paper-title');
+    var pick = el('span', 'picked', '★ ');
+    pick.hidden = !item.hand_picked;
+    title.appendChild(pick);
     title.appendChild(link(item.url, item.title));
     node.appendChild(title);
     var detail = item.summary || item.blurb;
@@ -406,7 +419,7 @@
     if (!node) return;
     var v = state.votes[item.id] || 0;
     node.classList.toggle('gone', v === -1);
-    var buttons = node.querySelectorAll('.vote');
+    var buttons = node.querySelectorAll('.vote:not(.star)');
     if (buttons[0]) buttons[0].setAttribute('aria-pressed', String(v === 1));
     if (buttons[1]) buttons[1].setAttribute('aria-pressed', String(v === -1));
   }
@@ -423,6 +436,43 @@
       : state.db.from('votes').upsert({ item_id: item.id, value: next, voted_at: new Date().toISOString() }, { onConflict: 'user_id,item_id' });
     request.then(function (res) {
       if (res.error) { state.votes[item.id] = previous; paintVote(item); showNotice('vote not saved: ' + res.error.message); }
+    });
+  }
+
+  // ---------- picks ----------
+  // A star sets hand_picked on the story. The ranking boosts a picked story at the next build,
+  // and the weekly digest counts the pick. A second press removes the pick.
+  function paintPick(item) {
+    Array.prototype.forEach.call(grid.querySelectorAll('[data-id="' + item.id + '"]'), function (node) {
+      Array.prototype.forEach.call(node.querySelectorAll('.picked'), function (p) { p.hidden = !item.hand_picked; });
+      var star = node.querySelector('.vote.star');
+      if (star) star.setAttribute('aria-pressed', String(!!item.hand_picked));
+    });
+  }
+
+  function togglePick(item) {
+    if (!state.db) return;
+    var previous = !!item.hand_picked;
+    item.hand_picked = !previous;
+    paintPick(item);
+    state.db.from('items').update({ hand_picked: item.hand_picked }).eq('id', item.id).select('id').then(function (res) {
+      if (res.error || !res.data || !res.data.length) {
+        item.hand_picked = previous;
+        paintPick(item);
+        showNotice('pick not saved' + (res.error ? ': ' + res.error.message : '.'));
+      }
+    });
+  }
+
+  // The page file holds the picks as of the last build. The curator's view reads the current picks.
+  function loadPicks() {
+    state.db.from('items').select('id').eq('hand_picked', true).then(function (res) {
+      if (res.error) return;
+      var picked = {};
+      res.data.forEach(function (r) { picked[r.id] = true; });
+      state.items.concat(state.researchAll).forEach(function (i) { i.hand_picked = !!picked[i.id]; });
+      renderFilters();
+      render();
     });
   }
 
@@ -501,6 +551,7 @@
               votes.data.forEach(function (v) { state.votes[v.item_id] = v.value; });
               render();
             });
+            loadPicks();
             state.db.rpc('click_counts', { days: 14 }).then(function (counts) {
               if (counts.error) return;
               state.clicks = {};

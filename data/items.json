@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-01T03:18:28.819361+00:00",
+ "built_at": "2026-12-01T03:35:29.649115+00:00",
  "sample": false,
  "items": [
   {
@@ -6035,30 +6035,6 @@
    "paywall": "none"
   },
   {
-   "id": 66,
-   "url": "https://theradavist.com/rad-bazaar-alert-toyo-built-rivendell-atlantis",
-   "title": "Rad Bazaar Alert: Toyo-Built Rivendell Atlantis",
-   "blurb": "Classified listing for a used touring bicycle for sale.",
-   "summary": null,
-   "source_name": "The Radavist",
-   "published_at": "2026-11-25T15:13:25+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://images.theradavist.com/uploads/2026/11/Rivendell-Toyo-Atlantis.jpeg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T13:27:33.454619+00:00",
-   "longform": false,
-   "topics": [
-    "gear"
-   ],
-   "format": "notice",
-   "paywall": "none"
-  },
-  {
    "id": 198,
    "url": "https://snowbrains.com/alta-opening-day-report-2026",
    "title": "Alta, UT, Opening Day Report: 4 Fav Runs of the Day = Colliwood, High Rustler, Mambo to Nina\u2019s, Devil\u2019s Elbow",
@@ -6080,6 +6056,30 @@
     "snow"
    ],
    "format": "essay",
+   "paywall": "none"
+  },
+  {
+   "id": 66,
+   "url": "https://theradavist.com/rad-bazaar-alert-toyo-built-rivendell-atlantis",
+   "title": "Rad Bazaar Alert: Toyo-Built Rivendell Atlantis",
+   "blurb": "Classified listing for a used touring bicycle for sale.",
+   "summary": null,
+   "source_name": "The Radavist",
+   "published_at": "2026-11-25T15:13:25+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://images.theradavist.com/uploads/2026/11/Rivendell-Toyo-Atlantis.jpeg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T13:27:33.454619+00:00",
+   "longform": false,
+   "topics": [
+    "gear"
+   ],
+   "format": "notice",
    "paywall": "none"
   },
   {
@@ -8372,6 +8372,54 @@
  ],
  "sources": [
   {
+   "name": "The Wild with Chris Morgan",
+   "site_url": "https://www.kuow.org/podcasts/thewild",
+   "category": "audio",
+   "paywall": "none"
+  },
+  {
+   "name": "Environmental and Resource Economics",
+   "site_url": "https://link.springer.com/journal/10640",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "Journal of Outdoor Recreation and Tourism",
+   "site_url": "https://www.sciencedirect.com/journal/journal-of-outdoor-recreation-and-tourism",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "American Economic Review: Insights",
+   "site_url": "https://www.aeaweb.org/journals/aeri",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "American Economic Review",
+   "site_url": "https://www.aeaweb.org/journals/aer",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "Review of Economic Studies",
+   "site_url": "https://academic.oup.com/restud",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "Journal of Political Economy",
+   "site_url": "https://www.journals.uchicago.edu/toc/jpe/current",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "The Economic Journal",
+   "site_url": "https://academic.oup.com/ej",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
    "name": "Undark",
    "site_url": "https://undark.org",
    "category": "culture",
@@ -8429,54 +8477,6 @@
    "name": "Freeskier",
    "site_url": "https://freeskier.com",
    "category": "culture",
-   "paywall": "none"
-  },
-  {
-   "name": "The Wild with Chris Morgan",
-   "site_url": "https://www.kuow.org/podcasts/thewild",
-   "category": "audio",
-   "paywall": "none"
-  },
-  {
-   "name": "Environmental and Resource Economics",
-   "site_url": "https://link.springer.com/journal/10640",
-   "category": "research",
-   "paywall": "none"
-  },
-  {
-   "name": "Journal of Outdoor Recreation and Tourism",
-   "site_url": "https://www.sciencedirect.com/journal/journal-of-outdoor-recreation-and-tourism",
-   "category": "research",
-   "paywall": "none"
-  },
-  {
-   "name": "American Economic Review: Insights",
-   "site_url": "https://www.aeaweb.org/journals/aeri",
-   "category": "research",
-   "paywall": "none"
-  },
-  {
-   "name": "American Economic Review",
-   "site_url": "https://www.aeaweb.org/journals/aer",
-   "category": "research",
-   "paywall": "none"
-  },
-  {
-   "name": "Review of Economic Studies",
-   "site_url": "https://academic.oup.com/restud",
-   "category": "research",
-   "paywall": "none"
-  },
-  {
-   "name": "Journal of Political Economy",
-   "site_url": "https://www.journals.uchicago.edu/toc/jpe/current",
-   "category": "research",
-   "paywall": "none"
-  },
-  {
-   "name": "The Economic Journal",
-   "site_url": "https://academic.oup.com/ej",
-   "category": "research",
    "paywall": "none"
   },
   {
@@ -8894,42 +8894,6 @@
    "paywall": "none"
   },
   {
-   "name": "SnowBrains",
-   "site_url": "https://snowbrains.com",
-   "category": "culture",
-   "paywall": "none"
-  },
-  {
-   "name": "Torment Magazine",
-   "site_url": "https://tormentmag.com",
-   "category": "culture",
-   "paywall": "none"
-  },
-  {
-   "name": "Slush",
-   "site_url": "https://slushthemagazine.com",
-   "category": "culture",
-   "paywall": "none"
-  },
-  {
-   "name": "The Snowboarder's Journal",
-   "site_url": "https://thesnowboardersjournal.com",
-   "category": "culture",
-   "paywall": "none"
-  },
-  {
-   "name": "Jones Snowboards",
-   "site_url": "https://www.jonessnowboards.com/pages/jones-blog",
-   "category": "culture",
-   "paywall": "none"
-  },
-  {
-   "name": "The Storm Skiing Journal",
-   "site_url": "https://www.stormskiing.com",
-   "category": "news",
-   "paywall": "metered"
-  },
-  {
    "name": "Living on Earth",
    "site_url": "https://www.loe.org",
    "category": "audio",
@@ -9006,6 +8970,42 @@
    "site_url": "https://nep.repec.org/nep-ure.html",
    "category": "research",
    "paywall": "none"
+  },
+  {
+   "name": "SnowBrains",
+   "site_url": "https://snowbrains.com",
+   "category": "culture",
+   "paywall": "none"
+  },
+  {
+   "name": "Torment Magazine",
+   "site_url": "https://tormentmag.com",
+   "category": "culture",
+   "paywall": "none"
+  },
+  {
+   "name": "Slush",
+   "site_url": "https://slushthemagazine.com",
+   "category": "culture",
+   "paywall": "none"
+  },
+  {
+   "name": "The Snowboarder's Journal",
+   "site_url": "https://thesnowboardersjournal.com",
+   "category": "culture",
+   "paywall": "none"
+  },
+  {
+   "name": "Jones Snowboards",
+   "site_url": "https://www.jonessnowboards.com/pages/jones-blog",
+   "category": "culture",
+   "paywall": "none"
+  },
+  {
+   "name": "The Storm Skiing Journal",
+   "site_url": "https://www.stormskiing.com",
+   "category": "news",
+   "paywall": "metered"
   },
   {
    "name": "Journal of the Association of Environmental and Resource Economists",

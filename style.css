@@ -124,6 +124,9 @@ nav.topics button { min-height: 36px; padding: 8px 0; }
 .vote { width: 44px; height: 44px; border: 0; border-radius: 6px; background: transparent; color: inherit; font: 18px var(--mono); cursor: pointer; }
 .vote:hover { background: rgba(127, 140, 135, .25); }
 .vote[aria-pressed="true"] { color: var(--accent); background: rgba(127, 140, 135, .25); }
+.votes .vote.star { font-size: 15px; }
+.votes .vote.star[aria-pressed="true"] { color: var(--mark); }
+.paper .picked { color: var(--mark); }
 
 /* Lead: image beside text on wide screens. */
 .lead { flex-direction: row; flex-wrap: wrap; }
