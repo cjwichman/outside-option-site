@@ -6,7 +6,7 @@
   var cfg = window.OO_CONFIG || {};
   var grid = document.getElementById('grid');
   var moreBtn = document.getElementById('more');
-  var state = { items: [], research: [], researchAll: [], filter: 'all', topic: null, builtAt: 0, shown: cfg.firstPage || 14, votes: {}, clicks: {}, db: null, sample: false };
+  var state = { items: [], research: [], researchAll: [], filter: 'all', builtAt: 0, shown: cfg.firstPage || 14, votes: {}, clicks: {}, db: null, sample: false };
 
   var ADVENTURE = ['snow', 'climbing', 'cycling', 'paddling', 'hiking', 'running', 'fishing-hunting', 'surf'];
   function isMedia(i) { return i.media_type === 'film' || i.media_type === 'audio'; }
@@ -19,16 +19,6 @@
     ['media', isMedia],
     ['research', function (i) { return i.media_type === 'research'; }],
     ['picks', function (i) { return i.hand_picked; }]
-  ];
-  // Topics. A second row of filters, applied inside the open feed. A story can fall under several.
-  var TOPICS = [
-    ['snow', function (i) { return overlap(i.topics, ['snow']); }],
-    ['public lands', function (i) { return overlap(i.topics, ['public-lands', 'parks', 'policy', 'conservation', 'wildlife', 'climate', 'wildfire']); }],
-    ['gear', function (i) { return overlap(i.topics, ['gear', 'tech']); }],
-    ['bike', function (i) { return overlap(i.topics, ['cycling']); }],
-    ['long reads', function (i) { return i.format === 'essay' || !!i.longform; }],
-    ['hike', function (i) { return overlap(i.topics, ['hiking', 'running']); }],
-    ['climb', function (i) { return overlap(i.topics, ['climbing']); }]
   ];
   function testOf(list, name) {
     var hit = list.filter(function (f) { return f[0] === name; })[0];
@@ -304,7 +294,6 @@
 
   function render() {
     var all = state.filter === 'research' ? state.researchAll : state.items.filter(testOf(FILTERS, state.filter));
-    if (state.topic && state.filter !== 'research') all = all.filter(testOf(TOPICS, state.topic));
     grid.textContent = '';
     if (!all.length) {
       grid.appendChild(el('p', 'empty mono muted', state.items.length ? 'nothing under this heading today.' : 'nothing yet. the first build has not run.'));
@@ -321,7 +310,7 @@
         var wide = item.tier === 'featured' && wideLeft > 0 && (!!item.thumbnail_url || item.media_type === 'film');
         if (wide) wideLeft--;
         grid.appendChild(block(item, wide));
-        if (n === 3 && state.filter === 'all' && !state.topic && state.research.length) grid.appendChild(researchBlock(state.research));
+        if (n === 3 && state.filter === 'all' && state.research.length) grid.appendChild(researchBlock(state.research));
       });
       moreBtn.hidden = all.length <= visible.length;
     }
@@ -350,38 +339,15 @@
       b.setAttribute('aria-pressed', String(f[0] === state.filter));
       b.addEventListener('click', function () {
         state.filter = f[0];
-        state.topic = null;
         state.shown = cfg.firstPage || 14;
         Array.prototype.forEach.call(nav.children, function (c) { c.setAttribute('aria-pressed', String(c === b)); });
-        renderTopics();
         render();
       });
       nav.appendChild(b);
     });
-    renderTopics();
   }
 
-  // The topic row lists the topics that have a story in the open feed. A second press clears the topic.
-  function renderTopics() {
-    var nav = document.getElementById('topics');
-    if (!nav) return;
-    nav.textContent = '';
-    var inFeed = state.filter === 'research' ? [] : state.items.filter(testOf(FILTERS, state.filter));
-    TOPICS.forEach(function (t) {
-      if (!inFeed.some(t[1])) return;
-      var b = el('button', null, t[0]);
-      b.type = 'button';
-      b.setAttribute('aria-pressed', String(t[0] === state.topic));
-      b.addEventListener('click', function () {
-        state.topic = state.topic === t[0] ? null : t[0];
-        state.shown = cfg.firstPage || 14;
-        Array.prototype.forEach.call(nav.children, function (c) { c.setAttribute('aria-pressed', String(c === b && !!state.topic)); });
-        render();
-      });
-      nav.appendChild(b);
-    });
-    nav.hidden = !nav.children.length;
-  }
+
 
   // ---------- click counts ----------
   // One record per story per visit: the story and the time, nothing about the reader.
@@ -582,7 +548,6 @@
         state.items = items.filter(function (i) { return i.tier !== 'research' && i.tier !== 'research_more'; });
         state.shown = cfg.firstPage || 14;
         state.builtAt = data.built_at ? Date.parse(data.built_at) : 0;
-        state.topic = null;
         if (data.built_at) {
           document.getElementById('built').textContent = (day ? 'edition of ' : 'updated ') +
             new Date(data.built_at).toLocaleString('en-US', day
