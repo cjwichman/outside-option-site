@@ -1,7 +1,33 @@
 {
- "built_at": "2026-12-02T14:54:39.239537+00:00",
+ "built_at": "2026-12-02T15:29:54.707647+00:00",
  "sample": false,
  "items": [
+  {
+   "id": 457,
+   "url": "https://wyofile.com/the-american-west-must-be-big-enough-for-bison",
+   "title": "The American West must be big enough for bison",
+   "blurb": "Argues that a federal grazing standard change could undo bison restoration and that public lands can support both cattle and bison.",
+   "summary": null,
+   "source_name": "WyoFile",
+   "published_at": "2026-12-02T11:20:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://wyofile.com/wp-content/uploads/2024/04/IMG_0307-scaled.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "lead",
+   "explore": false,
+   "created_at": "2026-12-02T15:32:45.083722+00:00",
+   "longform": false,
+   "topics": [
+    "wildlife",
+    "public-lands",
+    "policy"
+   ],
+   "format": "opinion",
+   "paywall": "none"
+  },
   {
    "id": 401,
    "url": "https://www.resources.org/common-resources/the-wildfire-emissions-prevention-act-may-have-unintended-consequences",
@@ -16,7 +42,7 @@
    "duration_min": null,
    "hand_picked": true,
    "curator_note": null,
-   "tier": "lead",
+   "tier": "featured",
    "explore": false,
    "created_at": "2026-12-02T08:08:52.706925+00:00",
    "longform": false,
@@ -78,6 +104,32 @@
    "paywall": "none"
   },
   {
+   "id": 454,
+   "url": "https://www.hcn.org/articles/forest-service-plans-to-bring-livestock-back-to-retired-public-land-leases",
+   "title": "Forest Service plans to bring livestock back to retired public-land leases",
+   "blurb": "The Forest Service plans to restore livestock grazing on retired public-land leases, which conservationists oppose.",
+   "summary": null,
+   "source_name": "High Country News",
+   "published_at": "2026-12-01T09:00:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://i0.wp.com/www.hcn.org/wp-content/uploads/2026/11/51579542213_296ea56164_o-scaled.jpg?fit=2560%2C1708&quality=100&ssl=1",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "featured",
+   "explore": false,
+   "created_at": "2026-12-02T15:32:45.083722+00:00",
+   "longform": true,
+   "topics": [
+    "public-lands",
+    "wildlife",
+    "policy"
+   ],
+   "format": "news",
+   "paywall": "metered"
+  },
+  {
    "id": 400,
    "url": "https://emergencemagazine.org/essay/the-fire-last-time",
    "title": "The Fire Last Time \u2013 Jonathan S. Blake",
@@ -104,78 +156,28 @@
    "paywall": "none"
   },
   {
-   "id": 402,
-   "url": "https://wyofile.com/wyoming-state-land-would-be-closed-to-public-in-tallgrass-data-center-deal",
-   "title": "Wyoming state land would be closed to public in Tallgrass data center deal",
-   "blurb": "Wyoming's top officials will consider closing 1,700 acres of state land in Laramie County to public access for a data center deal.",
+   "id": 456,
+   "url": "https://ourpubliclandsandwaters.substack.com/p/congress-overwhelmingly-passes-baaja",
+   "title": "Congress Overwhelmingly Passes BAAJA Permitting Reform Bill, Codifying Trump\u2019s America First Energy Agenda",
+   "blurb": "Congress passes a permitting reform bill that weakens environmental review rules for energy development.",
    "summary": null,
-   "source_name": "WyoFile",
-   "published_at": "2026-12-01T00:03:37+00:00",
+   "source_name": "Our Public Lands & Waters",
+   "published_at": "2026-12-02T00:44:51+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://wyofile.com/wp-content/uploads/20260608_CheyenneDataCenters_rd_009-copy.jpg",
+   "thumbnail_url": "https://substackcdn.com/image/fetch/$s_!GqM4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8a7d7a8d-d54c-4f76-b81c-bb926ae02534_4032x3024.jpeg",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
    "curator_note": null,
    "tier": "featured",
    "explore": false,
-   "created_at": "2026-12-02T14:54:04.136454+00:00",
+   "created_at": "2026-12-02T15:32:45.083722+00:00",
    "longform": false,
    "topics": [
-    "public-lands",
-    "policy"
-   ],
-   "format": "news",
-   "paywall": "none"
-  },
-  {
-   "id": 367,
-   "url": "https://atmos.earth/podcast/step-into-an-enchanted-forest-with-robin-wall-kimmerer-giuliana-furci-and-more",
-   "title": "Episode no. 33: Step Into an Enchanted Forest With Robin Wall Kimmerer, Giuliana Furci, and More | Atmos",
-   "blurb": "Atmos podcast episode with author Robin Wall Kimmerer and others on forests, fungi, and the ecology of old-growth woodland.",
-   "summary": null,
-   "source_name": "Atmos",
-   "published_at": "2026-11-30T23:27:54.533072+00:00",
-   "media_type": "article",
-   "thumbnail_url": null,
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "featured",
-   "explore": false,
-   "created_at": "2026-11-30T23:31:00.248178+00:00",
-   "longform": true,
-   "topics": [
-    "conservation",
-    "culture"
-   ],
-   "format": "audio",
-   "paywall": "none"
-  },
-  {
-   "id": 422,
-   "url": "https://outsideinradio.org/shows/the-butterfly-mom",
-   "title": "The Butterfly Mom",
-   "blurb": "Producer Kathleen Shannon visits a monarch nursery and reports on scientists' concerns that releasing reared monarchs may harm them.",
-   "summary": null,
-   "source_name": "Outside/In",
-   "published_at": "2026-12-02T09:00:00+00:00",
-   "media_type": "audio",
-   "thumbnail_url": "https://megaphone-images.spotifycdn.com/podcasts/92a41d70-fb1b-11f0-b1a6-f3b9239491f1/image/caa895633ab23bcefd6d4c174a691e2b.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "embed_url": "https://prefix.up.audio/s/www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/tcQd6Q6C0RUUlOHq1Ytj/mgln.ai/e/51/pscrb.fm/rss/p/traffic.megaphone.fm/TPG9630225873.mp3",
-   "duration_min": 30,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "featured",
-   "explore": false,
-   "created_at": "2026-12-02T14:54:04.136454+00:00",
-   "longform": false,
-   "topics": [
-    "wildlife",
+    "policy",
     "conservation"
    ],
-   "format": "audio",
+   "format": "news",
    "paywall": "none"
   },
   {
@@ -204,6 +206,107 @@
    "paywall": "none"
   },
   {
+   "id": 453,
+   "url": "https://www.republic.land/pocket-veto",
+   "title": "Pocket Veto",
+   "blurb": "Explains how an Interior Department order lets one Montana governor block a federal conservation land deal.",
+   "summary": null,
+   "source_name": "RE:PUBLIC",
+   "published_at": "2026-12-02T12:00:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://storage.ghost.io/c/b7/09/b709423e-b79b-4d73-8928-f72bc49bbb9e/content/images/2026/12/Screenshot-2026-12-01-at-10.01.51---AM.png",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-12-02T15:32:45.083722+00:00",
+   "longform": true,
+   "topics": [
+    "public-lands",
+    "conservation",
+    "policy"
+   ],
+   "format": "essay",
+   "paywall": "none"
+  },
+  {
+   "id": 442,
+   "url": "https://www.youtube.com/shorts/KUPt9uFRuu0",
+   "title": "Swimming 900 Miles Down the California Coast | #wiwl #podcast #shorts #rei #swimming #recordbreaking",
+   "blurb": "A short clip describes Catherine Breed's 111-day open water swim down the California coast.",
+   "summary": null,
+   "source_name": "REI (YouTube)",
+   "published_at": "2026-12-01T17:00:19+00:00",
+   "media_type": "film",
+   "thumbnail_url": "https://i4.ytimg.com/vi/KUPt9uFRuu0/hqdefault.jpg",
+   "embed_url": "https://www.youtube.com/embed/KUPt9uFRuu0",
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-12-02T14:57:39.170777+00:00",
+   "longform": false,
+   "topics": [
+    "water",
+    "culture"
+   ],
+   "format": "film",
+   "paywall": "none"
+  },
+  {
+   "id": 402,
+   "url": "https://wyofile.com/wyoming-state-land-would-be-closed-to-public-in-tallgrass-data-center-deal",
+   "title": "Wyoming state land would be closed to public in Tallgrass data center deal",
+   "blurb": "Wyoming's top officials will consider closing 1,700 acres of state land in Laramie County to public access for a data center deal.",
+   "summary": null,
+   "source_name": "WyoFile",
+   "published_at": "2026-12-01T00:03:37+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://wyofile.com/wp-content/uploads/20260608_CheyenneDataCenters_rd_009-copy.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-12-02T14:54:04.136454+00:00",
+   "longform": false,
+   "topics": [
+    "public-lands",
+    "policy"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
+   "id": 367,
+   "url": "https://atmos.earth/podcast/step-into-an-enchanted-forest-with-robin-wall-kimmerer-giuliana-furci-and-more",
+   "title": "Episode no. 33: Step Into an Enchanted Forest With Robin Wall Kimmerer, Giuliana Furci, and More | Atmos",
+   "blurb": "Atmos podcast episode with author Robin Wall Kimmerer and others on forests, fungi, and the ecology of old-growth woodland.",
+   "summary": null,
+   "source_name": "Atmos",
+   "published_at": "2026-11-30T23:27:54.533072+00:00",
+   "media_type": "article",
+   "thumbnail_url": null,
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-30T23:31:00.248178+00:00",
+   "longform": true,
+   "topics": [
+    "conservation",
+    "culture"
+   ],
+   "format": "audio",
+   "paywall": "none"
+  },
+  {
    "id": 359,
    "url": "https://www.hcn.org/issues/58-12/recovery-in-the-wake-of-the-aspen-acres-fire",
    "title": "Recovery in the wake of the Aspen Acres Fire",
@@ -229,28 +332,28 @@
    "paywall": "metered"
   },
   {
-   "id": 123,
-   "url": "https://atmos.earth/ecological-wisdom/a-thousand-trunks-one-root-on-clonal-aspens-and-conformity",
-   "title": "A Thousand Trunks, One Root: On Clonal Aspens and Conformity | Atmos",
-   "blurb": "An essay on clonal aspen groves, using them to ask what counts as one individual tree.",
+   "id": 422,
+   "url": "https://outsideinradio.org/shows/the-butterfly-mom",
+   "title": "The Butterfly Mom",
+   "blurb": "Producer Kathleen Shannon visits a monarch nursery and reports on scientists' concerns that releasing reared monarchs may harm them.",
    "summary": null,
-   "source_name": "Atmos",
-   "published_at": "2026-11-27T09:00:36+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://atmos.earth/wp-content/uploads/2026/11/among-the-golden-aspens-xuebing-du_hor-1280x719.jpg",
-   "embed_url": null,
-   "duration_min": null,
+   "source_name": "Outside/In",
+   "published_at": "2026-12-02T09:00:00+00:00",
+   "media_type": "audio",
+   "thumbnail_url": "https://megaphone-images.spotifycdn.com/podcasts/92a41d70-fb1b-11f0-b1a6-f3b9239491f1/image/caa895633ab23bcefd6d4c174a691e2b.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "embed_url": "https://prefix.up.audio/s/www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/tcQd6Q6C0RUUlOHq1Ytj/mgln.ai/e/51/pscrb.fm/rss/p/traffic.megaphone.fm/TPG9630225873.mp3",
+   "duration_min": 30,
    "hand_picked": false,
    "curator_note": null,
    "tier": "river",
    "explore": false,
-   "created_at": "2026-11-29T13:27:33.454619+00:00",
-   "longform": true,
+   "created_at": "2026-12-02T14:54:04.136454+00:00",
+   "longform": false,
    "topics": [
     "wildlife",
-    "culture"
+    "conservation"
    ],
-   "format": "essay",
+   "format": "audio",
    "paywall": "none"
   },
   {
@@ -276,6 +379,31 @@
     "culture"
    ],
    "format": "essay",
+   "paywall": "none"
+  },
+  {
+   "id": 408,
+   "url": "https://www.youtube.com/watch?v=4zfPv7_3djA",
+   "title": "Back On Black | Tucker Carr & Lalo Rambaud",
+   "blurb": "Eight-minute freeride ski film by Tucker Carr and Lalo Rambaud, shot in La Clusaz, France, and North America.",
+   "summary": null,
+   "source_name": "Teton Gravity Research (YouTube)",
+   "published_at": "2026-12-01T17:38:56+00:00",
+   "media_type": "film",
+   "thumbnail_url": "https://i1.ytimg.com/vi/4zfPv7_3djA/hqdefault.jpg",
+   "embed_url": "https://www.youtube.com/embed/4zfPv7_3djA",
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-12-02T14:54:04.136454+00:00",
+   "longform": false,
+   "topics": [
+    "snow",
+    "culture"
+   ],
+   "format": "film",
    "paywall": "none"
   },
   {
@@ -305,31 +433,6 @@
    "paywall": "none"
   },
   {
-   "id": 110,
-   "url": "https://www.npr.org/2026/11/27/nx-s1-6048521/how-a-record-el-nino-is-hitting-your-wallet",
-   "title": "How a record El Ni\u00f1o is hitting your wallet",
-   "blurb": "An episode on how a strong El Ni\u00f1o is hurting Peru's anchovy fishery and raising costs worldwide.",
-   "summary": null,
-   "source_name": "The Indicator",
-   "published_at": "2026-11-27T08:00:00+00:00",
-   "media_type": "audio",
-   "thumbnail_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3377x1900+0+0/resize/1280/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff8%2F01%2F5cb044d14199be3bc8f37c986584%2Fb533f1db-60c2-4b5b-b3b8-064bf9396cd4.jpg",
-   "embed_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/56259755-0133-4d54-9752-66b9f8d2f49e/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=56259755-0133-4d54-9752-66b9f8d2f49e&feed=IFy3imsg&t=podcast&e=nx-s1-6048521&p=510325&d=605&size=9688777",
-   "duration_min": 10,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T13:27:33.454619+00:00",
-   "longform": false,
-   "topics": [
-    "climate",
-    "water"
-   ],
-   "format": "audio",
-   "paywall": "none"
-  },
-  {
    "id": 378,
    "url": "https://biographic.com/the-veterinary-hospital-that-fights-wildlife-crime",
    "title": "The Veterinary Hospital That Fights Wildlife Crime",
@@ -352,6 +455,31 @@
     "conservation"
    ],
    "format": "news",
+   "paywall": "none"
+  },
+  {
+   "id": 110,
+   "url": "https://www.npr.org/2026/11/27/nx-s1-6048521/how-a-record-el-nino-is-hitting-your-wallet",
+   "title": "How a record El Ni\u00f1o is hitting your wallet",
+   "blurb": "An episode on how a strong El Ni\u00f1o is hurting Peru's anchovy fishery and raising costs worldwide.",
+   "summary": null,
+   "source_name": "The Indicator",
+   "published_at": "2026-11-27T08:00:00+00:00",
+   "media_type": "audio",
+   "thumbnail_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3377x1900+0+0/resize/1280/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff8%2F01%2F5cb044d14199be3bc8f37c986584%2Fb533f1db-60c2-4b5b-b3b8-064bf9396cd4.jpg",
+   "embed_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/56259755-0133-4d54-9752-66b9f8d2f49e/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=56259755-0133-4d54-9752-66b9f8d2f49e&feed=IFy3imsg&t=podcast&e=nx-s1-6048521&p=510325&d=605&size=9688777",
+   "duration_min": 10,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T13:27:33.454619+00:00",
+   "longform": false,
+   "topics": [
+    "climate",
+    "water"
+   ],
+   "format": "audio",
    "paywall": "none"
   },
   {
@@ -404,31 +532,6 @@
    "paywall": "none"
   },
   {
-   "id": 408,
-   "url": "https://www.youtube.com/watch?v=4zfPv7_3djA",
-   "title": "Back On Black | Tucker Carr & Lalo Rambaud",
-   "blurb": "Eight-minute freeride ski film by Tucker Carr and Lalo Rambaud, shot in La Clusaz, France, and North America.",
-   "summary": null,
-   "source_name": "Teton Gravity Research (YouTube)",
-   "published_at": "2026-12-01T17:38:56+00:00",
-   "media_type": "film",
-   "thumbnail_url": "https://i1.ytimg.com/vi/4zfPv7_3djA/hqdefault.jpg",
-   "embed_url": "https://www.youtube.com/embed/4zfPv7_3djA",
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-12-02T14:54:04.136454+00:00",
-   "longform": false,
-   "topics": [
-    "snow",
-    "culture"
-   ],
-   "format": "film",
-   "paywall": "none"
-  },
-  {
    "id": 307,
    "url": "https://bonnercountydailybee.com/news/2026/nov/28/interior-wants-to-sell-public-lands-and-shrink-the",
    "title": "Interior wants to sell public lands and shrink the federal estate",
@@ -451,6 +554,31 @@
     "policy"
    ],
    "format": "news",
+   "paywall": "none"
+  },
+  {
+   "id": 443,
+   "url": "https://www.youtube.com/watch?v=ZfGVMgpKoi4",
+   "title": "Swimming 900+ Miles Down the California Coast with Catherine Breed",
+   "blurb": "A video interview covers Catherine Breed's 900-mile open water swim from Oregon to the Mexican border.",
+   "summary": null,
+   "source_name": "REI (YouTube)",
+   "published_at": "2026-12-01T11:10:15+00:00",
+   "media_type": "film",
+   "thumbnail_url": "https://i3.ytimg.com/vi/ZfGVMgpKoi4/hqdefault.jpg",
+   "embed_url": "https://www.youtube.com/embed/ZfGVMgpKoi4",
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-12-02T14:57:39.170777+00:00",
+   "longform": false,
+   "topics": [
+    "water",
+    "culture"
+   ],
+   "format": "film",
    "paywall": "none"
   },
   {
@@ -498,32 +626,6 @@
    "longform": false,
    "topics": [
     "public-lands",
-    "policy"
-   ],
-   "format": "news",
-   "paywall": "none"
-  },
-  {
-   "id": 363,
-   "url": "https://wyofile.com/spawned-by-wolf-cruelty-case-wyoming-sportsmanship-looks-to-shape-the-ethical-hunters-of-tomorrow",
-   "title": "Spawned by wolf cruelty case, Wyoming Sportsmanship looks to shape the ethical hunters of tomorrow",
-   "blurb": "Reports that Wyoming Sportsmanship, formed after a wolf cruelty case, is expanding hunter education and lobbying on state rules.",
-   "summary": null,
-   "source_name": "WyoFile",
-   "published_at": "2026-11-30T11:27:00+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://wyofile.com/wp-content/uploads/9D26B4D4-C06B-403D-9689-B7299C85E2D1.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-30T23:31:00.248178+00:00",
-   "longform": false,
-   "topics": [
-    "fishing-hunting",
-    "wildlife",
     "policy"
    ],
    "format": "news",
@@ -580,56 +682,6 @@
    "paywall": "none"
   },
   {
-   "id": 441,
-   "url": "https://www.npr.org/2026/11/30/nx-s1-6054930/the-killing-of-an-invasive-deer",
-   "title": "The Killing of an Invasive Deer",
-   "blurb": "A podcast reports on a growing venison business built around invasive deer on Maui.",
-   "summary": null,
-   "source_name": "The Indicator",
-   "published_at": "2026-11-30T08:00:00+00:00",
-   "media_type": "audio",
-   "thumbnail_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2600x1463+0+0/resize/1280/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa2%2Ff7%2Feb526d9048a5b179ac424058cc0b%2F630d402e-f629-48e5-ba8f-e9c9f72460fa.png",
-   "embed_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/1f305ee3-77ae-400c-9559-1dbdc3d43268/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=1f305ee3-77ae-400c-9559-1dbdc3d43268&feed=IFy3imsg&t=podcast&e=nx-s1-6054930&p=510325&d=513&size=8219672",
-   "duration_min": 9,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-12-02T14:57:39.170777+00:00",
-   "longform": false,
-   "topics": [
-    "wildlife",
-    "conservation"
-   ],
-   "format": "audio",
-   "paywall": "none"
-  },
-  {
-   "id": 443,
-   "url": "https://www.youtube.com/watch?v=ZfGVMgpKoi4",
-   "title": "Swimming 900+ Miles Down the California Coast with Catherine Breed",
-   "blurb": "A video interview covers Catherine Breed's 900-mile open water swim from Oregon to the Mexican border.",
-   "summary": null,
-   "source_name": "REI (YouTube)",
-   "published_at": "2026-12-01T11:10:15+00:00",
-   "media_type": "film",
-   "thumbnail_url": "https://i3.ytimg.com/vi/ZfGVMgpKoi4/hqdefault.jpg",
-   "embed_url": "https://www.youtube.com/embed/ZfGVMgpKoi4",
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-12-02T14:57:39.170777+00:00",
-   "longform": false,
-   "topics": [
-    "water",
-    "culture"
-   ],
-   "format": "film",
-   "paywall": "none"
-  },
-  {
    "id": 308,
    "url": "https://adventure.com/trail-mapping-apps-all-trails-public-lands-program",
    "title": "Crowd-sourced, public trail mapping is putting our landscapes at risk. So what is the biggest trail mapping app doing about it?",
@@ -654,6 +706,55 @@
    ],
    "format": "news",
    "paywall": "none"
+  },
+  {
+   "id": 123,
+   "url": "https://atmos.earth/ecological-wisdom/a-thousand-trunks-one-root-on-clonal-aspens-and-conformity",
+   "title": "A Thousand Trunks, One Root: On Clonal Aspens and Conformity | Atmos",
+   "blurb": "An essay on clonal aspen groves, using them to ask what counts as one individual tree.",
+   "summary": null,
+   "source_name": "Atmos",
+   "published_at": "2026-11-27T09:00:36+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://atmos.earth/wp-content/uploads/2026/11/among-the-golden-aspens-xuebing-du_hor-1280x719.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T13:27:33.454619+00:00",
+   "longform": true,
+   "topics": [
+    "wildlife",
+    "culture"
+   ],
+   "format": "essay",
+   "paywall": "none"
+  },
+  {
+   "id": 455,
+   "url": "https://www.hcn.org/issues/58-12/letters-to-the-editor-december-2026",
+   "title": "Letters to the Editor, December 2026",
+   "blurb": "Reader letters to the editor of High Country News for December 2026.",
+   "summary": null,
+   "source_name": "High Country News",
+   "published_at": "2026-12-01T08:45:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://i0.wp.com/www.hcn.org/wp-content/uploads/2024/03/2023-09-Reporting-192-scaled.jpg?fit=2560%2C1706&quality=100&ssl=1",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-12-02T15:32:45.083722+00:00",
+   "longform": true,
+   "topics": [
+    "culture"
+   ],
+   "format": "essay",
+   "paywall": "metered"
   },
   {
    "id": 403,
@@ -681,56 +782,6 @@
    "paywall": "none"
   },
   {
-   "id": 442,
-   "url": "https://www.youtube.com/shorts/KUPt9uFRuu0",
-   "title": "Swimming 900 Miles Down the California Coast | #wiwl #podcast #shorts #rei #swimming #recordbreaking",
-   "blurb": "A short clip describes Catherine Breed's 111-day open water swim down the California coast.",
-   "summary": null,
-   "source_name": "REI (YouTube)",
-   "published_at": "2026-12-01T17:00:19+00:00",
-   "media_type": "film",
-   "thumbnail_url": "https://i4.ytimg.com/vi/KUPt9uFRuu0/hqdefault.jpg",
-   "embed_url": "https://www.youtube.com/embed/KUPt9uFRuu0",
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-12-02T14:57:39.170777+00:00",
-   "longform": false,
-   "topics": [
-    "water",
-    "culture"
-   ],
-   "format": "film",
-   "paywall": "none"
-  },
-  {
-   "id": 124,
-   "url": "https://atmos.earth/political-landscapes/giving-thanks-in-the-age-of-climate-anxiety",
-   "title": "Giving Thanks in the Age of Climate Anxiety | Atmos",
-   "blurb": "A personal essay offering four reasons for hope about the climate future after disappointing international talks.",
-   "summary": null,
-   "source_name": "Atmos",
-   "published_at": "2026-11-25T19:08:59+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://atmos.earth/wp-content/uploads/2026/11/caluwi02675_hor-1280x720.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T13:27:33.454619+00:00",
-   "longform": true,
-   "topics": [
-    "climate",
-    "culture"
-   ],
-   "format": "opinion",
-   "paywall": "none"
-  },
-  {
    "id": 56,
    "url": "https://semi-rad.com/2026/11/friday-inspiration-564",
    "title": "Friday Inspiration 564",
@@ -752,6 +803,32 @@
     "culture"
    ],
    "format": "essay",
+   "paywall": "none"
+  },
+  {
+   "id": 363,
+   "url": "https://wyofile.com/spawned-by-wolf-cruelty-case-wyoming-sportsmanship-looks-to-shape-the-ethical-hunters-of-tomorrow",
+   "title": "Spawned by wolf cruelty case, Wyoming Sportsmanship looks to shape the ethical hunters of tomorrow",
+   "blurb": "Reports that Wyoming Sportsmanship, formed after a wolf cruelty case, is expanding hunter education and lobbying on state rules.",
+   "summary": null,
+   "source_name": "WyoFile",
+   "published_at": "2026-11-30T11:27:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://wyofile.com/wp-content/uploads/9D26B4D4-C06B-403D-9689-B7299C85E2D1.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-30T23:31:00.248178+00:00",
+   "longform": false,
+   "topics": [
+    "fishing-hunting",
+    "wildlife",
+    "policy"
+   ],
+   "format": "news",
    "paywall": "none"
   },
   {
@@ -830,6 +907,31 @@
    "paywall": "none"
   },
   {
+   "id": 446,
+   "url": "https://www.powder.com/news/sundance-new-trail-map-utah",
+   "title": "Underrated Utah Ski Resort Releases New Trail Map Following Construction of New Lift",
+   "blurb": "Sundance Resort in Utah releases a new trail map after installing a new chairlift this season.",
+   "summary": null,
+   "source_name": "Powder",
+   "published_at": "2026-12-02T14:18:19+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxOTgy/untitled-design-2026-12-02t091204-182.jpg?profile=rss",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-12-02T15:32:45.083722+00:00",
+   "longform": false,
+   "topics": [
+    "snow",
+    "mountain-towns"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
    "id": 434,
    "url": "https://blisterreview.com/gear-reviews/gift-guides/blister-holiday-gift-guide-2026-in-the-garage",
    "title": "Blister Holiday Gift Guide 2026 | In the Garage",
@@ -904,6 +1006,31 @@
    "paywall": "none"
   },
   {
+   "id": 343,
+   "url": "https://theradavist.com/circles-tailored-and-pine-fields-market-in-nagoya-japan",
+   "title": "Circles Tailored and Pine Fields Market in Nagoya, Japan \u2013 John Watson",
+   "blurb": "A visit to two new Nagoya businesses, a tailoring shop tied to a bike brand and a bakery, with photos.",
+   "summary": null,
+   "source_name": "The Radavist",
+   "published_at": "2026-11-30T07:30:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://images.theradavist.com/uploads/2026/11/Circles-Tailored-Nagoya-Custom-Bike-Shop-15.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-30T23:31:00.248178+00:00",
+   "longform": true,
+   "topics": [
+    "cycling",
+    "culture"
+   ],
+   "format": "essay",
+   "paywall": "none"
+  },
+  {
    "id": 417,
    "url": "https://www.outsideonline.com/outdoor-adventure/exploration-survival/yellowstone-bear-attack-teen-hunter",
    "title": "A Bear Mauled a Hunter Near Yellowstone. Bear Spray May Have Saved His Life.",
@@ -930,66 +1057,15 @@
    "paywall": "metered"
   },
   {
-   "id": 343,
-   "url": "https://theradavist.com/circles-tailored-and-pine-fields-market-in-nagoya-japan",
-   "title": "Circles Tailored and Pine Fields Market in Nagoya, Japan \u2013 John Watson",
-   "blurb": "A visit to two new Nagoya businesses, a tailoring shop tied to a bike brand and a bakery, with photos.",
+   "id": 124,
+   "url": "https://atmos.earth/political-landscapes/giving-thanks-in-the-age-of-climate-anxiety",
+   "title": "Giving Thanks in the Age of Climate Anxiety | Atmos",
+   "blurb": "A personal essay offering four reasons for hope about the climate future after disappointing international talks.",
    "summary": null,
-   "source_name": "The Radavist",
-   "published_at": "2026-11-30T07:30:00+00:00",
+   "source_name": "Atmos",
+   "published_at": "2026-11-25T19:08:59+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://images.theradavist.com/uploads/2026/11/Circles-Tailored-Nagoya-Custom-Bike-Shop-15.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-30T23:31:00.248178+00:00",
-   "longform": true,
-   "topics": [
-    "cycling",
-    "culture"
-   ],
-   "format": "essay",
-   "paywall": "none"
-  },
-  {
-   "id": 327,
-   "url": "https://www.republic.land/dropping-anchor",
-   "title": "Dropping Anchor",
-   "blurb": "Coastal cities restrict long-term anchoring, ending a long period in which liveaboard boaters stayed in public waters.",
-   "summary": null,
-   "source_name": "RE:PUBLIC",
-   "published_at": "2026-11-24T12:00:00+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://storage.ghost.io/c/b7/09/b709423e-b79b-4d73-8928-f72bc49bbb9e/content/images/2026/11/Dinner-Key-credit-malynda-2.jpeg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T20:42:12.352058+00:00",
-   "longform": true,
-   "topics": [
-    "water",
-    "public-lands",
-    "policy"
-   ],
-   "format": "news",
-   "paywall": "none"
-  },
-  {
-   "id": 17,
-   "url": "https://wyofile.com/elite-female-athletes-forged-on-the-anvil-of-the-teton-mountains",
-   "title": "Elite female athletes forged on the anvil of the Teton Mountains",
-   "blurb": "A Jackson Hole museum exhibit of black-and-white prints honoring female athletes, with a December talk to follow.",
-   "summary": null,
-   "source_name": "WyoFile",
-   "published_at": "2026-11-27T11:25:00+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://wyofile.com/wp-content/uploads/Cullinane-negs.jpg",
+   "thumbnail_url": "https://atmos.earth/wp-content/uploads/2026/11/caluwi02675_hor-1280x720.jpg",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -997,35 +1073,9 @@
    "tier": "river",
    "explore": false,
    "created_at": "2026-11-29T13:27:33.454619+00:00",
-   "longform": false,
+   "longform": true,
    "topics": [
-    "culture",
-    "mountain-towns"
-   ],
-   "format": "notice",
-   "paywall": "none"
-  },
-  {
-   "id": 164,
-   "url": "https://www.powder.com/news/internet-powder-days-better-worse",
-   "title": "The POWDER Staff Debates: Has the Internet Made Powder Days Better or Worse?",
-   "blurb": "Staff members argue over whether online sharing has improved or hurt the experience of skiing fresh powder.",
-   "summary": null,
-   "source_name": "Powder",
-   "published_at": "2026-11-29T12:08:00+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNjM3/untitled.jpg?profile=rss&x=67&y=50",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T15:32:25.617262+00:00",
-   "longform": false,
-   "topics": [
-    "snow",
-    "tech",
+    "climate",
     "culture"
    ],
    "format": "opinion",
@@ -1080,6 +1130,32 @@
    ],
    "format": "essay",
    "paywall": "metered"
+  },
+  {
+   "id": 327,
+   "url": "https://www.republic.land/dropping-anchor",
+   "title": "Dropping Anchor",
+   "blurb": "Coastal cities restrict long-term anchoring, ending a long period in which liveaboard boaters stayed in public waters.",
+   "summary": null,
+   "source_name": "RE:PUBLIC",
+   "published_at": "2026-11-24T12:00:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://storage.ghost.io/c/b7/09/b709423e-b79b-4d73-8928-f72bc49bbb9e/content/images/2026/11/Dinner-Key-credit-malynda-2.jpeg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T20:42:12.352058+00:00",
+   "longform": true,
+   "topics": [
+    "water",
+    "public-lands",
+    "policy"
+   ],
+   "format": "news",
+   "paywall": "none"
   },
   {
    "id": 409,
@@ -1258,6 +1334,57 @@
    "paywall": "none"
   },
   {
+   "id": 17,
+   "url": "https://wyofile.com/elite-female-athletes-forged-on-the-anvil-of-the-teton-mountains",
+   "title": "Elite female athletes forged on the anvil of the Teton Mountains",
+   "blurb": "A Jackson Hole museum exhibit of black-and-white prints honoring female athletes, with a December talk to follow.",
+   "summary": null,
+   "source_name": "WyoFile",
+   "published_at": "2026-11-27T11:25:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://wyofile.com/wp-content/uploads/Cullinane-negs.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T13:27:33.454619+00:00",
+   "longform": false,
+   "topics": [
+    "culture",
+    "mountain-towns"
+   ],
+   "format": "notice",
+   "paywall": "none"
+  },
+  {
+   "id": 164,
+   "url": "https://www.powder.com/news/internet-powder-days-better-worse",
+   "title": "The POWDER Staff Debates: Has the Internet Made Powder Days Better or Worse?",
+   "blurb": "Staff members argue over whether online sharing has improved or hurt the experience of skiing fresh powder.",
+   "summary": null,
+   "source_name": "Powder",
+   "published_at": "2026-11-29T12:08:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNjM3/untitled.jpg?profile=rss&x=67&y=50",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T15:32:25.617262+00:00",
+   "longform": false,
+   "topics": [
+    "snow",
+    "tech",
+    "culture"
+   ],
+   "format": "opinion",
+   "paywall": "none"
+  },
+  {
    "id": 349,
    "url": "https://www.climbing.com/gear/how-to-make-a-rock-horn-climbing-anchor",
    "title": "When Does Conserving Gear Go Too Far?",
@@ -1283,28 +1410,28 @@
    "paywall": "metered"
   },
   {
-   "id": 366,
-   "url": "https://atmos.earth/art-and-culture/how-nuisance-bear-turns-the-wildlife-documentary-inside-out",
-   "title": "'Nuisance Bear' Turns Wildlife Documentaries Inside Out | Atmos",
-   "blurb": "Filmmakers Jack Weisman and Gabriela Osio Vanden describe their documentary about a nuisance bear and their approach to wildlife filmmaking.",
+   "id": 441,
+   "url": "https://www.npr.org/2026/11/30/nx-s1-6054930/the-killing-of-an-invasive-deer",
+   "title": "The Killing of an Invasive Deer",
+   "blurb": "A podcast reports on a growing venison business built around invasive deer on Maui.",
    "summary": null,
-   "source_name": "Atmos",
-   "published_at": "2026-11-25T20:12:06.419+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://cdn.sanity.io/images/65u37m8p/production/e7cbd979f58bacb341c790be2020087564234b88-3000x2400.jpg?rect=0,413,3000,1575&w=1200&h=630&fit=crop&auto=format",
-   "embed_url": null,
-   "duration_min": null,
+   "source_name": "The Indicator",
+   "published_at": "2026-11-30T08:00:00+00:00",
+   "media_type": "audio",
+   "thumbnail_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2600x1463+0+0/resize/1280/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa2%2Ff7%2Feb526d9048a5b179ac424058cc0b%2F630d402e-f629-48e5-ba8f-e9c9f72460fa.png",
+   "embed_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/1f305ee3-77ae-400c-9559-1dbdc3d43268/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=1f305ee3-77ae-400c-9559-1dbdc3d43268&feed=IFy3imsg&t=podcast&e=nx-s1-6054930&p=510325&d=513&size=8219672",
+   "duration_min": 9,
    "hand_picked": false,
    "curator_note": null,
    "tier": "river",
    "explore": false,
-   "created_at": "2026-11-30T23:31:00.248178+00:00",
-   "longform": true,
+   "created_at": "2026-12-02T14:57:39.170777+00:00",
+   "longform": false,
    "topics": [
     "wildlife",
-    "culture"
+    "conservation"
    ],
-   "format": "film",
+   "format": "audio",
    "paywall": "none"
   },
   {
@@ -1331,32 +1458,6 @@
    ],
    "format": "essay",
    "paywall": "none"
-  },
-  {
-   "id": 2,
-   "url": "https://www.hcn.org/articles/will-colorado-river-cuts-deplete-tucsons-groundwater-savings",
-   "title": "Will Colorado River cuts deplete Tucson\u2019s groundwater savings?",
-   "blurb": "Tucson has stored Colorado River water underground, and reduced river allocations may now cut into those groundwater savings.",
-   "summary": null,
-   "source_name": "High Country News",
-   "published_at": "2026-11-23T09:15:00+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://www.hcn.org/wp-content/uploads/2026/11/261120_AZ_LUMINARIA_TUSCON_-100.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T13:27:33.454619+00:00",
-   "longform": true,
-   "topics": [
-    "water",
-    "conservation",
-    "climate"
-   ],
-   "format": "news",
-   "paywall": "metered"
   },
   {
    "id": 362,
@@ -1482,31 +1583,6 @@
     "culture"
    ],
    "format": "photo",
-   "paywall": "none"
-  },
-  {
-   "id": 352,
-   "url": "https://www.powder.com/news/duck-mountain-ski-area-wont-open-due-to-flood-damage",
-   "title": "Canadian Ski Area Won't Open Due to Flood Damage",
-   "blurb": "Summer flooding in Saskatchewan damaged a ski area, which will not open for the coming winter season.",
-   "summary": null,
-   "source_name": "Powder",
-   "published_at": "2026-11-30T20:33:19+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNzk5/pxl_20261029_2220458822-scaled.jpg?profile=rss",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-30T23:31:00.248178+00:00",
-   "longform": false,
-   "topics": [
-    "snow",
-    "water"
-   ],
-   "format": "news",
    "paywall": "none"
   },
   {
@@ -1660,6 +1736,57 @@
    "paywall": "none"
   },
   {
+   "id": 366,
+   "url": "https://atmos.earth/art-and-culture/how-nuisance-bear-turns-the-wildlife-documentary-inside-out",
+   "title": "'Nuisance Bear' Turns Wildlife Documentaries Inside Out | Atmos",
+   "blurb": "Filmmakers Jack Weisman and Gabriela Osio Vanden describe their documentary about a nuisance bear and their approach to wildlife filmmaking.",
+   "summary": null,
+   "source_name": "Atmos",
+   "published_at": "2026-11-25T20:12:06.419+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://cdn.sanity.io/images/65u37m8p/production/e7cbd979f58bacb341c790be2020087564234b88-3000x2400.jpg?rect=0,413,3000,1575&w=1200&h=630&fit=crop&auto=format",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-30T23:31:00.248178+00:00",
+   "longform": true,
+   "topics": [
+    "wildlife",
+    "culture"
+   ],
+   "format": "film",
+   "paywall": "none"
+  },
+  {
+   "id": 2,
+   "url": "https://www.hcn.org/articles/will-colorado-river-cuts-deplete-tucsons-groundwater-savings",
+   "title": "Will Colorado River cuts deplete Tucson\u2019s groundwater savings?",
+   "blurb": "Tucson has stored Colorado River water underground, and reduced river allocations may now cut into those groundwater savings.",
+   "summary": null,
+   "source_name": "High Country News",
+   "published_at": "2026-11-23T09:15:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://www.hcn.org/wp-content/uploads/2026/11/261120_AZ_LUMINARIA_TUSCON_-100.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T13:27:33.454619+00:00",
+   "longform": true,
+   "topics": [
+    "water",
+    "conservation",
+    "climate"
+   ],
+   "format": "news",
+   "paywall": "metered"
+  },
+  {
    "id": 411,
    "url": "https://www.youtube.com/shorts/iopmarebZ0c",
    "title": "Showing the Boys Around Andorra",
@@ -1685,28 +1812,29 @@
    "paywall": "none"
   },
   {
-   "id": 1,
-   "url": "https://www.hcn.org/issues/inside-an-inupiaq-sauna-custom",
-   "title": "Inside an I\u00f1upiaq sauna custom",
-   "blurb": "A feature on the maqvik, an I\u00f1upiaq sauna tradition tied to cleansing and community gatherings.",
+   "id": 448,
+   "url": "https://www.powder.com/news/free-avalanche-forecast-app-major-update",
+   "title": "Free Avalanche Forecast App Gets Major Update With Favorites and Expanded Weather Info",
+   "blurb": "The Colorado Avalanche Information Center releases an app update adding favorites and expanded weather information.",
    "summary": null,
-   "source_name": "High Country News",
-   "published_at": "2026-11-24T09:00:00+00:00",
+   "source_name": "Powder",
+   "published_at": "2026-12-01T19:12:42+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://i0.wp.com/www.hcn.org/wp-content/uploads/2026/10/sweat-clean-58-11_1.jpg?fit=2001%2C2001&quality=100&ssl=1",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxOTI1/untitled-design-1272.png?profile=rss",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
    "curator_note": null,
    "tier": "river",
    "explore": false,
-   "created_at": "2026-11-29T13:27:33.454619+00:00",
-   "longform": true,
+   "created_at": "2026-12-02T15:32:45.083722+00:00",
+   "longform": false,
    "topics": [
-    "culture"
+    "snow",
+    "tech"
    ],
    "format": "news",
-   "paywall": "metered"
+   "paywall": "none"
   },
   {
    "id": 390,
@@ -1809,31 +1937,6 @@
    "paywall": "none"
   },
   {
-   "id": 328,
-   "url": "https://www.republic.land/ma",
-   "title": "Public Lands, Public Notice",
-   "blurb": "RE:PUBLIC launches a lands map that tracks federal decisions affecting public places.",
-   "summary": null,
-   "source_name": "RE:PUBLIC",
-   "published_at": "2026-11-20T12:00:00+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://storage.ghost.io/c/b7/09/b709423e-b79b-4d73-8928-f72bc49bbb9e/content/images/2026/11/Screenshot-2026-11-18-at-12.47.37---PM.png",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T20:42:12.352058+00:00",
-   "longform": true,
-   "topics": [
-    "public-lands",
-    "policy"
-   ],
-   "format": "maps-data",
-   "paywall": "none"
-  },
-  {
    "id": 30,
    "url": "https://www.blueridgeoutdoors.com/sponsored-content/24-hours-of-mountain-adventure-in-front-royal-va",
    "title": "24 Hours of Mountain Adventure in Front Royal, VA",
@@ -1854,31 +1957,6 @@
    "topics": [
     "mountain-towns",
     "hiking"
-   ],
-   "format": "essay",
-   "paywall": "none"
-  },
-  {
-   "id": 357,
-   "url": "https://www.powder.com/news/big-snow-american-dream-indoor-skiing-review",
-   "title": "Skiing Indoors Is More Fun Than I Thought Possible",
-   "blurb": "A writer describes skiing at Big SNOW American Dream, an indoor ski facility in New Jersey.",
-   "summary": null,
-   "source_name": "Powder",
-   "published_at": "2026-11-30T14:03:59+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNzM3/untitled-design-2026-11-30t085211-295.jpg?profile=rss",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-30T23:31:00.248178+00:00",
-   "longform": true,
-   "topics": [
-    "snow",
-    "culture"
    ],
    "format": "essay",
    "paywall": "none"
@@ -1982,30 +2060,6 @@
     "wildlife"
    ],
    "format": "essay",
-   "paywall": "none"
-  },
-  {
-   "id": 334,
-   "url": "https://apple.co/4vBYAON",
-   "title": "Introducing What It's Like To Be... with Dan Heath",
-   "blurb": "Dan Heath introduces a podcast that profiles people in different professions.",
-   "summary": null,
-   "source_name": "Outside/In",
-   "published_at": "2026-11-25T08:00:00+00:00",
-   "media_type": "audio",
-   "thumbnail_url": "https://storage.buzzsprout.com/s2yuzaur65ulhzrbp72v2sbec2zl?.jpg",
-   "embed_url": "https://prefix.up.audio/s/d2202j4vn6zzih.cloudfront.net/campaign_targets/audio/b804481baad076c915d911ea/ad/17063ade7b320f717345f446/kz9qz.mp3?1795593243",
-   "duration_min": 2,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T20:42:12.352058+00:00",
-   "longform": false,
-   "topics": [
-    "culture"
-   ],
-   "format": "audio",
    "paywall": "none"
   },
   {
@@ -2132,31 +2186,6 @@
    "paywall": "none"
   },
   {
-   "id": 125,
-   "url": "https://atmos.earth/ecological-wisdom/the-world-hasnt-lost-its-magic-weve-stopped-paying-attention",
-   "title": "The World Hasn\u2019t Lost Its Magic. We\u2019ve Stopped Paying Attention. | Atmos",
-   "blurb": "A biologist's essay arguing that people understand nature well but feel less connected to it, and how attention might help.",
-   "summary": null,
-   "source_name": "Atmos",
-   "published_at": "2026-11-23T09:00:04+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://atmos.earth/wp-content/uploads/2026/11/bexdayatmos007_hor-1280x720.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T13:27:33.454619+00:00",
-   "longform": true,
-   "topics": [
-    "wildlife",
-    "culture"
-   ],
-   "format": "essay",
-   "paywall": "none"
-  },
-  {
    "id": 436,
    "url": "https://blisterreview.com/gear-reviews/mountain-bike-reviews/bikes-frames/flash-review-propain-tyee-trail",
    "title": "Flash Review: Propain Tyee Trail",
@@ -2180,6 +2209,30 @@
    ],
    "format": "news",
    "paywall": "none"
+  },
+  {
+   "id": 1,
+   "url": "https://www.hcn.org/issues/inside-an-inupiaq-sauna-custom",
+   "title": "Inside an I\u00f1upiaq sauna custom",
+   "blurb": "A feature on the maqvik, an I\u00f1upiaq sauna tradition tied to cleansing and community gatherings.",
+   "summary": null,
+   "source_name": "High Country News",
+   "published_at": "2026-11-24T09:00:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://i0.wp.com/www.hcn.org/wp-content/uploads/2026/10/sweat-clean-58-11_1.jpg?fit=2001%2C2001&quality=100&ssl=1",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T13:27:33.454619+00:00",
+   "longform": true,
+   "topics": [
+    "culture"
+   ],
+   "format": "news",
+   "paywall": "metered"
   },
   {
    "id": 412,
@@ -2257,31 +2310,6 @@
    "paywall": "none"
   },
   {
-   "id": 325,
-   "url": "https://omny.fm/shows/the-wild-with-chris-morgan/the-brain-of-the-raven-reprise",
-   "title": "The brain of the raven (reprise)",
-   "blurb": "Chris Morgan speaks with avian ecologist Kaeli Swift about raven cognition and problem solving.",
-   "summary": null,
-   "source_name": "The Wild with Chris Morgan",
-   "published_at": "2026-11-24T08:02:00+00:00",
-   "media_type": "audio",
-   "thumbnail_url": "https://www.omnycontent.com/d/clips/fa64d43e-1285-4f73-948e-aeae00546c65/006ec8d5-630d-4d8b-b4c6-b14b015f012f/6b81f393-2cfe-4f7e-81b0-b50501602d5a/image.jpg?t=1794950661&size=Large",
-   "embed_url": "https://tracking.swap.fm/track/uxCn8UtjXBanXSJB9HIb/traffic.omny.fm/d/clips/fa64d43e-1285-4f73-948e-aeae00546c65/006ec8d5-630d-4d8b-b4c6-b14b015f012f/6b81f393-2cfe-4f7e-81b0-b50501602d5a/audio.mp3?utm_source=Podcast&in_playlist=eff031f4-40db-423f-adc0-b14b015f0146",
-   "duration_min": 27,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T20:42:12.352058+00:00",
-   "longform": false,
-   "topics": [
-    "wildlife",
-    "culture"
-   ],
-   "format": "audio",
-   "paywall": "none"
-  },
-  {
    "id": 98,
    "url": "https://www.climbing.com/culture-climbing/the-six-formative-moments-in-every-climbing-career",
    "title": "The Six Formative Moments in Every Climbing Career",
@@ -2307,6 +2335,56 @@
    "paywall": "metered"
   },
   {
+   "id": 328,
+   "url": "https://www.republic.land/ma",
+   "title": "Public Lands, Public Notice",
+   "blurb": "RE:PUBLIC launches a lands map that tracks federal decisions affecting public places.",
+   "summary": null,
+   "source_name": "RE:PUBLIC",
+   "published_at": "2026-11-20T12:00:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://storage.ghost.io/c/b7/09/b709423e-b79b-4d73-8928-f72bc49bbb9e/content/images/2026/11/Screenshot-2026-11-18-at-12.47.37---PM.png",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T20:42:12.352058+00:00",
+   "longform": true,
+   "topics": [
+    "public-lands",
+    "policy"
+   ],
+   "format": "maps-data",
+   "paywall": "none"
+  },
+  {
+   "id": 325,
+   "url": "https://omny.fm/shows/the-wild-with-chris-morgan/the-brain-of-the-raven-reprise",
+   "title": "The brain of the raven (reprise)",
+   "blurb": "Chris Morgan speaks with avian ecologist Kaeli Swift about raven cognition and problem solving.",
+   "summary": null,
+   "source_name": "The Wild with Chris Morgan",
+   "published_at": "2026-11-24T08:02:00+00:00",
+   "media_type": "audio",
+   "thumbnail_url": "https://www.omnycontent.com/d/clips/fa64d43e-1285-4f73-948e-aeae00546c65/006ec8d5-630d-4d8b-b4c6-b14b015f012f/6b81f393-2cfe-4f7e-81b0-b50501602d5a/image.jpg?t=1794950661&size=Large",
+   "embed_url": "https://tracking.swap.fm/track/uxCn8UtjXBanXSJB9HIb/traffic.omny.fm/d/clips/fa64d43e-1285-4f73-948e-aeae00546c65/006ec8d5-630d-4d8b-b4c6-b14b015f012f/6b81f393-2cfe-4f7e-81b0-b50501602d5a/audio.mp3?utm_source=Podcast&in_playlist=eff031f4-40db-423f-adc0-b14b015f0146",
+   "duration_min": 27,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T20:42:12.352058+00:00",
+   "longform": false,
+   "topics": [
+    "wildlife",
+    "culture"
+   ],
+   "format": "audio",
+   "paywall": "none"
+  },
+  {
    "id": 395,
    "url": "https://thetrek.co/pacific-crest-trail/the-end-for-real",
    "title": "The End (for real)",
@@ -2329,6 +2407,31 @@
     "wildfire"
    ],
    "format": "essay",
+   "paywall": "none"
+  },
+  {
+   "id": 447,
+   "url": "https://www.powder.com/gear/the-best-ski-helmets-of-2027",
+   "title": "Editor's Picks: The Best Ski Helmets of 2027",
+   "blurb": "A roundup of tested ski helmets for resort and backcountry use, with a review of each model.",
+   "summary": null,
+   "source_name": "Powder",
+   "published_at": "2026-12-02T13:27:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxOTcw/copy-of-untitled-1.png?profile=rss",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-12-02T15:32:45.083722+00:00",
+   "longform": false,
+   "topics": [
+    "snow",
+    "gear"
+   ],
+   "format": "news",
    "paywall": "none"
   },
   {
@@ -2357,31 +2460,6 @@
    "paywall": "metered"
   },
   {
-   "id": 353,
-   "url": "https://www.powder.com/news/heavy-rain-ski-season-delay-mt-bachelor",
-   "title": "Heavy Rain Prompts Ski Season Delay at Oregon's Largest Resort",
-   "blurb": "Heavy rain led Mt. Bachelor in Oregon to cancel its December 4 opening, with cold weather and snow expected soon.",
-   "summary": null,
-   "source_name": "Powder",
-   "published_at": "2026-11-30T20:20:21+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNzky/untitled-design-1270.png?profile=rss",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-30T23:31:00.248178+00:00",
-   "longform": false,
-   "topics": [
-    "snow",
-    "water"
-   ],
-   "format": "news",
-   "paywall": "none"
-  },
-  {
    "id": 232,
    "url": "https://www.pcta.org/2026/volunteer-spotlight-meet-abel-rivera-99067",
    "title": "Volunteer Spotlight: Meet Abel Rivera",
@@ -2404,6 +2482,30 @@
     "public-lands"
    ],
    "format": "essay",
+   "paywall": "none"
+  },
+  {
+   "id": 334,
+   "url": "https://apple.co/4vBYAON",
+   "title": "Introducing What It's Like To Be... with Dan Heath",
+   "blurb": "Dan Heath introduces a podcast that profiles people in different professions.",
+   "summary": null,
+   "source_name": "Outside/In",
+   "published_at": "2026-11-25T08:00:00+00:00",
+   "media_type": "audio",
+   "thumbnail_url": "https://storage.buzzsprout.com/s2yuzaur65ulhzrbp72v2sbec2zl?.jpg",
+   "embed_url": "https://prefix.up.audio/s/d2202j4vn6zzih.cloudfront.net/campaign_targets/audio/b804481baad076c915d911ea/ad/17063ade7b320f717345f446/kz9qz.mp3?1795593243",
+   "duration_min": 2,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T20:42:12.352058+00:00",
+   "longform": false,
+   "topics": [
+    "culture"
+   ],
+   "format": "audio",
    "paywall": "none"
   },
   {
@@ -2556,6 +2658,31 @@
    "paywall": "metered"
   },
   {
+   "id": 125,
+   "url": "https://atmos.earth/ecological-wisdom/the-world-hasnt-lost-its-magic-weve-stopped-paying-attention",
+   "title": "The World Hasn\u2019t Lost Its Magic. We\u2019ve Stopped Paying Attention. | Atmos",
+   "blurb": "A biologist's essay arguing that people understand nature well but feel less connected to it, and how attention might help.",
+   "summary": null,
+   "source_name": "Atmos",
+   "published_at": "2026-11-23T09:00:04+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://atmos.earth/wp-content/uploads/2026/11/bexdayatmos007_hor-1280x720.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T13:27:33.454619+00:00",
+   "longform": true,
+   "topics": [
+    "wildlife",
+    "culture"
+   ],
+   "format": "essay",
+   "paywall": "none"
+  },
+  {
    "id": 192,
    "url": "https://snowbrains.com/what-do-ski-bums-eat",
    "title": "Ketchup Soup, Pocket Bacon and Warm Beer: How Ski Bums Really Eat on the Mountain",
@@ -2581,31 +2708,6 @@
    "paywall": "none"
   },
   {
-   "id": 333,
-   "url": "https://outsideinradio.org/shows/the-haudenosaunee-thanksgiving-address",
-   "title": "The Haudenosaunee Thanksgiving Address",
-   "blurb": "Jennifer Wemigwans presents the Haudenosaunee Thanksgiving Address, a practice of gratitude toward relationships with the natural world.",
-   "summary": null,
-   "source_name": "Outside/In",
-   "published_at": "2026-11-25T09:00:00+00:00",
-   "media_type": "audio",
-   "thumbnail_url": "https://megaphone-images.spotifycdn.com/podcasts/92910ca8-fb1b-11f0-b1a6-4fc7b81d91ce/image/ed2883239e08bdf8298e66b2152bb417.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "embed_url": "https://prefix.up.audio/s/www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/tcQd6Q6C0RUUlOHq1Ytj/mgln.ai/e/51/pscrb.fm/rss/p/traffic.megaphone.fm/TPG8598258456.mp3",
-   "duration_min": 36,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T20:42:12.352058+00:00",
-   "longform": false,
-   "topics": [
-    "culture",
-    "conservation"
-   ],
-   "format": "audio",
-   "paywall": "none"
-  },
-  {
    "id": 406,
    "url": "https://www.youtube.com/shorts/cQmodOSAhS0",
    "title": "Sammy Carlson \u2013 Chapter 3",
@@ -2627,30 +2729,6 @@
     "snow"
    ],
    "format": "film",
-   "paywall": "none"
-  },
-  {
-   "id": 18,
-   "url": "https://wyofile.com/he-once-pumped-gas-at-yellowstone-now-hes-running-the-park",
-   "title": "He once pumped gas at Yellowstone. Now he\u2019s running the park.",
-   "blurb": "Barclay Trimble, who once worked at Yellowstone as a young man, now serves as the park's interim superintendent.",
-   "summary": null,
-   "source_name": "WyoFile",
-   "published_at": "2026-11-25T11:23:00+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://wyofile.com/wp-content/uploads/YNPactingsupeBarclay.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T13:27:33.454619+00:00",
-   "longform": false,
-   "topics": [
-    "parks"
-   ],
-   "format": "news",
    "paywall": "none"
   },
   {
@@ -2705,6 +2783,31 @@
    "paywall": "none"
   },
   {
+   "id": 357,
+   "url": "https://www.powder.com/news/big-snow-american-dream-indoor-skiing-review",
+   "title": "Skiing Indoors Is More Fun Than I Thought Possible",
+   "blurb": "A writer describes skiing at Big SNOW American Dream, an indoor ski facility in New Jersey.",
+   "summary": null,
+   "source_name": "Powder",
+   "published_at": "2026-11-30T14:03:59+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNzM3/untitled-design-2026-11-30t085211-295.jpg?profile=rss",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-30T23:31:00.248178+00:00",
+   "longform": true,
+   "topics": [
+    "snow",
+    "culture"
+   ],
+   "format": "essay",
+   "paywall": "none"
+  },
+  {
    "id": 397,
    "url": "https://www.backpacker.com/skills/10-winter-camping-skills-i-learned-from-training-with-a-polar-explorer",
    "title": "10 Winter Camping Skills I Learned from Training With a Polar Explorer",
@@ -2752,31 +2855,6 @@
     "parks"
    ],
    "format": "news",
-   "paywall": "none"
-  },
-  {
-   "id": 358,
-   "url": "https://www.powder.com/skiers/ski-movies-op-ed",
-   "title": "Ski Movies Changed My Life. Can the Next Generation Say the Same?",
-   "blurb": "An essay asks whether ski films that shaped earlier viewers will matter to younger audiences online.",
-   "summary": null,
-   "source_name": "Powder",
-   "published_at": "2026-11-30T12:48:33+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNjg2/silhouetted-person-with-headphones-watching-large-tv-screen.jpg?profile=rss",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-30T23:31:00.248178+00:00",
-   "longform": true,
-   "topics": [
-    "snow",
-    "culture"
-   ],
-   "format": "essay",
    "paywall": "none"
   },
   {
@@ -2882,31 +2960,6 @@
    "paywall": "none"
   },
   {
-   "id": 425,
-   "url": "https://atmos.earth/science-and-nature/fairy-creek-british-columbias-ancient-forests",
-   "title": "A Battle To Save British Columbia's Last Old-Growth Forest | Atmos",
-   "blurb": "Report on the campaign to protect British Columbia's ancient rainforests from logging, centered on an old cedar.",
-   "summary": null,
-   "source_name": "Atmos",
-   "published_at": "2026-11-22T08:19:19+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://cdn.sanity.io/images/65u37m8p/production/906a245ed62968a5bbc995a3669f21ba20a51c52-2172x2715.jpg?rect=0,788,2172,1140&w=1200&h=630&fit=crop&auto=format",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-12-02T14:54:04.136454+00:00",
-   "longform": true,
-   "topics": [
-    "conservation",
-    "public-lands"
-   ],
-   "format": "news",
-   "paywall": "none"
-  },
-  {
    "id": 69,
    "url": "https://theradavist.com/crossing-the-spine-of-the-andes-ayacucho",
    "title": "From the Coast to Ayacucho: Crossing the Spine of the Andes \u2013 Ryan Wilson",
@@ -3007,32 +3060,6 @@
    "paywall": "none"
   },
   {
-   "id": 4,
-   "url": "https://www.hcn.org/articles/oil-and-gas-leases-in-western-wyoming-mountains-threaten-treasured-wildlife-habitat",
-   "title": "Oil and gas leases in western Wyoming mountains threaten treasured wildlife habitat",
-   "blurb": "Oil and gas leasing in the Shoshone National Forest near Dubois worries ranchers and threatens prized wildlife habitat.",
-   "summary": null,
-   "source_name": "High Country News",
-   "published_at": "2026-11-19T09:00:00+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://i0.wp.com/www.hcn.org/wp-content/uploads/2026/11/RD-CoffinButte-Dunoir-2014.jpg?fit=2000%2C1333&quality=100&ssl=1",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T13:27:33.454619+00:00",
-   "longform": true,
-   "topics": [
-    "public-lands",
-    "wildlife",
-    "policy"
-   ],
-   "format": "news",
-   "paywall": "metered"
-  },
-  {
    "id": 385,
    "url": "https://www.outsideonline.com/outdoor-adventure/exploration-survival/muir-beach-helicopter-rescue",
    "title": "VIDEO: Helicopter Rescues Three People Stranded on a Rock off the California Coast",
@@ -3079,6 +3106,31 @@
     "culture"
    ],
    "format": "essay",
+   "paywall": "none"
+  },
+  {
+   "id": 333,
+   "url": "https://outsideinradio.org/shows/the-haudenosaunee-thanksgiving-address",
+   "title": "The Haudenosaunee Thanksgiving Address",
+   "blurb": "Jennifer Wemigwans presents the Haudenosaunee Thanksgiving Address, a practice of gratitude toward relationships with the natural world.",
+   "summary": null,
+   "source_name": "Outside/In",
+   "published_at": "2026-11-25T09:00:00+00:00",
+   "media_type": "audio",
+   "thumbnail_url": "https://megaphone-images.spotifycdn.com/podcasts/92910ca8-fb1b-11f0-b1a6-4fc7b81d91ce/image/ed2883239e08bdf8298e66b2152bb417.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "embed_url": "https://prefix.up.audio/s/www.podtrac.com/pts/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/tcQd6Q6C0RUUlOHq1Ytj/mgln.ai/e/51/pscrb.fm/rss/p/traffic.megaphone.fm/TPG8598258456.mp3",
+   "duration_min": 36,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T20:42:12.352058+00:00",
+   "longform": false,
+   "topics": [
+    "culture",
+    "conservation"
+   ],
+   "format": "audio",
    "paywall": "none"
   },
   {
@@ -3158,6 +3210,30 @@
    "paywall": "none"
   },
   {
+   "id": 18,
+   "url": "https://wyofile.com/he-once-pumped-gas-at-yellowstone-now-hes-running-the-park",
+   "title": "He once pumped gas at Yellowstone. Now he\u2019s running the park.",
+   "blurb": "Barclay Trimble, who once worked at Yellowstone as a young man, now serves as the park's interim superintendent.",
+   "summary": null,
+   "source_name": "WyoFile",
+   "published_at": "2026-11-25T11:23:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://wyofile.com/wp-content/uploads/YNPactingsupeBarclay.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T13:27:33.454619+00:00",
+   "longform": false,
+   "topics": [
+    "parks"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
    "id": 407,
    "url": "https://www.youtube.com/shorts/h2LItLo3F4c",
    "title": "Tucker Carr & Lalo Rambaud Are Back",
@@ -3206,6 +3282,31 @@
    ],
    "format": "news",
    "paywall": "metered"
+  },
+  {
+   "id": 352,
+   "url": "https://www.powder.com/news/duck-mountain-ski-area-wont-open-due-to-flood-damage",
+   "title": "Canadian Ski Area Won't Open Due to Flood Damage",
+   "blurb": "Summer flooding in Saskatchewan damaged a ski area, which will not open for the coming winter season.",
+   "summary": null,
+   "source_name": "Powder",
+   "published_at": "2026-11-30T20:33:19+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNzk5/pxl_20261029_2220458822-scaled.jpg?profile=rss",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-30T23:31:00.248178+00:00",
+   "longform": false,
+   "topics": [
+    "snow",
+    "water"
+   ],
+   "format": "news",
+   "paywall": "none"
   },
   {
    "id": 371,
@@ -3359,6 +3460,31 @@
    "paywall": "none"
   },
   {
+   "id": 425,
+   "url": "https://atmos.earth/science-and-nature/fairy-creek-british-columbias-ancient-forests",
+   "title": "A Battle To Save British Columbia's Last Old-Growth Forest | Atmos",
+   "blurb": "Report on the campaign to protect British Columbia's ancient rainforests from logging, centered on an old cedar.",
+   "summary": null,
+   "source_name": "Atmos",
+   "published_at": "2026-11-22T08:19:19+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://cdn.sanity.io/images/65u37m8p/production/906a245ed62968a5bbc995a3669f21ba20a51c52-2172x2715.jpg?rect=0,788,2172,1140&w=1200&h=630&fit=crop&auto=format",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-12-02T14:54:04.136454+00:00",
+   "longform": true,
+   "topics": [
+    "conservation",
+    "public-lands"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
    "id": 119,
    "url": "https://www.backcountryhunters.org/news/details/2026-public-lands-and-waters-photo-contest",
    "title": "2026 Public Lands and Waters Photo Contest",
@@ -3384,55 +3510,30 @@
    "paywall": "none"
   },
   {
-   "id": 354,
-   "url": "https://www.powder.com/news/valle-nevado-worlds-highest-gondola",
-   "title": "Sprawling Chilean Resort To Build World's Highest Ski Gondola",
-   "blurb": "A Chilean resort plans to build a ski gondola reaching above 13,000 feet, with completion set for 2028.",
+   "id": 4,
+   "url": "https://www.hcn.org/articles/oil-and-gas-leases-in-western-wyoming-mountains-threaten-treasured-wildlife-habitat",
+   "title": "Oil and gas leases in western Wyoming mountains threaten treasured wildlife habitat",
+   "blurb": "Oil and gas leasing in the Shoshone National Forest near Dubois worries ranchers and threatens prized wildlife habitat.",
    "summary": null,
-   "source_name": "Powder",
-   "published_at": "2026-11-30T19:45:47+00:00",
+   "source_name": "High Country News",
+   "published_at": "2026-11-19T09:00:00+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNzgz/1-valle-nevado-ariel-view.jpg?profile=rss",
+   "thumbnail_url": "https://i0.wp.com/www.hcn.org/wp-content/uploads/2026/11/RD-CoffinButte-Dunoir-2014.jpg?fit=2000%2C1333&quality=100&ssl=1",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
    "curator_note": null,
    "tier": "river",
    "explore": false,
-   "created_at": "2026-11-30T23:31:00.248178+00:00",
-   "longform": false,
-   "topics": [
-    "snow",
-    "mountain-towns"
-   ],
-   "format": "news",
-   "paywall": "none"
-  },
-  {
-   "id": 426,
-   "url": "https://atmos.earth/climate-solutions/solar-powered-canoes-amazon",
-   "title": "The World's First Solar River | Atmos",
-   "blurb": "Report on solar-powered boats replacing gasoline engines on waterways in the Ecuadorian Amazon.",
-   "summary": null,
-   "source_name": "Atmos",
-   "published_at": "2026-11-18T21:36:28+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://cdn.sanity.io/images/65u37m8p/production/34981ed046f5c9e8ce21c71b521e262a483a5bae-2286x1835.jpg?rect=0,318,2286,1200&w=1200&h=630&fit=crop&auto=format",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-12-02T14:54:04.136454+00:00",
+   "created_at": "2026-11-29T13:27:33.454619+00:00",
    "longform": true,
    "topics": [
-    "water",
+    "public-lands",
     "wildlife",
-    "climate"
+    "policy"
    ],
    "format": "news",
-   "paywall": "none"
+   "paywall": "metered"
   },
   {
    "id": 99,
@@ -3480,30 +3581,6 @@
    "topics": [
     "gear",
     "snow"
-   ],
-   "format": "news",
-   "paywall": "metered"
-  },
-  {
-   "id": 5,
-   "url": "https://www.hcn.org/issues/58-11/sabotaging-squirrels-screams-vs-screens-geek-week-and-fungus-fests",
-   "title": "Sabotaging squirrels, screams vs. screens, Geek Week and Fungus Fests",
-   "blurb": "A regional roundup of miscellaneous local news items, from squirrel mischief to festivals.",
-   "summary": null,
-   "source_name": "High Country News",
-   "published_at": "2026-11-19T08:45:00+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://www.hcn.org/wp-content/uploads/2026/10/heard-58-11_1.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T13:27:33.454619+00:00",
-   "longform": true,
-   "topics": [
-    "culture"
    ],
    "format": "news",
    "paywall": "metered"
@@ -3609,6 +3686,31 @@
    "paywall": "none"
   },
   {
+   "id": 353,
+   "url": "https://www.powder.com/news/heavy-rain-ski-season-delay-mt-bachelor",
+   "title": "Heavy Rain Prompts Ski Season Delay at Oregon's Largest Resort",
+   "blurb": "Heavy rain led Mt. Bachelor in Oregon to cancel its December 4 opening, with cold weather and snow expected soon.",
+   "summary": null,
+   "source_name": "Powder",
+   "published_at": "2026-11-30T20:20:21+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNzky/untitled-design-1270.png?profile=rss",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-30T23:31:00.248178+00:00",
+   "longform": false,
+   "topics": [
+    "snow",
+    "water"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
    "id": 62,
    "url": "https://theradavist.com/roll-models-a-bristol-based-bikepacking-mentorship-wtnb-riders",
    "title": "Roll Models: Bristol-Based Bikepacking Mentorship for WTNB Riders \u2013 Hailey Moore",
@@ -3710,31 +3812,6 @@
    "paywall": "none"
   },
   {
-   "id": 392,
-   "url": "https://thetrek.co/appalachian-trail/injured-hiker-rescued-from-appalachian-trail-in-connecticut",
-   "title": "Injured Hiker Rescued From Appalachian Trail in Connecticut",
-   "blurb": "Multiple fire and police departments rescue an injured hiker on steep terrain near a Connecticut trailhead.",
-   "summary": null,
-   "source_name": "The Trek",
-   "published_at": "2026-12-01T15:02:51+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://photos.thetrek.co/wp-content/uploads/2026/12/01071353/933270426_1595496885955382_2422479612542480097_n-1-700x525.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-12-02T08:08:52.706925+00:00",
-   "longform": false,
-   "topics": [
-    "hiking",
-    "parks"
-   ],
-   "format": "news",
-   "paywall": "none"
-  },
-  {
    "id": 275,
    "url": "https://www.onxmaps.com/hunt/blog/extend-your-hunting-season",
    "title": "Late-Season Hunting: 5 Ways to Extend Your Season",
@@ -3760,26 +3837,52 @@
    "paywall": "none"
   },
   {
-   "id": 166,
-   "url": "https://www.powder.com/news/powder-mounain-reed-hastings-report",
-   "title": "Did Former Netflix CEO Reed Hastings Really Ruin Powder Mountain?",
-   "blurb": "Examines how ownership changes under a new investor have affected Powder Mountain, a Utah ski area.",
+   "id": 392,
+   "url": "https://thetrek.co/appalachian-trail/injured-hiker-rescued-from-appalachian-trail-in-connecticut",
+   "title": "Injured Hiker Rescued From Appalachian Trail in Connecticut",
+   "blurb": "Multiple fire and police departments rescue an injured hiker on steep terrain near a Connecticut trailhead.",
    "summary": null,
-   "source_name": "Powder",
-   "published_at": "2026-11-28T11:13:00+00:00",
+   "source_name": "The Trek",
+   "published_at": "2026-12-01T15:02:51+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNTMw/dsc_7596.jpg?profile=rss",
+   "thumbnail_url": "https://photos.thetrek.co/wp-content/uploads/2026/12/01071353/933270426_1595496885955382_2422479612542480097_n-1-700x525.jpg",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
    "curator_note": null,
    "tier": "river",
    "explore": false,
-   "created_at": "2026-11-29T15:32:25.617262+00:00",
+   "created_at": "2026-12-02T08:08:52.706925+00:00",
    "longform": false,
    "topics": [
-    "snow",
-    "mountain-towns"
+    "hiking",
+    "parks"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
+   "id": 426,
+   "url": "https://atmos.earth/climate-solutions/solar-powered-canoes-amazon",
+   "title": "The World's First Solar River | Atmos",
+   "blurb": "Report on solar-powered boats replacing gasoline engines on waterways in the Ecuadorian Amazon.",
+   "summary": null,
+   "source_name": "Atmos",
+   "published_at": "2026-11-18T21:36:28+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://cdn.sanity.io/images/65u37m8p/production/34981ed046f5c9e8ce21c71b521e262a483a5bae-2286x1835.jpg?rect=0,318,2286,1200&w=1200&h=630&fit=crop&auto=format",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-12-02T14:54:04.136454+00:00",
+   "longform": true,
+   "topics": [
+    "water",
+    "wildlife",
+    "climate"
    ],
    "format": "news",
    "paywall": "none"
@@ -3808,6 +3911,30 @@
    ],
    "format": "opinion",
    "paywall": "none"
+  },
+  {
+   "id": 5,
+   "url": "https://www.hcn.org/issues/58-11/sabotaging-squirrels-screams-vs-screens-geek-week-and-fungus-fests",
+   "title": "Sabotaging squirrels, screams vs. screens, Geek Week and Fungus Fests",
+   "blurb": "A regional roundup of miscellaneous local news items, from squirrel mischief to festivals.",
+   "summary": null,
+   "source_name": "High Country News",
+   "published_at": "2026-11-19T08:45:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://www.hcn.org/wp-content/uploads/2026/10/heard-58-11_1.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T13:27:33.454619+00:00",
+   "longform": true,
+   "topics": [
+    "culture"
+   ],
+   "format": "news",
+   "paywall": "metered"
   },
   {
    "id": 200,
@@ -3911,55 +4038,6 @@
    "paywall": "none"
   },
   {
-   "id": 424,
-   "url": "https://atmos.earth/science-and-nature/moth-flower-made-each-other",
-   "title": "The Moth and Flower That Made Each Other | Atmos",
-   "blurb": "Natural history piece on the partnership between yuccas and their pollinating moths, coevolved for at least 40 million years.",
-   "summary": null,
-   "source_name": "Atmos",
-   "published_at": "2026-11-20T16:21:00+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://cdn.sanity.io/images/65u37m8p/production/0714daaf9bb5294c8b61e2ffdfda0d519a0a0a0c-2400x3200.jpg?rect=0,970,2400,1260&w=1200&h=630&fit=crop&auto=format",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-12-02T14:54:04.136454+00:00",
-   "longform": true,
-   "topics": [
-    "wildlife"
-   ],
-   "format": "essay",
-   "paywall": "none"
-  },
-  {
-   "id": 3,
-   "url": "https://www.hcn.org/issues/58-11/how-wyoming-won-the-battle-against-blowing-snow",
-   "title": "How Wyoming won the battle against blowing snow",
-   "blurb": "A look at how Wyoming settled on a snow fence design that works, after many failed attempts.",
-   "summary": null,
-   "source_name": "High Country News",
-   "published_at": "2026-11-20T09:00:00+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://i0.wp.com/www.hcn.org/wp-content/uploads/2026/10/snow-fence-58-11_1.jpg?fit=2400%2C1855&quality=100&ssl=1",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T13:27:33.454619+00:00",
-   "longform": true,
-   "topics": [
-    "snow",
-    "policy"
-   ],
-   "format": "news",
-   "paywall": "metered"
-  },
-  {
    "id": 416,
    "url": "https://www.outsideonline.com/outdoor-gear/outside-editor-picks-november-2026",
    "title": "The Best Gear Outside Editors Tested This November",
@@ -3982,6 +4060,31 @@
    ],
    "format": "news",
    "paywall": "metered"
+  },
+  {
+   "id": 358,
+   "url": "https://www.powder.com/skiers/ski-movies-op-ed",
+   "title": "Ski Movies Changed My Life. Can the Next Generation Say the Same?",
+   "blurb": "An essay asks whether ski films that shaped earlier viewers will matter to younger audiences online.",
+   "summary": null,
+   "source_name": "Powder",
+   "published_at": "2026-11-30T12:48:33+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNjg2/silhouetted-person-with-headphones-watching-large-tv-screen.jpg?profile=rss",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-30T23:31:00.248178+00:00",
+   "longform": true,
+   "topics": [
+    "snow",
+    "culture"
+   ],
+   "format": "essay",
+   "paywall": "none"
   },
   {
    "id": 102,
@@ -4235,29 +4338,53 @@
    "paywall": "none"
   },
   {
-   "id": 355,
-   "url": "https://www.powder.com/gear/hermes-20k-skis-review",
-   "title": "Have More Money Than You Should? The $20k Herm\u0113s Skis Could Be for You",
-   "blurb": "A review of Herm\u00e8s skis that cost about 20,000 dollars and feature metallic edges on both sides of the base.",
+   "id": 424,
+   "url": "https://atmos.earth/science-and-nature/moth-flower-made-each-other",
+   "title": "The Moth and Flower That Made Each Other | Atmos",
+   "blurb": "Natural history piece on the partnership between yuccas and their pollinating moths, coevolved for at least 40 million years.",
    "summary": null,
-   "source_name": "Powder",
-   "published_at": "2026-11-30T17:54:23+00:00",
+   "source_name": "Atmos",
+   "published_at": "2026-11-20T16:21:00+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNzcz/untitled-design-2026-11-30t124928-234.jpg?profile=rss",
+   "thumbnail_url": "https://cdn.sanity.io/images/65u37m8p/production/0714daaf9bb5294c8b61e2ffdfda0d519a0a0a0c-2400x3200.jpg?rect=0,970,2400,1260&w=1200&h=630&fit=crop&auto=format",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
    "curator_note": null,
    "tier": "river",
    "explore": false,
-   "created_at": "2026-11-30T23:31:00.248178+00:00",
-   "longform": false,
+   "created_at": "2026-12-02T14:54:04.136454+00:00",
+   "longform": true,
+   "topics": [
+    "wildlife"
+   ],
+   "format": "essay",
+   "paywall": "none"
+  },
+  {
+   "id": 3,
+   "url": "https://www.hcn.org/issues/58-11/how-wyoming-won-the-battle-against-blowing-snow",
+   "title": "How Wyoming won the battle against blowing snow",
+   "blurb": "A look at how Wyoming settled on a snow fence design that works, after many failed attempts.",
+   "summary": null,
+   "source_name": "High Country News",
+   "published_at": "2026-11-20T09:00:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://i0.wp.com/www.hcn.org/wp-content/uploads/2026/10/snow-fence-58-11_1.jpg?fit=2400%2C1855&quality=100&ssl=1",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T13:27:33.454619+00:00",
+   "longform": true,
    "topics": [
     "snow",
-    "gear"
+    "policy"
    ],
-   "format": "opinion",
-   "paywall": "none"
+   "format": "news",
+   "paywall": "metered"
   },
   {
    "id": 63,
@@ -4359,6 +4486,31 @@
    "paywall": "none"
   },
   {
+   "id": 452,
+   "url": "https://www.powder.com/news/freeride-junior-world-championships-venue-date-riders",
+   "title": "Freeride Junior World Championships Venue, Date, and Riders",
+   "blurb": "The article previews the Freeride Junior World Championships, with venue, date, and rider field in Kappl, Austria.",
+   "summary": null,
+   "source_name": "Powder",
+   "published_at": "2026-12-01T13:01:29+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxODEx/fjwc26_kappl_flogassner-hr-07107.jpg?profile=rss",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-12-02T15:32:45.083722+00:00",
+   "longform": false,
+   "topics": [
+    "snow",
+    "culture"
+   ],
+   "format": "notice",
+   "paywall": "none"
+  },
+  {
    "id": 368,
    "url": "https://thetrek.co/kilimanjaro-gear-list-route-description-and-rehab-update",
    "title": "Kilimanjaro Gear List, Route Description and Rehab Update",
@@ -4379,31 +4531,6 @@
    "topics": [
     "hiking",
     "wildlife"
-   ],
-   "format": "essay",
-   "paywall": "none"
-  },
-  {
-   "id": 126,
-   "url": "https://atmos.earth/ecological-wisdom/the-architecture-of-the-world-is-wonder",
-   "title": "The Architecture of the World Is Wonder | Atmos",
-   "blurb": "A reflective essay arguing that scientific knowledge of the natural world needs to be paired with wisdom about how to live in it.",
-   "summary": null,
-   "source_name": "Atmos",
-   "published_at": "2026-11-20T09:00:18+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://atmos.earth/wp-content/uploads/2026/11/redefining-nature-tree-roots-10-hor-1280x720.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T13:27:33.454619+00:00",
-   "longform": true,
-   "topics": [
-    "culture",
-    "conservation"
    ],
    "format": "essay",
    "paywall": "none"
@@ -4560,30 +4687,6 @@
    "paywall": "none"
   },
   {
-   "id": 356,
-   "url": "https://www.powder.com/news/colorado-snow-photos-november-2026",
-   "title": "It Finally Snowed in Central Colorado, and the Photos Are Wonderful",
-   "blurb": "A photo report on a storm that brought fresh snow to central Colorado ski areas from A-Basin to Beaver Creek.",
-   "summary": null,
-   "source_name": "Powder",
-   "published_at": "2026-11-30T15:54:36+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNzU1/20261128_br_douvalakis_12.jpg?profile=rss",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-30T23:31:00.248178+00:00",
-   "longform": false,
-   "topics": [
-    "snow"
-   ],
-   "format": "photo",
-   "paywall": "none"
-  },
-  {
    "id": 60,
    "url": "https://theradavist.com/pas-normal-studios-introduces-t-k-o-aw26-everything-in-its-right-place",
    "title": "Pas Normal Studios Introduces T.K.O. AW26: Everything In Its Right Place",
@@ -4632,6 +4735,55 @@
    ],
    "format": "essay",
    "paywall": "metered"
+  },
+  {
+   "id": 449,
+   "url": "https://www.powder.com/news/stevens-pass-opening-day-delayed",
+   "title": "Fresh Snow Is Falling, but Stevens Pass Delays Opening Day",
+   "blurb": "Stevens Pass in Washington delays its opening day despite fresh snowfall.",
+   "summary": null,
+   "source_name": "Powder",
+   "published_at": "2026-12-01T15:16:07+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxODg3/untitled-design-2026-12-01t101426-953.jpg?profile=rss",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-12-02T15:32:45.083722+00:00",
+   "longform": false,
+   "topics": [
+    "snow"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
+   "id": 126,
+   "url": "https://atmos.earth/ecological-wisdom/the-architecture-of-the-world-is-wonder",
+   "title": "The Architecture of the World Is Wonder | Atmos",
+   "blurb": "A reflective essay arguing that scientific knowledge of the natural world needs to be paired with wisdom about how to live in it.",
+   "summary": null,
+   "source_name": "Atmos",
+   "published_at": "2026-11-20T09:00:18+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://atmos.earth/wp-content/uploads/2026/11/redefining-nature-tree-roots-10-hor-1280x720.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T13:27:33.454619+00:00",
+   "longform": true,
+   "topics": [
+    "culture",
+    "conservation"
+   ],
+   "format": "essay",
+   "paywall": "none"
   },
   {
    "id": 221,
@@ -4860,31 +5012,6 @@
    "paywall": "none"
   },
   {
-   "id": 165,
-   "url": "https://www.powder.com/news/pre-season-training-skiing-op-ed",
-   "title": "Is Training Before Ski Season Worth It, or Have We Lost the Plot?",
-   "blurb": "A look at whether strength training before the ski season is useful, and when extra preparation stops helping.",
-   "summary": null,
-   "source_name": "Powder",
-   "published_at": "2026-11-29T09:33:00+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNTAw/untitled.jpg?profile=rss&x=52&y=91",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T15:32:25.617262+00:00",
-   "longform": false,
-   "topics": [
-    "snow",
-    "culture"
-   ],
-   "format": "opinion",
-   "paywall": "none"
-  },
-  {
    "id": 233,
    "url": "https://www.pcta.org/2026/2026-end-of-season-reflections-northern-california-southern-oregon-99041",
    "title": "2026 End of Season Reflections: Northern California/Southern Oregon",
@@ -4953,6 +5080,30 @@
    "longform": false,
    "topics": [
     "gear"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
+   "id": 450,
+   "url": "https://www.powder.com/news/skier-death-brighton-resort-utah",
+   "title": "Skier Death Reported at Brighton Resort, Utah",
+   "blurb": "A man in his 60s was found unresponsive at Brighton Resort in Utah on November 30, 2026.",
+   "summary": null,
+   "source_name": "Powder",
+   "published_at": "2026-12-01T14:50:12+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://www.powder.com/.image/MjA5MDQ4ODQ5MjQ1ODA4NDg0/untitled-design-2024-09-04t082055-953.jpg?profile=rss",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-12-02T15:32:45.083722+00:00",
+   "longform": false,
+   "topics": [
+    "snow"
    ],
    "format": "news",
    "paywall": "none"
@@ -5029,31 +5180,6 @@
     "culture"
    ],
    "format": "film",
-   "paywall": "none"
-  },
-  {
-   "id": 332,
-   "url": "https://www.outsideonline.com/podcast/teresa-baker-national-parks",
-   "title": "Turning Outdoor Inspiration into Real World Action, with Teresa Baker",
-   "blurb": "Paddy and Teresa Baker discuss how outdoor experiences can lead to conservation action and community impact.",
-   "summary": null,
-   "source_name": "Outside Podcast",
-   "published_at": "2026-11-18T15:00:36+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://cdn.outsideonline.com/wp-content/uploads/2023/11/outside-podcast-logo_h-1024x576.jpg?width=1200",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T20:42:12.352058+00:00",
-   "longform": false,
-   "topics": [
-    "culture",
-    "conservation"
-   ],
-   "format": "audio",
    "paywall": "none"
   },
   {
@@ -5230,6 +5356,30 @@
    "paywall": "none"
   },
   {
+   "id": 451,
+   "url": "https://www.powder.com/news/mikaela-shiffrin-killington-cup-2026-gs",
+   "title": "Has Mikaela Shiffrin Made the Right Decision with Her \u201cExploratory Season\u201d Gameplan?",
+   "blurb": "Mikaela Shiffrin shifts her ski racing focus from slalom to giant slalom, and the article assesses the risk.",
+   "summary": null,
+   "source_name": "Powder",
+   "published_at": "2026-12-01T14:00:27+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxODY5/untitled-design-2026-12-01t085604-017.jpg?profile=rss",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-12-02T15:32:45.083722+00:00",
+   "longform": false,
+   "topics": [
+    "snow"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
    "id": 77,
    "url": "https://bikepacking.com/news/readers-rig-christians-surly-grappler",
    "title": "Reader\u2019s Rig: Christian\u2019s Surly Grappler",
@@ -5280,30 +5430,6 @@
    "paywall": "metered"
   },
   {
-   "id": 65,
-   "url": "https://theradavist.com/preorders-for-the-ratking-frames-chull-cargo-bikes-now-open",
-   "title": "Preorders For The RatKing Frames Chull Cargo Bikes Now Open",
-   "blurb": "Product announcement for preorders of a compact steel cargo bike.",
-   "summary": null,
-   "source_name": "The Radavist",
-   "published_at": "2026-11-25T18:23:08+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://images.theradavist.com/uploads/2026/11/Chull_Mock_up-featured.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T13:27:33.454619+00:00",
-   "longform": false,
-   "topics": [
-    "gear"
-   ],
-   "format": "news",
-   "paywall": "none"
-  },
-  {
    "id": 198,
    "url": "https://snowbrains.com/alta-opening-day-report-2026",
    "title": "Alta, UT, Opening Day Report: 4 Fav Runs of the Day = Colliwood, High Rustler, Mambo to Nina\u2019s, Devil\u2019s Elbow",
@@ -5325,6 +5451,30 @@
     "snow"
    ],
    "format": "essay",
+   "paywall": "none"
+  },
+  {
+   "id": 65,
+   "url": "https://theradavist.com/preorders-for-the-ratking-frames-chull-cargo-bikes-now-open",
+   "title": "Preorders For The RatKing Frames Chull Cargo Bikes Now Open",
+   "blurb": "Product announcement for preorders of a compact steel cargo bike.",
+   "summary": null,
+   "source_name": "The Radavist",
+   "published_at": "2026-11-25T18:23:08+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://images.theradavist.com/uploads/2026/11/Chull_Mock_up-featured.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T13:27:33.454619+00:00",
+   "longform": false,
+   "topics": [
+    "gear"
+   ],
+   "format": "news",
    "paywall": "none"
   },
   {
@@ -5600,6 +5750,31 @@
     "conservation"
    ],
    "format": "audio",
+   "paywall": "none"
+  },
+  {
+   "id": 354,
+   "url": "https://www.powder.com/news/valle-nevado-worlds-highest-gondola",
+   "title": "Sprawling Chilean Resort To Build World's Highest Ski Gondola",
+   "blurb": "A Chilean resort plans to build a ski gondola reaching above 13,000 feet, with completion set for 2028.",
+   "summary": null,
+   "source_name": "Powder",
+   "published_at": "2026-11-30T19:45:47+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNzgz/1-valle-nevado-ariel-view.jpg?profile=rss",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-30T23:31:00.248178+00:00",
+   "longform": false,
+   "topics": [
+    "snow",
+    "mountain-towns"
+   ],
+   "format": "news",
    "paywall": "none"
   },
   {
@@ -5926,6 +6101,31 @@
    "paywall": "none"
   },
   {
+   "id": 166,
+   "url": "https://www.powder.com/news/powder-mounain-reed-hastings-report",
+   "title": "Did Former Netflix CEO Reed Hastings Really Ruin Powder Mountain?",
+   "blurb": "Examines how ownership changes under a new investor have affected Powder Mountain, a Utah ski area.",
+   "summary": null,
+   "source_name": "Powder",
+   "published_at": "2026-11-28T11:13:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNTMw/dsc_7596.jpg?profile=rss",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T15:32:25.617262+00:00",
+   "longform": false,
+   "topics": [
+    "snow",
+    "mountain-towns"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
    "id": 67,
    "url": "https://theradavist.com/brooks-unearthed-saddles",
    "title": "Brooks Opens its Special Edition Saddle Vault with Unearthed Collection",
@@ -5972,31 +6172,6 @@
     "culture"
    ],
    "format": "film",
-   "paywall": "none"
-  },
-  {
-   "id": 170,
-   "url": "https://www.powder.com/news/warm-weather-race-cancellation-tremblant",
-   "title": "Lack of Snow Forces Cancellation of Canadian World Cup Ski Races",
-   "blurb": "A Quebec resort cancels World Cup races because of insufficient snow, while a Vermont event proceeds as planned.",
-   "summary": null,
-   "source_name": "Powder",
-   "published_at": "2026-11-25T18:17:08+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNjcy/audi-fis-alpine-ski-world-cup-womens-giant-slalom.jpg?profile=rss",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T15:32:25.617262+00:00",
-   "longform": false,
-   "topics": [
-    "snow",
-    "climate"
-   ],
-   "format": "news",
    "paywall": "none"
   },
   {
@@ -6195,6 +6370,31 @@
    "paywall": "none"
   },
   {
+   "id": 355,
+   "url": "https://www.powder.com/gear/hermes-20k-skis-review",
+   "title": "Have More Money Than You Should? The $20k Herm\u0113s Skis Could Be for You",
+   "blurb": "A review of Herm\u00e8s skis that cost about 20,000 dollars and feature metallic edges on both sides of the base.",
+   "summary": null,
+   "source_name": "Powder",
+   "published_at": "2026-11-30T17:54:23+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNzcz/untitled-design-2026-11-30t124928-234.jpg?profile=rss",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-30T23:31:00.248178+00:00",
+   "longform": false,
+   "topics": [
+    "snow",
+    "gear"
+   ],
+   "format": "opinion",
+   "paywall": "none"
+  },
+  {
    "id": 13,
    "url": "https://coloradosun.com/2026/11/18/utah-online-retailer-backcountry-buys-colorado-born-christy-sports",
    "title": "Utah online retailer Backcountry buys Colorado-born Christy Sports",
@@ -6319,32 +6519,6 @@
    "paywall": "metered"
   },
   {
-   "id": 316,
-   "url": "https://www.powder.com/skiers/i-went-to-blizzards-moving-canvas-art-show",
-   "title": "160 Miles to Denver: En Route to Blizzard\u2019s Moving Canvas Art Show",
-   "blurb": "The author drives from Aspen to Denver after a day of skiing and an art show, describing the trip.",
-   "summary": null,
-   "source_name": "Powder",
-   "published_at": "2026-11-18T19:08:01+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxMjEz/bt25_sorensen_penelopestudio-100.jpg?profile=rss",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T20:28:13.321628+00:00",
-   "longform": true,
-   "topics": [
-    "snow",
-    "mountain-towns",
-    "culture"
-   ],
-   "format": "essay",
-   "paywall": "none"
-  },
-  {
    "id": 181,
    "url": "https://www.skimag.com/ski-resort-life/challenging-ski-run-entrances-north-america",
    "title": "10 Ski Run Drop-Ins That Require Serious Nerve",
@@ -6467,6 +6641,30 @@
    "paywall": "none"
   },
   {
+   "id": 356,
+   "url": "https://www.powder.com/news/colorado-snow-photos-november-2026",
+   "title": "It Finally Snowed in Central Colorado, and the Photos Are Wonderful",
+   "blurb": "A photo report on a storm that brought fresh snow to central Colorado ski areas from A-Basin to Beaver Creek.",
+   "summary": null,
+   "source_name": "Powder",
+   "published_at": "2026-11-30T15:54:36+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNzU1/20261128_br_douvalakis_12.jpg?profile=rss",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-30T23:31:00.248178+00:00",
+   "longform": false,
+   "topics": [
+    "snow"
+   ],
+   "format": "photo",
+   "paywall": "none"
+  },
+  {
    "id": 224,
    "url": "https://www.backpacker.com/skills/beginner-skills/youve-heard-be-bold-start-cold-but-how-cold-is-too-cold",
    "title": "You\u2019ve Heard \u201cBe Bold, Start Cold.\u201d But How Cold is Too Cold?",
@@ -6539,31 +6737,6 @@
    ],
    "format": "opinion",
    "paywall": "metered"
-  },
-  {
-   "id": 171,
-   "url": "https://www.powder.com/news/new-whistler-trail-map-peak-express-closure",
-   "title": "New Whistler Blackcomb Trail Map Shows 105 Acre Closure on Popular Ski Lift",
-   "blurb": "Whistler Blackcomb's updated trail map marks a large area closed after rockslides, based on expert safety advice.",
-   "summary": null,
-   "source_name": "Powder",
-   "published_at": "2026-11-25T17:08:44+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMDg1MDU5/12-03-2026-wb-matthewsylvestre-4-2100x1400-180ed671-9322-417e-90d9-cd723b686726.jpg?profile=rss",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T15:32:25.617262+00:00",
-   "longform": false,
-   "topics": [
-    "snow",
-    "mountain-towns"
-   ],
-   "format": "news",
-   "paywall": "none"
   },
   {
    "id": 206,
@@ -6690,6 +6863,31 @@
    "paywall": "none"
   },
   {
+   "id": 165,
+   "url": "https://www.powder.com/news/pre-season-training-skiing-op-ed",
+   "title": "Is Training Before Ski Season Worth It, or Have We Lost the Plot?",
+   "blurb": "A look at whether strength training before the ski season is useful, and when extra preparation stops helping.",
+   "summary": null,
+   "source_name": "Powder",
+   "published_at": "2026-11-29T09:33:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNTAw/untitled.jpg?profile=rss&x=52&y=91",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T15:32:25.617262+00:00",
+   "longform": false,
+   "topics": [
+    "snow",
+    "culture"
+   ],
+   "format": "opinion",
+   "paywall": "none"
+  },
+  {
    "id": 251,
    "url": "https://www.youtube.com/shorts/jLtH-uyuzzM",
    "title": "Alexandre Mulle Threads the Needle",
@@ -6759,30 +6957,6 @@
    "topics": [
     "snow",
     "gear"
-   ],
-   "format": "news",
-   "paywall": "none"
-  },
-  {
-   "id": 169,
-   "url": "https://www.powder.com/news/federica-brignone-retirement-star-ski-racer",
-   "title": "Star Ski Racer and Two-Time Olympic Gold Medalist Announces Retirement",
-   "blurb": "Italian Olympic champion Federica Brignone announces she is ending her competitive ski racing career.",
-   "summary": null,
-   "source_name": "Powder",
-   "published_at": "2026-11-26T10:00:00+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNjc2/alpine-skiing-training-in-cortina-milano-cortina-2026-winter-olympics-day-1.jpg?profile=rss",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T15:32:25.617262+00:00",
-   "longform": false,
-   "topics": [
-    "snow"
    ],
    "format": "news",
    "paywall": "none"
@@ -6984,31 +7158,6 @@
    "paywall": "none"
   },
   {
-   "id": 172,
-   "url": "https://www.powder.com/news/fight-breaks-out-killington-opening-weekend",
-   "title": "Fight Breaks Out at Killington Ski Resort, Prompting Pass Restrictions",
-   "blurb": "A fight at Killington prompts the resort to restrict some passes and ask guests to behave respectfully.",
-   "summary": null,
-   "source_name": "Powder",
-   "published_at": "2026-11-25T10:00:00+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNTY2/untitled-design-1267.png?profile=rss",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T15:32:25.617262+00:00",
-   "longform": false,
-   "topics": [
-    "snow",
-    "mountain-towns"
-   ],
-   "format": "news",
-   "paywall": "none"
-  },
-  {
    "id": 196,
    "url": "https://snowbrains.com/canadian-armed-forces-to-continue-howitzer-avalanche-control-in-rogers-pass-bc",
    "title": "Canadian Armed Forces to Continue Howitzer Avalanche Control in Rogers Pass, BC",
@@ -7105,30 +7254,6 @@
     "hiking"
    ],
    "format": "essay",
-   "paywall": "none"
-  },
-  {
-   "id": 168,
-   "url": "https://www.powder.com/news/zero-g-films-lowtide-drops-on-youtube",
-   "title": "This Indie Ski Movie Features One of the Most Epic Palisades Tahoe Shots in Years",
-   "blurb": "An independent ski film shot amid a poor snow year at Palisades Tahoe, featuring several standout sequences.",
-   "summary": null,
-   "source_name": "Powder",
-   "published_at": "2026-11-26T10:30:00+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMDk4Njc5/screenshot-2026-10-16-at-2-18-58-pm.png?profile=rss",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T15:32:25.617262+00:00",
-   "longform": false,
-   "topics": [
-    "snow"
-   ],
-   "format": "film",
    "paywall": "none"
   },
   {
@@ -7255,15 +7380,15 @@
    "paywall": "none"
   },
   {
-   "id": 175,
-   "url": "https://www.powder.com/news/jackson-hole-confirms-2026-27-opening-day",
-   "title": "Jackson Hole Confirms 2026-27 Opening Day",
-   "blurb": "Jackson Hole confirms its 2026-27 opening day, scheduled for just after Thanksgiving.",
+   "id": 170,
+   "url": "https://www.powder.com/news/warm-weather-race-cancellation-tremblant",
+   "title": "Lack of Snow Forces Cancellation of Canadian World Cup Ski Races",
+   "blurb": "A Quebec resort cancels World Cup races because of insufficient snow, while a Vermont event proceeds as planned.",
    "summary": null,
    "source_name": "Powder",
-   "published_at": "2026-11-24T17:19:19+00:00",
+   "published_at": "2026-11-25T18:17:08+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNTU0/jackson-hole.jpg?profile=rss",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNjcy/audi-fis-alpine-ski-world-cup-womens-giant-slalom.jpg?profile=rss",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -7274,7 +7399,7 @@
    "longform": false,
    "topics": [
     "snow",
-    "mountain-towns"
+    "climate"
    ],
    "format": "news",
    "paywall": "none"
@@ -7401,28 +7526,29 @@
    "paywall": "none"
   },
   {
-   "id": 174,
-   "url": "https://www.powder.com/news/alarming-video-skier-multiple-backcountry-avalanches-colorado",
-   "title": "Alarming Video Shows Skier Triggering Multiple Backcountry Avalanches in Colorado",
-   "blurb": "Video of a skier setting off several avalanches in Colorado prompts forecasters to warn backcountry travelers about ongoing danger.",
+   "id": 316,
+   "url": "https://www.powder.com/skiers/i-went-to-blizzards-moving-canvas-art-show",
+   "title": "160 Miles to Denver: En Route to Blizzard\u2019s Moving Canvas Art Show",
+   "blurb": "The author drives from Aspen to Denver after a day of skiing and an art show, describing the trip.",
    "summary": null,
    "source_name": "Powder",
-   "published_at": "2026-11-24T18:29:57+00:00",
+   "published_at": "2026-11-18T19:08:01+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNTYx/untitled-design-1266.png?profile=rss",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxMjEz/bt25_sorensen_penelopestudio-100.jpg?profile=rss",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
    "curator_note": null,
    "tier": "river",
    "explore": false,
-   "created_at": "2026-11-29T15:32:25.617262+00:00",
-   "longform": false,
+   "created_at": "2026-11-29T20:28:13.321628+00:00",
+   "longform": true,
    "topics": [
     "snow",
-    "wildlife"
+    "mountain-towns",
+    "culture"
    ],
-   "format": "news",
+   "format": "essay",
    "paywall": "none"
   },
   {
@@ -7499,15 +7625,15 @@
    "paywall": "none"
   },
   {
-   "id": 177,
-   "url": "https://www.powder.com/news/quiz-how-well-do-you-know-palisades-tahoe",
-   "title": "Quiz: How Well Do You Know Palisades Tahoe, California?",
-   "blurb": "A short quiz testing knowledge of Palisades Tahoe, a large ski resort in California.",
+   "id": 171,
+   "url": "https://www.powder.com/news/new-whistler-trail-map-peak-express-closure",
+   "title": "New Whistler Blackcomb Trail Map Shows 105 Acre Closure on Popular Ski Lift",
+   "blurb": "Whistler Blackcomb's updated trail map marks a large area closed after rockslides, based on expert safety advice.",
    "summary": null,
    "source_name": "Powder",
-   "published_at": "2026-11-24T10:07:00+00:00",
+   "published_at": "2026-11-25T17:08:44+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNDI3/11-21-26pt-je-12.jpg?profile=rss&x=50&y=78",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMDg1MDU5/12-03-2026-wb-matthewsylvestre-4-2100x1400-180ed671-9322-417e-90d9-cd723b686726.jpg?profile=rss",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -7518,7 +7644,7 @@
    "longform": false,
    "topics": [
     "snow",
-    "culture"
+    "mountain-towns"
    ],
    "format": "news",
    "paywall": "none"
@@ -7598,15 +7724,15 @@
    "paywall": "none"
   },
   {
-   "id": 178,
-   "url": "https://www.powder.com/news/washington-new-largest-ski-area-proposed-plan",
-   "title": "Washington Could Have a New Largest Ski Area Under Proposed Plan",
-   "blurb": "A proposal would let 49 Degrees North in eastern Washington add about 1,200 acres, making it the state's largest ski area.",
+   "id": 169,
+   "url": "https://www.powder.com/news/federica-brignone-retirement-star-ski-racer",
+   "title": "Star Ski Racer and Two-Time Olympic Gold Medalist Announces Retirement",
+   "blurb": "Italian Olympic champion Federica Brignone announces she is ending her competitive ski racing career.",
    "summary": null,
    "source_name": "Powder",
-   "published_at": "2026-11-23T21:18:16+00:00",
+   "published_at": "2026-11-26T10:00:00+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMDkyNjc4/em-12-19-20-0193.jpg?profile=rss",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNjc2/alpine-skiing-training-in-cortina-milano-cortina-2026-winter-olympics-day-1.jpg?profile=rss",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -7616,9 +7742,7 @@
    "created_at": "2026-11-29T15:32:25.617262+00:00",
    "longform": false,
    "topics": [
-    "snow",
-    "public-lands",
-    "policy"
+    "snow"
    ],
    "format": "news",
    "paywall": "none"
@@ -7698,28 +7822,28 @@
    "paywall": "none"
   },
   {
-   "id": 276,
-   "url": "https://www.powder.com/news/best-photos-whistler-blackcomb-opening-2026",
-   "title": "The Best Photos From Whistler Blackcomb's Opening Day",
-   "blurb": "A photo set from Whistler Blackcomb's opening day, with the resort hoping for more snow and open terrain soon.",
+   "id": 172,
+   "url": "https://www.powder.com/news/fight-breaks-out-killington-opening-weekend",
+   "title": "Fight Breaks Out at Killington Ski Resort, Prompting Pass Restrictions",
+   "blurb": "A fight at Killington prompts the resort to restrict some passes and ask guests to behave respectfully.",
    "summary": null,
    "source_name": "Powder",
-   "published_at": "2026-11-23T19:01:35+00:00",
+   "published_at": "2026-11-25T10:00:00+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNDc0/09-20-2026-matthewsylvestre-16-2100x1400-8ce65869-5410-48ec-a436-edab8f0cd945.jpg?profile=rss",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNTY2/untitled-design-1267.png?profile=rss",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
    "curator_note": null,
    "tier": "river",
    "explore": false,
-   "created_at": "2026-11-29T15:40:40.603175+00:00",
+   "created_at": "2026-11-29T15:32:25.617262+00:00",
    "longform": false,
    "topics": [
     "snow",
     "mountain-towns"
    ],
-   "format": "photo",
+   "format": "news",
    "paywall": "none"
   },
   {
@@ -7797,28 +7921,27 @@
    "paywall": "none"
   },
   {
-   "id": 277,
-   "url": "https://www.powder.com/news/best-photos-heavenly-northstar-opening-days",
-   "title": "The Best Photos From Heavenly and Northstar\u2019s Opening Days",
-   "blurb": "Photos from the opening days at Heavenly and Northstar ski resorts near Lake Tahoe.",
+   "id": 168,
+   "url": "https://www.powder.com/news/zero-g-films-lowtide-drops-on-youtube",
+   "title": "This Indie Ski Movie Features One of the Most Epic Palisades Tahoe Shots in Years",
+   "blurb": "An independent ski film shot amid a poor snow year at Palisades Tahoe, featuring several standout sequences.",
    "summary": null,
    "source_name": "Powder",
-   "published_at": "2026-11-23T18:04:35+00:00",
+   "published_at": "2026-11-26T10:30:00+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNDQ5/20261120_hv_pollock_003-2100x1400-9702ce0a-180a-467b-b4c7-52f9e3ff56fc.jpg?profile=rss",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMDk4Njc5/screenshot-2026-10-16-at-2-18-58-pm.png?profile=rss",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
    "curator_note": null,
    "tier": "river",
    "explore": false,
-   "created_at": "2026-11-29T15:40:40.603175+00:00",
+   "created_at": "2026-11-29T15:32:25.617262+00:00",
    "longform": false,
    "topics": [
-    "snow",
-    "mountain-towns"
+    "snow"
    ],
-   "format": "photo",
+   "format": "film",
    "paywall": "none"
   },
   {
@@ -7896,15 +8019,15 @@
    "paywall": "none"
   },
   {
-   "id": 176,
-   "url": "https://www.powder.com/news/opening-day-photos-kirkwood-2026",
-   "title": "Sights and Sounds From a Memorable Opening Day at Kirkwood Ski Resort",
-   "blurb": "Photos and recollections from Kirkwood's opening day after a storm dropped heavy snow around Lake Tahoe.",
+   "id": 175,
+   "url": "https://www.powder.com/news/jackson-hole-confirms-2026-27-opening-day",
+   "title": "Jackson Hole Confirms 2026-27 Opening Day",
+   "blurb": "Jackson Hole confirms its 2026-27 opening day, scheduled for just after Thanksgiving.",
    "summary": null,
    "source_name": "Powder",
-   "published_at": "2026-11-24T10:24:00+00:00",
+   "published_at": "2026-11-24T17:19:19+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNTA5/4z0a1019-2-2100x1400-8995edb3-681a-4344-946e-8fbbc29b80dd.jpg?profile=rss",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNTU0/jackson-hole.jpg?profile=rss",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -7914,9 +8037,10 @@
    "created_at": "2026-11-29T15:32:25.617262+00:00",
    "longform": false,
    "topics": [
-    "snow"
+    "snow",
+    "mountain-towns"
    ],
-   "format": "photo",
+   "format": "news",
    "paywall": "none"
   },
   {
@@ -7945,40 +8069,15 @@
    "paywall": "none"
   },
   {
-   "id": 279,
-   "url": "https://www.powder.com/news/palisades-tahoe-opening-day-2026-conditions-report",
-   "title": "The Greatest Opening Day of All Time? Palisades Tahoe Started the Season With a Bang",
-   "blurb": "An account of Palisades Tahoe's season opening, with heavy powder and sunny conditions on opening day.",
+   "id": 174,
+   "url": "https://www.powder.com/news/alarming-video-skier-multiple-backcountry-avalanches-colorado",
+   "title": "Alarming Video Shows Skier Triggering Multiple Backcountry Avalanches in Colorado",
+   "blurb": "Video of a skier setting off several avalanches in Colorado prompts forecasters to warn backcountry travelers about ongoing danger.",
    "summary": null,
    "source_name": "Powder",
-   "published_at": "2026-11-23T15:27:23+00:00",
+   "published_at": "2026-11-24T18:29:57+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNDI2/untitled-design-2026-11-23t071801-289.jpg?profile=rss",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T15:40:40.603175+00:00",
-   "longform": false,
-   "topics": [
-    "snow",
-    "mountain-towns"
-   ],
-   "format": "news",
-   "paywall": "none"
-  },
-  {
-   "id": 173,
-   "url": "https://www.powder.com/gear/the-best-insulated-midlayers-puffy-jackets-fleeces-for-skiers",
-   "title": "The Best Active Midlayers, Puffy Jackets & Fleeces For Skiers",
-   "blurb": "A roundup of insulated jackets and fleeces suited to skiers for cold winter days.",
-   "summary": null,
-   "source_name": "Powder",
-   "published_at": "2026-11-24T21:07:14+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNTgy/copy-of-untitled.png?profile=rss",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNTYx/untitled-design-1266.png?profile=rss",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -7988,33 +8087,59 @@
    "created_at": "2026-11-29T15:32:25.617262+00:00",
    "longform": false,
    "topics": [
-    "gear",
-    "snow"
+    "snow",
+    "wildlife"
    ],
    "format": "news",
    "paywall": "none"
   },
   {
-   "id": 278,
-   "url": "https://www.powder.com/news/grizzly-bear-nakiska-canada-video",
-   "title": "Grizzly Bear on The Slopes Prompts Armed Wildlife Officer Response at Canadian Ski Area",
-   "blurb": "A grizzly bear on a Canadian ski area forced a temporary closure while wildlife officers hazed it away.",
+   "id": 177,
+   "url": "https://www.powder.com/news/quiz-how-well-do-you-know-palisades-tahoe",
+   "title": "Quiz: How Well Do You Know Palisades Tahoe, California?",
+   "blurb": "A short quiz testing knowledge of Palisades Tahoe, a large ski resort in California.",
    "summary": null,
    "source_name": "Powder",
-   "published_at": "2026-11-23T16:49:39+00:00",
+   "published_at": "2026-11-24T10:07:00+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNDM5/untitled-design-2026-11-23t084503-366.jpg?profile=rss",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNDI3/11-21-26pt-je-12.jpg?profile=rss&x=50&y=78",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
    "curator_note": null,
    "tier": "river",
    "explore": false,
-   "created_at": "2026-11-29T15:40:40.603175+00:00",
+   "created_at": "2026-11-29T15:32:25.617262+00:00",
    "longform": false,
    "topics": [
     "snow",
-    "wildlife"
+    "culture"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
+   "id": 178,
+   "url": "https://www.powder.com/news/washington-new-largest-ski-area-proposed-plan",
+   "title": "Washington Could Have a New Largest Ski Area Under Proposed Plan",
+   "blurb": "A proposal would let 49 Degrees North in eastern Washington add about 1,200 acres, making it the state's largest ski area.",
+   "summary": null,
+   "source_name": "Powder",
+   "published_at": "2026-11-23T21:18:16+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMDkyNjc4/em-12-19-20-0193.jpg?profile=rss",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T15:32:25.617262+00:00",
+   "longform": false,
+   "topics": [
+    "snow",
+    "public-lands",
+    "policy"
    ],
    "format": "news",
    "paywall": "none"
@@ -8070,15 +8195,15 @@
    "paywall": "none"
   },
   {
-   "id": 280,
-   "url": "https://www.powder.com/news/best-ski-resorts-thanksgiving-2026",
-   "title": "The 6 Best Ski Resorts for Thanksgiving 2026",
-   "blurb": "A roundup of ski regions worth visiting over Thanksgiving, noting the season's uneven start so far.",
+   "id": 276,
+   "url": "https://www.powder.com/news/best-photos-whistler-blackcomb-opening-2026",
+   "title": "The Best Photos From Whistler Blackcomb's Opening Day",
+   "blurb": "A photo set from Whistler Blackcomb's opening day, with the resort hoping for more snow and open terrain soon.",
    "summary": null,
    "source_name": "Powder",
-   "published_at": "2026-11-22T11:45:00+00:00",
+   "published_at": "2026-11-23T19:01:35+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxMDEx/riley-2026-11-14_ptov_alpine-base-first-snow_rb_0039.jpg?profile=rss",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNDc0/09-20-2026-matthewsylvestre-16-2100x1400-8ce65869-5410-48ec-a436-edab8f0cd945.jpg?profile=rss",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -8091,7 +8216,7 @@
     "snow",
     "mountain-towns"
    ],
-   "format": "news",
+   "format": "photo",
    "paywall": "none"
   },
   {
@@ -8120,15 +8245,15 @@
    "paywall": "none"
   },
   {
-   "id": 281,
-   "url": "https://www.powder.com/news/first-look-alta-renovated-albion-lodge",
-   "title": "First Look: Alta To Open Newly Renovated Lodge This Ski Season (Photos)",
-   "blurb": "A tour of Alta's renovated Albion Lodge, which adds employee housing and a lounge at snow level.",
+   "id": 277,
+   "url": "https://www.powder.com/news/best-photos-heavenly-northstar-opening-days",
+   "title": "The Best Photos From Heavenly and Northstar\u2019s Opening Days",
+   "blurb": "Photos from the opening days at Heavenly and Northstar ski resorts near Lake Tahoe.",
    "summary": null,
    "source_name": "Powder",
-   "published_at": "2026-11-22T10:04:00+00:00",
+   "published_at": "2026-11-23T18:04:35+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxMzkx/pj_11-16-26-31-2100x1400-58731a25-ac7a-4ea7-96cf-0d1e909b9b61.jpg?profile=rss",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNDQ5/20261120_hv_pollock_003-2100x1400-9702ce0a-180a-467b-b4c7-52f9e3ff56fc.jpg?profile=rss",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -8170,15 +8295,39 @@
    "paywall": "none"
   },
   {
-   "id": 289,
-   "url": "https://www.powder.com/news/killington-stifel-cup-greenlight-tough-weather",
-   "title": "Despite Tough Weather, Anticipated Killington World Cup Ski Races Get the Greenlight",
-   "blurb": "Officials confirmed the Killington World Cup races will proceed despite warm weather and thin snow.",
+   "id": 176,
+   "url": "https://www.powder.com/news/opening-day-photos-kirkwood-2026",
+   "title": "Sights and Sounds From a Memorable Opening Day at Kirkwood Ski Resort",
+   "blurb": "Photos and recollections from Kirkwood's opening day after a storm dropped heavy snow around Lake Tahoe.",
    "summary": null,
    "source_name": "Powder",
-   "published_at": "2026-11-20T10:00:00+00:00",
+   "published_at": "2026-11-24T10:24:00+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxMzE1/superstarsnow.jpg?profile=rss",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNTA5/4z0a1019-2-2100x1400-8995edb3-681a-4344-946e-8fbbc29b80dd.jpg?profile=rss",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T15:32:25.617262+00:00",
+   "longform": false,
+   "topics": [
+    "snow"
+   ],
+   "format": "photo",
+   "paywall": "none"
+  },
+  {
+   "id": 279,
+   "url": "https://www.powder.com/news/palisades-tahoe-opening-day-2026-conditions-report",
+   "title": "The Greatest Opening Day of All Time? Palisades Tahoe Started the Season With a Bang",
+   "blurb": "An account of Palisades Tahoe's season opening, with heavy powder and sunny conditions on opening day.",
+   "summary": null,
+   "source_name": "Powder",
+   "published_at": "2026-11-23T15:27:23+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNDI2/untitled-design-2026-11-23t071801-289.jpg?profile=rss",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -8189,7 +8338,7 @@
    "longform": false,
    "topics": [
     "snow",
-    "climate"
+    "mountain-towns"
    ],
    "format": "news",
    "paywall": "none"
@@ -8220,26 +8369,26 @@
    "paywall": "none"
   },
   {
-   "id": 283,
-   "url": "https://www.powder.com/news/kirkwood-resort-opening-early-2026",
-   "title": "Another Tahoe Ski Resort Opening Early for the 2026-27 Season After Mega Storm",
-   "blurb": "Kirkwood, in the Sierra Nevada, is opening earlier than planned after a large storm dropped heavy snow.",
+   "id": 173,
+   "url": "https://www.powder.com/gear/the-best-insulated-midlayers-puffy-jackets-fleeces-for-skiers",
+   "title": "The Best Active Midlayers, Puffy Jackets & Fleeces For Skiers",
+   "blurb": "A roundup of insulated jackets and fleeces suited to skiers for cold winter days.",
    "summary": null,
    "source_name": "Powder",
-   "published_at": "2026-11-20T18:48:39+00:00",
+   "published_at": "2026-11-24T21:07:14+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxMzgz/360a0615-2100x1401-398ee79e-8311-4006-a2e7-74660caa4fd3.jpg?profile=rss",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNTgy/copy-of-untitled.png?profile=rss",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
    "curator_note": null,
    "tier": "river",
    "explore": false,
-   "created_at": "2026-11-29T15:40:40.603175+00:00",
+   "created_at": "2026-11-29T15:32:25.617262+00:00",
    "longform": false,
    "topics": [
-    "snow",
-    "mountain-towns"
+    "gear",
+    "snow"
    ],
    "format": "news",
    "paywall": "none"
@@ -8270,15 +8419,15 @@
    "paywall": "none"
   },
   {
-   "id": 284,
-   "url": "https://www.powder.com/news/feet-snow-slammed-lake-tahoe",
-   "title": "More Than Four Feet of Snow Slammed Lake Tahoe. Here's How Ski Resorts Fared.",
-   "blurb": "Lake Tahoe received more than four feet of snow, and several resorts opened earlier than planned.",
+   "id": 278,
+   "url": "https://www.powder.com/news/grizzly-bear-nakiska-canada-video",
+   "title": "Grizzly Bear on The Slopes Prompts Armed Wildlife Officer Response at Canadian Ski Area",
+   "blurb": "A grizzly bear on a Canadian ski area forced a temporary closure while wildlife officers hazed it away.",
    "summary": null,
    "source_name": "Powder",
-   "published_at": "2026-11-20T17:50:38+00:00",
+   "published_at": "2026-11-23T16:49:39+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxMzYw/2026_11_19_pt_newsnow_cs_1.jpg?profile=rss",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxNDM5/untitled-design-2026-11-23t084503-366.jpg?profile=rss",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -8289,7 +8438,7 @@
    "longform": false,
    "topics": [
     "snow",
-    "mountain-towns"
+    "wildlife"
    ],
    "format": "news",
    "paywall": "none"
@@ -8320,6 +8469,131 @@
    "paywall": "none"
   },
   {
+   "id": 280,
+   "url": "https://www.powder.com/news/best-ski-resorts-thanksgiving-2026",
+   "title": "The 6 Best Ski Resorts for Thanksgiving 2026",
+   "blurb": "A roundup of ski regions worth visiting over Thanksgiving, noting the season's uneven start so far.",
+   "summary": null,
+   "source_name": "Powder",
+   "published_at": "2026-11-22T11:45:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxMDEx/riley-2026-11-14_ptov_alpine-base-first-snow_rb_0039.jpg?profile=rss",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T15:40:40.603175+00:00",
+   "longform": false,
+   "topics": [
+    "snow",
+    "mountain-towns"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
+   "id": 281,
+   "url": "https://www.powder.com/news/first-look-alta-renovated-albion-lodge",
+   "title": "First Look: Alta To Open Newly Renovated Lodge This Ski Season (Photos)",
+   "blurb": "A tour of Alta's renovated Albion Lodge, which adds employee housing and a lounge at snow level.",
+   "summary": null,
+   "source_name": "Powder",
+   "published_at": "2026-11-22T10:04:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxMzkx/pj_11-16-26-31-2100x1400-58731a25-ac7a-4ea7-96cf-0d1e909b9b61.jpg?profile=rss",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T15:40:40.603175+00:00",
+   "longform": false,
+   "topics": [
+    "snow",
+    "mountain-towns"
+   ],
+   "format": "photo",
+   "paywall": "none"
+  },
+  {
+   "id": 289,
+   "url": "https://www.powder.com/news/killington-stifel-cup-greenlight-tough-weather",
+   "title": "Despite Tough Weather, Anticipated Killington World Cup Ski Races Get the Greenlight",
+   "blurb": "Officials confirmed the Killington World Cup races will proceed despite warm weather and thin snow.",
+   "summary": null,
+   "source_name": "Powder",
+   "published_at": "2026-11-20T10:00:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxMzE1/superstarsnow.jpg?profile=rss",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T15:40:40.603175+00:00",
+   "longform": false,
+   "topics": [
+    "snow",
+    "climate"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
+   "id": 283,
+   "url": "https://www.powder.com/news/kirkwood-resort-opening-early-2026",
+   "title": "Another Tahoe Ski Resort Opening Early for the 2026-27 Season After Mega Storm",
+   "blurb": "Kirkwood, in the Sierra Nevada, is opening earlier than planned after a large storm dropped heavy snow.",
+   "summary": null,
+   "source_name": "Powder",
+   "published_at": "2026-11-20T18:48:39+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxMzgz/360a0615-2100x1401-398ee79e-8311-4006-a2e7-74660caa4fd3.jpg?profile=rss",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T15:40:40.603175+00:00",
+   "longform": false,
+   "topics": [
+    "snow",
+    "mountain-towns"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
+   "id": 284,
+   "url": "https://www.powder.com/news/feet-snow-slammed-lake-tahoe",
+   "title": "More Than Four Feet of Snow Slammed Lake Tahoe. Here's How Ski Resorts Fared.",
+   "blurb": "Lake Tahoe received more than four feet of snow, and several resorts opened earlier than planned.",
+   "summary": null,
+   "source_name": "Powder",
+   "published_at": "2026-11-20T17:50:38+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://www.powder.com/.image/MjA6MDAwMDAwMDAwMTAxMzYw/2026_11_19_pt_newsnow_cs_1.jpg?profile=rss",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T15:40:40.603175+00:00",
+   "longform": false,
+   "topics": [
+    "snow",
+    "mountain-towns"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
    "id": 285,
    "url": "https://www.powder.com/news/ober-gatlinburg-tennessee-starts-ski-season",
    "title": "How Tennessee's Ski Season Started Before Montana, Idaho, and Wyoming",
@@ -8342,31 +8616,6 @@
     "mountain-towns"
    ],
    "format": "news",
-   "paywall": "none"
-  },
-  {
-   "id": 144,
-   "url": "https://bikepacking.com/plog/celestial-divide-jupiter-hikes",
-   "title": "Celestial Divide: Two Months Bikepacking in Central Asia (Video)",
-   "blurb": "A 23-minute video by a former hiker about two months spent bikepacking the Celestial Divide route through Central Asia.",
-   "summary": null,
-   "source_name": "Bikepacking.com",
-   "published_at": "2026-11-18T14:55:09+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://bikepacking.com/wp-content/uploads/2026/11/Celestial-Divide-jupiter-video_share.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T13:36:55.585744+00:00",
-   "longform": false,
-   "topics": [
-    "cycling",
-    "culture"
-   ],
-   "format": "film",
    "paywall": "none"
   },
   {
@@ -8851,6 +9100,31 @@
    "field": "science"
   },
   {
+   "id": 459,
+   "url": "https://d.repec.org/n?u=RePEc%3Aagd%3Awpaper%3A25%2F007&r=env",
+   "title": "Climate Change in West Africa: Estimating Temperature Threshold for Agricultural Productivity",
+   "blurb": "Estimates the temperature above which crop productivity declines across sixteen West African countries.",
+   "summary": "The study estimates a temperature threshold for agricultural productivity across 16 West African countries from 1990 to 2021. The authors find that productivity falls above 24.39 degrees Celsius, and a quantile regression gives 25.27 degrees Celsius.",
+   "source_name": "RePEc NEP: Environmental Economics",
+   "published_at": "2026-12-02T15:31:18.386375+00:00",
+   "media_type": "research",
+   "thumbnail_url": null,
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "research_more",
+   "explore": false,
+   "created_at": "2026-12-02T15:32:45.083722+00:00",
+   "longform": false,
+   "topics": [
+    "climate"
+   ],
+   "format": "research",
+   "paywall": "none",
+   "field": "economics"
+  },
+  {
    "id": 261,
    "url": "https://doi.org/10.1126/science.aei2575",
    "title": "Abrupt surface water decline during 2023\u20132024 record warming",
@@ -8953,6 +9227,33 @@
    "format": "research",
    "paywall": "none",
    "field": "science"
+  },
+  {
+   "id": 458,
+   "url": "https://d.repec.org/n?u=RePEc%3Aosf%3Asocarx%3A4dxtw_v1&r=env",
+   "title": "Quantifying the Carbon Preserved by Protected Areas in the Amazon",
+   "blurb": "Estimates the forest and carbon that Amazon protected areas keep from deforestation, using a land-use model and satellite data.",
+   "summary": "The authors estimate the carbon preserved by protected areas in the Amazon biome using a land-use model fit to satellite data. They find that protected areas prevent deforestation of 394,763 km2 and avoid 5.68 billion tCO2 of emissions, about 16% of global yearly emissions.",
+   "source_name": "RePEc NEP: Environmental Economics",
+   "published_at": "2026-12-02T15:31:18.386375+00:00",
+   "media_type": "research",
+   "thumbnail_url": null,
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "research_more",
+   "explore": false,
+   "created_at": "2026-12-02T15:32:45.083722+00:00",
+   "longform": false,
+   "topics": [
+    "public-lands",
+    "conservation",
+    "climate"
+   ],
+   "format": "research",
+   "paywall": "none",
+   "field": "economics"
   },
   {
    "id": 292,
