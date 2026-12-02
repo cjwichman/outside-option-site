@@ -20,7 +20,8 @@ window.OO_CONFIG = {
     "the web's wide world",
     "stay informed. stay outside.",
     "the digital environment",
-    "nature is calling"
+    "nature is calling",
+    "your outdoor vision board"
   ],
   // Blocks shown before the [older] link, not counting the lead.
   firstPage: 24,

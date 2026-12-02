@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-02T14:49:49.088795+00:00",
+ "built_at": "2026-12-02T14:54:39.239537+00:00",
  "sample": false,
  "items": [
   {
@@ -229,31 +229,6 @@
    "paywall": "metered"
   },
   {
-   "id": 408,
-   "url": "https://www.youtube.com/watch?v=4zfPv7_3djA",
-   "title": "Back On Black | Tucker Carr & Lalo Rambaud",
-   "blurb": "Eight-minute freeride ski film by Tucker Carr and Lalo Rambaud, shot in La Clusaz, France, and North America.",
-   "summary": null,
-   "source_name": "Teton Gravity Research (YouTube)",
-   "published_at": "2026-12-01T17:38:56+00:00",
-   "media_type": "film",
-   "thumbnail_url": "https://i1.ytimg.com/vi/4zfPv7_3djA/hqdefault.jpg",
-   "embed_url": "https://www.youtube.com/embed/4zfPv7_3djA",
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-12-02T14:54:04.136454+00:00",
-   "longform": false,
-   "topics": [
-    "snow",
-    "culture"
-   ],
-   "format": "film",
-   "paywall": "none"
-  },
-  {
    "id": 123,
    "url": "https://atmos.earth/ecological-wisdom/a-thousand-trunks-one-root-on-clonal-aspens-and-conformity",
    "title": "A Thousand Trunks, One Root: On Clonal Aspens and Conformity | Atmos",
@@ -273,6 +248,31 @@
    "longform": true,
    "topics": [
     "wildlife",
+    "culture"
+   ],
+   "format": "essay",
+   "paywall": "none"
+  },
+  {
+   "id": 428,
+   "url": "https://e360.yale.edu/features/remembering-roger-cohn",
+   "title": "Remembering Yale E360's Founding Editor Roger Cohn",
+   "blurb": "Fen Montaigne remembers Roger Cohn, who founded Yale Environment 360 in 2008 and led it for almost two decades.",
+   "summary": null,
+   "source_name": "Yale Environment 360",
+   "published_at": "2026-12-02T12:59:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://yale-threesixty.transforms.svdcdn.com/production/Roger-Cohn_Gabe-Cohn.jpg?w=1200&q=60&auto=format&fit=max&dm=1796209284&s=ecd3539da969e0f44ae31609b57ffd01",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-12-02T14:57:39.170777+00:00",
+   "longform": true,
+   "topics": [
+    "conservation",
     "culture"
    ],
    "format": "essay",
@@ -404,16 +404,16 @@
    "paywall": "none"
   },
   {
-   "id": 409,
-   "url": "https://www.youtube.com/shorts/Tr1TsCum9PI",
-   "title": "A Different Kind of Chick Flick",
-   "blurb": "Ski film following Veronica Paulsen, Madison Ostergren, and Girls Into Freeride skiing lines around Jackson Hole.",
+   "id": 408,
+   "url": "https://www.youtube.com/watch?v=4zfPv7_3djA",
+   "title": "Back On Black | Tucker Carr & Lalo Rambaud",
+   "blurb": "Eight-minute freeride ski film by Tucker Carr and Lalo Rambaud, shot in La Clusaz, France, and North America.",
    "summary": null,
    "source_name": "Teton Gravity Research (YouTube)",
-   "published_at": "2026-12-01T17:18:16+00:00",
+   "published_at": "2026-12-01T17:38:56+00:00",
    "media_type": "film",
-   "thumbnail_url": "https://i1.ytimg.com/vi/Tr1TsCum9PI/hqdefault.jpg",
-   "embed_url": "https://www.youtube.com/embed/Tr1TsCum9PI",
+   "thumbnail_url": "https://i1.ytimg.com/vi/4zfPv7_3djA/hqdefault.jpg",
+   "embed_url": "https://www.youtube.com/embed/4zfPv7_3djA",
    "duration_min": null,
    "hand_picked": false,
    "curator_note": null,
@@ -580,52 +580,51 @@
    "paywall": "none"
   },
   {
-   "id": 108,
-   "url": "https://loe.org/shows/shows.html?programID=26-P13-00048",
-   "title": "Fossil Fuels Impasse at UN Climate Treaty, Rancor and Relief at COP31, and Kelp \u2018Forests of the Sea\u2019",
-   "blurb": "Coverage of the UN climate talks in T\u00fcrkiye, where fossil fuel language stalled, plus a segment on kelp forests.",
+   "id": 441,
+   "url": "https://www.npr.org/2026/11/30/nx-s1-6054930/the-killing-of-an-invasive-deer",
+   "title": "The Killing of an Invasive Deer",
+   "blurb": "A podcast reports on a growing venison business built around invasive deer on Maui.",
    "summary": null,
-   "source_name": "Living on Earth",
-   "published_at": "2026-11-27T22:00:00+00:00",
+   "source_name": "The Indicator",
+   "published_at": "2026-11-30T08:00:00+00:00",
    "media_type": "audio",
-   "thumbnail_url": "https://myplanetharmony.com/sites/default/files/loe-pri.jpg",
-   "embed_url": "https://www.podtrac.com/pts/redirect.mp3/traffic.megaphone.fm/LOE3469975043.mp3",
-   "duration_min": 52,
+   "thumbnail_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2600x1463+0+0/resize/1280/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa2%2Ff7%2Feb526d9048a5b179ac424058cc0b%2F630d402e-f629-48e5-ba8f-e9c9f72460fa.png",
+   "embed_url": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/1f305ee3-77ae-400c-9559-1dbdc3d43268/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=1f305ee3-77ae-400c-9559-1dbdc3d43268&feed=IFy3imsg&t=podcast&e=nx-s1-6054930&p=510325&d=513&size=8219672",
+   "duration_min": 9,
    "hand_picked": false,
    "curator_note": null,
    "tier": "river",
    "explore": false,
-   "created_at": "2026-11-29T13:27:33.454619+00:00",
+   "created_at": "2026-12-02T14:57:39.170777+00:00",
    "longform": false,
    "topics": [
-    "climate",
-    "policy",
-    "water"
+    "wildlife",
+    "conservation"
    ],
    "format": "audio",
    "paywall": "none"
   },
   {
-   "id": 405,
-   "url": "https://www.youtube.com/shorts/O1tzjEdC0jo",
-   "title": "Layering tips with Austen Sweetin and Nick Russell",
-   "blurb": "Patagonia video in which two staff members describe how to layer clothing for outdoor activity.",
+   "id": 443,
+   "url": "https://www.youtube.com/watch?v=ZfGVMgpKoi4",
+   "title": "Swimming 900+ Miles Down the California Coast with Catherine Breed",
+   "blurb": "A video interview covers Catherine Breed's 900-mile open water swim from Oregon to the Mexican border.",
    "summary": null,
-   "source_name": "Patagonia (YouTube)",
-   "published_at": "2026-12-01T17:18:04+00:00",
+   "source_name": "REI (YouTube)",
+   "published_at": "2026-12-01T11:10:15+00:00",
    "media_type": "film",
-   "thumbnail_url": "https://i4.ytimg.com/vi/O1tzjEdC0jo/hqdefault.jpg",
-   "embed_url": "https://www.youtube.com/embed/O1tzjEdC0jo",
+   "thumbnail_url": "https://i3.ytimg.com/vi/ZfGVMgpKoi4/hqdefault.jpg",
+   "embed_url": "https://www.youtube.com/embed/ZfGVMgpKoi4",
    "duration_min": null,
    "hand_picked": false,
    "curator_note": null,
    "tier": "river",
    "explore": false,
-   "created_at": "2026-12-02T14:54:04.136454+00:00",
+   "created_at": "2026-12-02T14:57:39.170777+00:00",
    "longform": false,
    "topics": [
-    "gear",
-    "hiking"
+    "water",
+    "culture"
    ],
    "format": "film",
    "paywall": "none"
@@ -679,6 +678,31 @@
     "policy"
    ],
    "format": "news",
+   "paywall": "none"
+  },
+  {
+   "id": 442,
+   "url": "https://www.youtube.com/shorts/KUPt9uFRuu0",
+   "title": "Swimming 900 Miles Down the California Coast | #wiwl #podcast #shorts #rei #swimming #recordbreaking",
+   "blurb": "A short clip describes Catherine Breed's 111-day open water swim down the California coast.",
+   "summary": null,
+   "source_name": "REI (YouTube)",
+   "published_at": "2026-12-01T17:00:19+00:00",
+   "media_type": "film",
+   "thumbnail_url": "https://i4.ytimg.com/vi/KUPt9uFRuu0/hqdefault.jpg",
+   "embed_url": "https://www.youtube.com/embed/KUPt9uFRuu0",
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-12-02T14:57:39.170777+00:00",
+   "longform": false,
+   "topics": [
+    "water",
+    "culture"
+   ],
+   "format": "film",
    "paywall": "none"
   },
   {
@@ -803,6 +827,30 @@
     "culture"
    ],
    "format": "book",
+   "paywall": "none"
+  },
+  {
+   "id": 434,
+   "url": "https://blisterreview.com/gear-reviews/gift-guides/blister-holiday-gift-guide-2026-in-the-garage",
+   "title": "Blister Holiday Gift Guide 2026 | In the Garage",
+   "blurb": "Blister reviewers suggest larger gift items for outdoor enthusiasts in its 2026 garage-themed gift guide.",
+   "summary": null,
+   "source_name": "Blister",
+   "published_at": "2026-12-02T13:17:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://i0.wp.com/blisterreview.com/wp-content/uploads/2026/12/fitz140_11-gift-thumb.jpg?fit=1800%2C1188&ssl=1",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-12-02T14:57:39.170777+00:00",
+   "longform": false,
+   "topics": [
+    "gear"
+   ],
+   "format": "news",
    "paywall": "none"
   },
   {
@@ -1034,6 +1082,82 @@
    "paywall": "metered"
   },
   {
+   "id": 409,
+   "url": "https://www.youtube.com/shorts/Tr1TsCum9PI",
+   "title": "A Different Kind of Chick Flick",
+   "blurb": "Ski film following Veronica Paulsen, Madison Ostergren, and Girls Into Freeride skiing lines around Jackson Hole.",
+   "summary": null,
+   "source_name": "Teton Gravity Research (YouTube)",
+   "published_at": "2026-12-01T17:18:16+00:00",
+   "media_type": "film",
+   "thumbnail_url": "https://i1.ytimg.com/vi/Tr1TsCum9PI/hqdefault.jpg",
+   "embed_url": "https://www.youtube.com/embed/Tr1TsCum9PI",
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-12-02T14:54:04.136454+00:00",
+   "longform": false,
+   "topics": [
+    "snow",
+    "culture"
+   ],
+   "format": "film",
+   "paywall": "none"
+  },
+  {
+   "id": 405,
+   "url": "https://www.youtube.com/shorts/O1tzjEdC0jo",
+   "title": "Layering tips with Austen Sweetin and Nick Russell",
+   "blurb": "Patagonia video in which two staff members describe how to layer clothing for outdoor activity.",
+   "summary": null,
+   "source_name": "Patagonia (YouTube)",
+   "published_at": "2026-12-01T17:18:04+00:00",
+   "media_type": "film",
+   "thumbnail_url": "https://i4.ytimg.com/vi/O1tzjEdC0jo/hqdefault.jpg",
+   "embed_url": "https://www.youtube.com/embed/O1tzjEdC0jo",
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-12-02T14:54:04.136454+00:00",
+   "longform": false,
+   "topics": [
+    "gear",
+    "hiking"
+   ],
+   "format": "film",
+   "paywall": "none"
+  },
+  {
+   "id": 437,
+   "url": "https://blisterreview.com/podcasts/reviewing-the-news-w-cam-mccaul-simon-stewart-recalls-rivalries-kei-trucks-ep-356",
+   "title": "Reviewing the News w/ Cam McCaul & Simon Stewart \u2014 Recalls, Rivalries, & Kei Trucks (EP.356)",
+   "blurb": "Hosts discuss user-adjustable speed limits on electric mountain bikes, plus recalls and the GoPro business.",
+   "summary": null,
+   "source_name": "Blister",
+   "published_at": "2026-12-01T16:57:35+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://blisterreview.com/wp-content/uploads/2026/12/Weekly-Giveaway-2026-12-01T082604.114-640x422.png",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-12-02T14:57:39.170777+00:00",
+   "longform": false,
+   "topics": [
+    "cycling",
+    "policy",
+    "gear"
+   ],
+   "format": "audio",
+   "paywall": "none"
+  },
+  {
    "id": 384,
    "url": "https://www.outsideonline.com/adventure-travel/destinations/north-america/where-top-meteorologists-are-skiing-el-nino-winter",
    "title": "Where America\u2019s Top Meteorologists Are Chasing Snow This El Ni\u00f1o Winter",
@@ -1054,6 +1178,31 @@
    "topics": [
     "snow",
     "climate"
+   ],
+   "format": "news",
+   "paywall": "metered"
+  },
+  {
+   "id": 430,
+   "url": "https://www.skimag.com/performance/competitions-and-events/racing/park-city-ski-snowboard-new-approach-to-racing",
+   "title": "Is Youth Ski Racing Broken? This Ski Club Thinks It Has a Fix.",
+   "blurb": "A Park City youth ski club tries a new approach to rising costs and win pressure in youth racing.",
+   "summary": null,
+   "source_name": "SKI",
+   "published_at": "2026-12-01T14:00:54+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://cdn.skimag.com/wp-content/uploads/2026/11/GettyImages-690866653-scaled.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-12-02T14:57:39.170777+00:00",
+   "longform": false,
+   "topics": [
+    "snow",
+    "mountain-towns"
    ],
    "format": "news",
    "paywall": "metered"
@@ -1235,6 +1384,57 @@
    "paywall": "none"
   },
   {
+   "id": 445,
+   "url": "https://snowbrains.com/monarch-mountain-andy-garcia-all-access",
+   "title": "Monarch Mountain, CO, Lands Segment on Andy Garcia\u2019s Public TV Series",
+   "blurb": "Monarch Mountain in Colorado will be featured in a segment of Andy Garcia's public TV series.",
+   "summary": null,
+   "source_name": "SnowBrains",
+   "published_at": "2026-12-02T12:53:16+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/03/pioneer-bowl-3-7-26.jpeg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-12-02T14:57:39.170777+00:00",
+   "longform": false,
+   "topics": [
+    "snow",
+    "mountain-towns"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
+   "id": 108,
+   "url": "https://loe.org/shows/shows.html?programID=26-P13-00048",
+   "title": "Fossil Fuels Impasse at UN Climate Treaty, Rancor and Relief at COP31, and Kelp \u2018Forests of the Sea\u2019",
+   "blurb": "Coverage of the UN climate talks in T\u00fcrkiye, where fossil fuel language stalled, plus a segment on kelp forests.",
+   "summary": null,
+   "source_name": "Living on Earth",
+   "published_at": "2026-11-27T22:00:00+00:00",
+   "media_type": "audio",
+   "thumbnail_url": "https://myplanetharmony.com/sites/default/files/loe-pri.jpg",
+   "embed_url": "https://www.podtrac.com/pts/redirect.mp3/traffic.megaphone.fm/LOE3469975043.mp3",
+   "duration_min": 52,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T13:27:33.454619+00:00",
+   "longform": false,
+   "topics": [
+    "climate",
+    "policy",
+    "water"
+   ],
+   "format": "audio",
+   "paywall": "none"
+  },
+  {
    "id": 398,
    "url": "https://sectionhiker.com/review-7mesh-guardian-air-rain-jacket",
    "title": "Review: 7mesh Guardian Air Rain Jacket",
@@ -1360,6 +1560,31 @@
    "paywall": "none"
   },
   {
+   "id": 435,
+   "url": "https://blisterreview.com/gear-reviews/2026-2027-armada-antimatter-114",
+   "title": "2026-2027 Armada AntiMatter 114",
+   "blurb": "Blister reports measured specs, rocker profiles, and flex numbers for Armada's AntiMatter 114 freeride ski.",
+   "summary": null,
+   "source_name": "Blister",
+   "published_at": "2026-12-02T13:00:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://i0.wp.com/blisterreview.com/wp-content/uploads/2026/12/featured.jpg?fit=1550%2C1024&ssl=1",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-12-02T14:57:39.170777+00:00",
+   "longform": false,
+   "topics": [
+    "snow",
+    "gear"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
    "id": 415,
    "url": "https://www.outsideonline.com/outdoor-gear/run/nike-acg-dri-fit-trail-running-leggings",
    "title": "I Despise Running Tights That Slide Down. These Eight-Pocket Nike ACG Leggings Always Stay Up.",
@@ -1432,31 +1657,6 @@
     "snow"
    ],
    "format": "film",
-   "paywall": "none"
-  },
-  {
-   "id": 372,
-   "url": "https://snowbrains.com/western-canadas-record-low-snowpack-threatens-dangerous-avalanche-season",
-   "title": "Western Canada\u2019s Record-Low Snowpack Threatens Dangerous Avalanche Season",
-   "blurb": "Western Canada's snowpack is at record lows, which the article links to El Ni\u00f1o and a storm track favoring the southern United States.",
-   "summary": null,
-   "source_name": "SnowBrains",
-   "published_at": "2026-11-30T19:34:41+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/11/DSC0931-1200x800.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-12-01T03:21:25.716456+00:00",
-   "longform": false,
-   "topics": [
-    "snow",
-    "climate"
-   ],
-   "format": "news",
    "paywall": "none"
   },
   {
@@ -1557,31 +1757,6 @@
    ],
    "format": "news",
    "paywall": "metered"
-  },
-  {
-   "id": 45,
-   "url": "https://e360.yale.edu/features/lake-victoria-photo-essay",
-   "title": "Troubled Waters: Lake Victoria Faces an Ecological Reckoning",
-   "blurb": "Describes contamination, fishery declines, and shoreline loss at Lake Victoria and calls for renewed protection of the lake.",
-   "summary": null,
-   "source_name": "Yale Environment 360",
-   "published_at": "2026-11-19T09:26:00+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://yale-threesixty.transforms.svdcdn.com/production/Lake-Victoria-33_Gattoni-HEADER.jpg?w=1200&q=60&auto=format&fit=max&dm=1794954919&s=e5e9dfcfbb56c9912452b585c6b738bf",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T13:27:33.454619+00:00",
-   "longform": true,
-   "topics": [
-    "water",
-    "conservation"
-   ],
-   "format": "news",
-   "paywall": "none"
   },
   {
    "id": 350,
@@ -1707,6 +1882,31 @@
    ],
    "format": "essay",
    "paywall": "none"
+  },
+  {
+   "id": 432,
+   "url": "https://www.skimag.com/ski-resort-life/the-case-for-visiting-solitude-utah",
+   "title": "You Don\u2019t Have to Ski Alta or Snowbird to Find Serious Terrain in Utah",
+   "blurb": "Ski magazine describes steep chutes and glades at Solitude in Utah's Big Cottonwood Canyon as a less-known alternative to Alta and Snowbird.",
+   "summary": null,
+   "source_name": "SKI",
+   "published_at": "2026-11-30T14:00:57+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://cdn.skimag.com/wp-content/uploads/2026/11/bladd24-598-scaled.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-12-02T14:57:39.170777+00:00",
+   "longform": false,
+   "topics": [
+    "snow",
+    "mountain-towns"
+   ],
+   "format": "news",
+   "paywall": "metered"
   },
   {
    "id": 345,
@@ -1882,6 +2082,31 @@
    "paywall": "metered"
   },
   {
+   "id": 372,
+   "url": "https://snowbrains.com/western-canadas-record-low-snowpack-threatens-dangerous-avalanche-season",
+   "title": "Western Canada\u2019s Record-Low Snowpack Threatens Dangerous Avalanche Season",
+   "blurb": "Western Canada's snowpack is at record lows, which the article links to El Ni\u00f1o and a storm track favoring the southern United States.",
+   "summary": null,
+   "source_name": "SnowBrains",
+   "published_at": "2026-11-30T19:34:41+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/11/DSC0931-1200x800.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-12-01T03:21:25.716456+00:00",
+   "longform": false,
+   "topics": [
+    "snow",
+    "climate"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
    "id": 105,
    "url": "https://paddlingmag.com/stories/columns/butt-end/the-people-problem",
    "title": "The People Problem: Paddling\u2019s Most Underrated Skill For Good Trips",
@@ -1932,6 +2157,31 @@
    "paywall": "none"
   },
   {
+   "id": 436,
+   "url": "https://blisterreview.com/gear-reviews/mountain-bike-reviews/bikes-frames/flash-review-propain-tyee-trail",
+   "title": "Flash Review: Propain Tyee Trail",
+   "blurb": "Blister reviewers report on the Propain Tyee Trail e-mountain bike and compare it with the Yeti MT.",
+   "summary": null,
+   "source_name": "Blister",
+   "published_at": "2026-12-01T20:00:23+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://blisterreview.com/wp-content/uploads/2026/08/IMG_5309.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-12-02T14:57:39.170777+00:00",
+   "longform": false,
+   "topics": [
+    "cycling",
+    "gear"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
    "id": 412,
    "url": "https://www.youtube.com/watch?v=CfSfx6wRAo8",
    "title": "Skiing Andorra with Kai Jones, Thibault Magnin & Parkin Costain",
@@ -1957,28 +2207,28 @@
    "paywall": "none"
   },
   {
-   "id": 192,
-   "url": "https://snowbrains.com/what-do-ski-bums-eat",
-   "title": "Ketchup Soup, Pocket Bacon and Warm Beer: How Ski Bums Really Eat on the Mountain",
-   "blurb": "A look at the cheap, improvised meals that ski bums rely on while living in expensive mountain towns.",
+   "id": 45,
+   "url": "https://e360.yale.edu/features/lake-victoria-photo-essay",
+   "title": "Troubled Waters: Lake Victoria Faces an Ecological Reckoning",
+   "blurb": "Describes contamination, fishery declines, and shoreline loss at Lake Victoria and calls for renewed protection of the lake.",
    "summary": null,
-   "source_name": "SnowBrains",
-   "published_at": "2026-11-28T22:00:47+00:00",
+   "source_name": "Yale Environment 360",
+   "published_at": "2026-11-19T09:26:00+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://i0.wp.com/snowbrains.com/wp-content/uploads/2026/10/eating-on-chairlift.jpg?fit=1920%2C1350&ssl=1",
+   "thumbnail_url": "https://yale-threesixty.transforms.svdcdn.com/production/Lake-Victoria-33_Gattoni-HEADER.jpg?w=1200&q=60&auto=format&fit=max&dm=1794954919&s=e5e9dfcfbb56c9912452b585c6b738bf",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
    "curator_note": null,
    "tier": "river",
    "explore": false,
-   "created_at": "2026-11-29T15:32:25.617262+00:00",
+   "created_at": "2026-11-29T13:27:33.454619+00:00",
    "longform": true,
    "topics": [
-    "culture",
-    "mountain-towns"
+    "water",
+    "conservation"
    ],
-   "format": "essay",
+   "format": "news",
    "paywall": "none"
   },
   {
@@ -2206,6 +2456,31 @@
    "paywall": "none"
   },
   {
+   "id": 429,
+   "url": "https://www.skimag.com/gear/backcountry-ski-gear/best-avalanche-transceivers",
+   "title": "The 5 Best Avalanche Transceivers of 2027",
+   "blurb": "Ski magazine ranks five avalanche transceivers based on simulated rescue drills.",
+   "summary": null,
+   "source_name": "SKI",
+   "published_at": "2026-12-01T14:44:49+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://cdn.skimag.com/wp-content/uploads/2026/09/best-avalanche-beacons-featured_s.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-12-02T14:57:39.170777+00:00",
+   "longform": false,
+   "topics": [
+    "snow",
+    "gear"
+   ],
+   "format": "news",
+   "paywall": "metered"
+  },
+  {
    "id": 50,
    "url": "https://longreads.com/2026/11/19/maggie-shipstead-adventure",
    "title": "In the Wilds of the Yukon, a Novelist Faces Herself",
@@ -2281,15 +2556,15 @@
    "paywall": "metered"
   },
   {
-   "id": 184,
-   "url": "https://www.skimag.com/gear/ski-boot-reviews/ski-boots-that-fit-bootfitter-search",
-   "title": "The 7 Most Desperate Things I\u2019ve Done in My Search for Ski Boots That Fit",
-   "blurb": "A humorous first-person account of a skier's long, painful search for ski boots that actually fit.",
+   "id": 192,
+   "url": "https://snowbrains.com/what-do-ski-bums-eat",
+   "title": "Ketchup Soup, Pocket Bacon and Warm Beer: How Ski Bums Really Eat on the Mountain",
+   "blurb": "A look at the cheap, improvised meals that ski bums rely on while living in expensive mountain towns.",
    "summary": null,
-   "source_name": "SKI",
-   "published_at": "2026-11-25T13:00:02+00:00",
+   "source_name": "SnowBrains",
+   "published_at": "2026-11-28T22:00:47+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://cdn.skimag.com/wp-content/uploads/2026/11/Barronian-Bootfit-Essay_Barronian.jpg",
+   "thumbnail_url": "https://i0.wp.com/snowbrains.com/wp-content/uploads/2026/10/eating-on-chairlift.jpg?fit=1920%2C1350&ssl=1",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -2299,11 +2574,11 @@
    "created_at": "2026-11-29T15:32:25.617262+00:00",
    "longform": true,
    "topics": [
-    "snow",
-    "gear"
+    "culture",
+    "mountain-towns"
    ],
    "format": "essay",
-   "paywall": "metered"
+   "paywall": "none"
   },
   {
    "id": 333,
@@ -2379,6 +2654,31 @@
    "paywall": "none"
   },
   {
+   "id": 440,
+   "url": "https://blisterreview.com/podcasts/the-state-of-the-backcountry-w-griffin-post-anne-wangler-chris-rubens-todd-ligare-ep-433",
+   "title": "The State of the Backcountry w/ Griffin Post, Anne Wangler, Chris Rubens, & Todd Ligare (Ep.433)",
+   "blurb": "Backcountry athletes and a guide discuss guide dynamics and safety practices in a panel recorded at Blister Summit 2026.",
+   "summary": null,
+   "source_name": "Blister",
+   "published_at": "2026-11-30T13:27:09+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://blisterreview.com/wp-content/uploads/2026/11/Jonathan-in-the-CB-backcountrysized.png",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-12-02T14:57:39.170777+00:00",
+   "longform": false,
+   "topics": [
+    "snow",
+    "culture"
+   ],
+   "format": "audio",
+   "paywall": "none"
+  },
+  {
    "id": 274,
    "url": "https://www.onxmaps.com/hunt/blog/flooded-corn-field-duck-hunting",
    "title": "Flooded Corn | Field Duck Hunting | onX Hunt",
@@ -2402,31 +2702,6 @@
     "policy"
    ],
    "format": "essay",
-   "paywall": "none"
-  },
-  {
-   "id": 389,
-   "url": "https://thetrek.co/missing-hiker-found-upside-down-in-tree-while-under-the-influence-of-an-unknown-substance",
-   "title": "Missing Hiker Found Upside Down in Tree While \u201cUnder the Influence of an Unknown Substance\u201d",
-   "blurb": "Michigan conservation officers rescue a hiker found upside down in a tree in a state park, per a DNR report.",
-   "summary": null,
-   "source_name": "The Trek",
-   "published_at": "2026-12-01T22:19:56+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://photos.thetrek.co/wp-content/uploads/2026/12/01151543/3840px-Wilderness_State_Park_entrance_sign_Michigan-700x467.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-12-02T08:08:52.706925+00:00",
-   "longform": false,
-   "topics": [
-    "hiking",
-    "parks"
-   ],
-   "format": "news",
    "paywall": "none"
   },
   {
@@ -2455,6 +2730,31 @@
    "paywall": "metered"
   },
   {
+   "id": 389,
+   "url": "https://thetrek.co/missing-hiker-found-upside-down-in-tree-while-under-the-influence-of-an-unknown-substance",
+   "title": "Missing Hiker Found Upside Down in Tree While \u201cUnder the Influence of an Unknown Substance\u201d",
+   "blurb": "Michigan conservation officers rescue a hiker found upside down in a tree in a state park, per a DNR report.",
+   "summary": null,
+   "source_name": "The Trek",
+   "published_at": "2026-12-01T22:19:56+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://photos.thetrek.co/wp-content/uploads/2026/12/01151543/3840px-Wilderness_State_Park_entrance_sign_Michigan-700x467.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-12-02T08:08:52.706925+00:00",
+   "longform": false,
+   "topics": [
+    "hiking",
+    "parks"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
    "id": 358,
    "url": "https://www.powder.com/skiers/ski-movies-op-ed",
    "title": "Ski Movies Changed My Life. Can the Next Generation Say the Same?",
@@ -2477,81 +2777,6 @@
     "culture"
    ],
    "format": "essay",
-   "paywall": "none"
-  },
-  {
-   "id": 319,
-   "url": "https://blisterreview.com/gear-reviews/2026-2027-faction-prodigy-3",
-   "title": "2026-2027 Faction Prodigy 3",
-   "blurb": "Blister publishes measured specs, rocker profiles, and flex numbers for Faction's 2026-2027 Prodigy 3 ski.",
-   "summary": null,
-   "source_name": "Blister",
-   "published_at": "2026-11-26T14:48:22+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://blisterreview.com/wp-content/uploads/2026/05/featured-10.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T20:28:13.321628+00:00",
-   "longform": false,
-   "topics": [
-    "snow",
-    "gear"
-   ],
-   "format": "news",
-   "paywall": "none"
-  },
-  {
-   "id": 371,
-   "url": "https://snowbrains.com/here-be-lions-andrzej-bargiels-bold-plan-to-ski-the-roof-of-the-world",
-   "title": "\u201cHere Be Lions\u201d \u2014 Andrzej Bargiel\u2019s Bold Plan to Ski the Roof of the World",
-   "blurb": "A profile of Polish ski mountaineer Andrzej Bargiel, who turned back below Camp Three on Dhaulagiri and describes his plan for a ski descent.",
-   "summary": null,
-   "source_name": "SnowBrains",
-   "published_at": "2026-11-30T21:43:29+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/11/4dhaulagiri_fot.-bartlomiej-pawlikowski-1-1200x800.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-12-01T03:21:25.716456+00:00",
-   "longform": false,
-   "topics": [
-    "snow",
-    "culture"
-   ],
-   "format": "news",
-   "paywall": "none"
-  },
-  {
-   "id": 237,
-   "url": "https://www.youtube.com/shorts/1FLdD1-7iaY",
-   "title": "What I've Learned Running 12,000+ Miles From Russia to Portugal | #wiwl #podcast #shorts #rei #run",
-   "blurb": "A short clip where a runner describes her attempt to run from Vladivostok to Lisbon along the Silk Road.",
-   "summary": null,
-   "source_name": "REI (YouTube)",
-   "published_at": "2026-11-24T17:00:07+00:00",
-   "media_type": "film",
-   "thumbnail_url": "https://i2.ytimg.com/vi/1FLdD1-7iaY/hqdefault.jpg",
-   "embed_url": "https://www.youtube.com/embed/1FLdD1-7iaY",
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T15:32:25.617262+00:00",
-   "longform": false,
-   "topics": [
-    "running",
-    "culture"
-   ],
-   "format": "audio",
    "paywall": "none"
   },
   {
@@ -2729,6 +2954,31 @@
     "parks"
    ],
    "format": "photo",
+   "paywall": "metered"
+  },
+  {
+   "id": 431,
+   "url": "https://www.skimag.com/gear/best-family-ski-gear",
+   "title": "The 12 Pieces of Family Ski Gear That Actually Save Money and Sanity",
+   "blurb": "Ski magazine lists twelve family ski gear items aimed at reducing travel logistics and costs.",
+   "summary": null,
+   "source_name": "SKI",
+   "published_at": "2026-12-01T10:56:55+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://cdn.skimag.com/wp-content/uploads/2026/12/family-ski-gear.png",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-12-02T14:57:39.170777+00:00",
+   "longform": false,
+   "topics": [
+    "snow",
+    "gear"
+   ],
+   "format": "news",
    "paywall": "metered"
   },
   {
@@ -2958,15 +3208,15 @@
    "paywall": "metered"
   },
   {
-   "id": 373,
-   "url": "https://snowbrains.com/nahli-curtis-michigan-backcountry-snowboarder-counter-methods-evolution",
-   "title": "How 14-Year-Old Nahli Curtis Is Taking Her Michigan Backcountry Roots to Big-Mountain Lines",
-   "blurb": "A profile of Nahli Curtis, a 14-year-old from northern Michigan who wants to become a professional backcountry snowboarder.",
+   "id": 371,
+   "url": "https://snowbrains.com/here-be-lions-andrzej-bargiels-bold-plan-to-ski-the-roof-of-the-world",
+   "title": "\u201cHere Be Lions\u201d \u2014 Andrzej Bargiel\u2019s Bold Plan to Ski the Roof of the World",
+   "blurb": "A profile of Polish ski mountaineer Andrzej Bargiel, who turned back below Camp Three on Dhaulagiri and describes his plan for a ski descent.",
    "summary": null,
    "source_name": "SnowBrains",
-   "published_at": "2026-11-30T19:20:10+00:00",
+   "published_at": "2026-11-30T21:43:29+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/11/Thumbnail-3-EVOLUTION_edited.jpg",
+   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/11/4dhaulagiri_fot.-bartlomiej-pawlikowski-1-1200x800.jpg",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -2978,6 +3228,31 @@
    "topics": [
     "snow",
     "culture"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
+   "id": 438,
+   "url": "https://blisterreview.com/gear-reviews/2026-2027-moment-deathwish-96",
+   "title": "2026-2027 Moment Deathwish 96",
+   "blurb": "Blister reports measured specs, rocker profiles, and flex numbers for Moment's narrow Deathwish 96 ski.",
+   "summary": null,
+   "source_name": "Blister",
+   "published_at": "2026-12-01T11:44:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://blisterreview.com/wp-content/uploads/2026/11/featured.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-12-02T14:57:39.170777+00:00",
+   "longform": false,
+   "topics": [
+    "snow",
+    "gear"
    ],
    "format": "news",
    "paywall": "none"
@@ -3134,31 +3409,6 @@
    "paywall": "none"
   },
   {
-   "id": 320,
-   "url": "https://blisterreview.com/gear-reviews/running-reviews/running-shoes/blister-brand-guides-running-shoe-lineups/blister-brand-guide-salomon-running-shoes-fall-winter-2026",
-   "title": "Blister Brand Guide \u2014 Salomon Running Shoes (Fall/Winter 2026)",
-   "blurb": "Blister's brand guide surveys Salomon's running shoe lineup, from road supershoes to technical trail trainers.",
-   "summary": null,
-   "source_name": "Blister",
-   "published_at": "2026-11-25T12:07:00+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://i0.wp.com/blisterreview.com/wp-content/uploads/2026/11/2026-Salomon-Brand-Guide-Thumb-1.jpg?fit=1230%2C812&ssl=1",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T20:28:13.321628+00:00",
-   "longform": false,
-   "topics": [
-    "running",
-    "gear"
-   ],
-   "format": "news",
-   "paywall": "none"
-  },
-  {
    "id": 426,
    "url": "https://atmos.earth/climate-solutions/solar-powered-canoes-amazon",
    "title": "The World's First Solar River | Atmos",
@@ -3182,31 +3432,6 @@
     "climate"
    ],
    "format": "news",
-   "paywall": "none"
-  },
-  {
-   "id": 238,
-   "url": "https://www.youtube.com/watch?v=BNi-3OjdsKI",
-   "title": "Running 12,000+ Miles Across Asia and Europe with Ria Xi",
-   "blurb": "A full interview video about a runner's attempt to cover more than 12,000 miles from Russia to Portugal.",
-   "summary": null,
-   "source_name": "REI (YouTube)",
-   "published_at": "2026-11-24T11:17:44+00:00",
-   "media_type": "film",
-   "thumbnail_url": "https://i3.ytimg.com/vi/BNi-3OjdsKI/hqdefault.jpg",
-   "embed_url": "https://www.youtube.com/embed/BNi-3OjdsKI",
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T15:32:25.617262+00:00",
-   "longform": false,
-   "topics": [
-    "running",
-    "culture"
-   ],
-   "format": "film",
    "paywall": "none"
   },
   {
@@ -3335,30 +3560,6 @@
    "paywall": "none"
   },
   {
-   "id": 180,
-   "url": "https://www.skimag.com/performance/competitions-and-events/racing/stifel-copper-cup-who-to-watch-2026",
-   "title": "World Cup Ski Racing Is Back in Colorado. Here\u2019s Who\u2014and How\u2014to Watch.",
-   "blurb": "Preview of World Cup ski racing returning to Colorado, with the American men's racers to watch and viewing details.",
-   "summary": null,
-   "source_name": "SKI",
-   "published_at": "2026-11-26T14:00:18+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://cdn.skimag.com/wp-content/uploads/2026/11/Copper-Media-Days-RCS-scaled.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T15:32:25.617262+00:00",
-   "longform": false,
-   "topics": [
-    "snow"
-   ],
-   "format": "news",
-   "paywall": "metered"
-  },
-  {
    "id": 243,
    "url": "https://www.youtube.com/watch?v=qkmnlVVm6y8",
    "title": "Day in the Life of Benja | Patagonia Kids",
@@ -3434,6 +3635,81 @@
    "paywall": "none"
   },
   {
+   "id": 433,
+   "url": "https://www.skimag.com/gear/ski-reviews/best-ski-brands-test-scores",
+   "title": "The Best Ski Brands of 2027, Scored by Test Results",
+   "blurb": "Ski magazine ranks ski brands by test results and matches each brand to skier types.",
+   "summary": null,
+   "source_name": "SKI",
+   "published_at": "2026-11-30T13:00:03+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://cdn.skimag.com/wp-content/uploads/2025/04/2025-Ski-Test_All-Mountain-Skis_Stiffler.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-12-02T14:57:39.170777+00:00",
+   "longform": false,
+   "topics": [
+    "snow",
+    "gear"
+   ],
+   "format": "news",
+   "paywall": "metered"
+  },
+  {
+   "id": 373,
+   "url": "https://snowbrains.com/nahli-curtis-michigan-backcountry-snowboarder-counter-methods-evolution",
+   "title": "How 14-Year-Old Nahli Curtis Is Taking Her Michigan Backcountry Roots to Big-Mountain Lines",
+   "blurb": "A profile of Nahli Curtis, a 14-year-old from northern Michigan who wants to become a professional backcountry snowboarder.",
+   "summary": null,
+   "source_name": "SnowBrains",
+   "published_at": "2026-11-30T19:20:10+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/11/Thumbnail-3-EVOLUTION_edited.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-12-01T03:21:25.716456+00:00",
+   "longform": false,
+   "topics": [
+    "snow",
+    "culture"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
+   "id": 237,
+   "url": "https://www.youtube.com/shorts/1FLdD1-7iaY",
+   "title": "What I've Learned Running 12,000+ Miles From Russia to Portugal | #wiwl #podcast #shorts #rei #run",
+   "blurb": "A short clip where a runner describes her attempt to run from Vladivostok to Lisbon along the Silk Road.",
+   "summary": null,
+   "source_name": "REI (YouTube)",
+   "published_at": "2026-11-24T17:00:07+00:00",
+   "media_type": "film",
+   "thumbnail_url": "https://i2.ytimg.com/vi/1FLdD1-7iaY/hqdefault.jpg",
+   "embed_url": "https://www.youtube.com/embed/1FLdD1-7iaY",
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T15:32:25.617262+00:00",
+   "longform": false,
+   "topics": [
+    "running",
+    "culture"
+   ],
+   "format": "audio",
+   "paywall": "none"
+  },
+  {
    "id": 392,
    "url": "https://thetrek.co/appalachian-trail/injured-hiker-rescued-from-appalachian-trail-in-connecticut",
    "title": "Injured Hiker Rescued From Appalachian Trail in Connecticut",
@@ -3481,56 +3757,6 @@
     "public-lands"
    ],
    "format": "essay",
-   "paywall": "none"
-  },
-  {
-   "id": 374,
-   "url": "https://snowbrains.com/paraglider-hits-chairlift-chamonix-brevent",
-   "title": "Paraglider Hits a Chairlift Near Chamonix, France, and Is Left Hanging From Its Cables",
-   "blurb": "A paraglider struck a chairlift at the Br\u00e9vent ski area near Chamonix and hung beneath the cables until rescuers reached him.",
-   "summary": null,
-   "source_name": "SnowBrains",
-   "published_at": "2026-11-30T12:28:22+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2024/01/IMG_1397-e1705612199575.jpeg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-12-01T03:21:25.716456+00:00",
-   "longform": false,
-   "topics": [
-    "snow",
-    "mountain-towns"
-   ],
-   "format": "news",
-   "paywall": "none"
-  },
-  {
-   "id": 304,
-   "url": "https://blisterreview.com/podcasts/how-america-is-really-doing-a-unique-perspective-after-seeing-it-all-by-bike-ep-355",
-   "title": "How America is Really Doing | A Unique Perspective After Seeing It All By Bike (Ep.355)",
-   "blurb": "Jack Thompson describes riding the lower 48 states by bike in 60 days and what he observed about the country.",
-   "summary": null,
-   "source_name": "Blister",
-   "published_at": "2026-11-24T14:19:25+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://blisterreview.com/wp-content/uploads/2026/11/DSC_8664-zoom-640x422.png",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T16:12:52.798664+00:00",
-   "longform": false,
-   "topics": [
-    "cycling",
-    "culture"
-   ],
-   "format": "audio",
    "paywall": "none"
   },
   {
@@ -3629,6 +3855,31 @@
    "topics": [
     "public-lands",
     "policy"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
+   "id": 439,
+   "url": "https://blisterreview.com/gear-reviews/2026-2027-icelantic-tempest-100",
+   "title": "2026-2027 Icelantic Tempest 100",
+   "blurb": "Blister reports measured specs, rocker profiles, and flex numbers for Icelantic's widest women's all-mountain ski, the Tempest 100.",
+   "summary": null,
+   "source_name": "Blister",
+   "published_at": "2026-11-30T16:20:40+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://i0.wp.com/blisterreview.com/wp-content/uploads/2026/09/featured-4.jpg?fit=1549%2C1024&ssl=1",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-12-02T14:57:39.170777+00:00",
+   "longform": false,
+   "topics": [
+    "snow",
+    "gear"
    ],
    "format": "news",
    "paywall": "none"
@@ -3733,31 +3984,6 @@
    "paywall": "metered"
   },
   {
-   "id": 179,
-   "url": "https://www.skimag.com/performance/competitions-and-events/racing/killington-world-cup-who-to-watch",
-   "title": "The Killington World Cup Is Back. Here\u2019s Why This Weekend Matters for the U.S. Women.",
-   "blurb": "Preview of the returning Killington World Cup, covering the U.S. women's team and how to watch the races.",
-   "summary": null,
-   "source_name": "SKI",
-   "published_at": "2026-11-26T14:00:31+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://cdn.skimag.com/wp-content/uploads/2026/11/Copper-Media-Days-Mikaela-Shiffrin-scaled.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T15:32:25.617262+00:00",
-   "longform": false,
-   "topics": [
-    "snow",
-    "climbing"
-   ],
-   "format": "news",
-   "paywall": "metered"
-  },
-  {
    "id": 102,
    "url": "https://www.climbing.com/skills/intrusive-thoughts",
    "title": "What Climbers Should Know About Intrusive Thoughts",
@@ -3804,6 +4030,31 @@
     "hiking"
    ],
    "format": "research",
+   "paywall": "none"
+  },
+  {
+   "id": 374,
+   "url": "https://snowbrains.com/paraglider-hits-chairlift-chamonix-brevent",
+   "title": "Paraglider Hits a Chairlift Near Chamonix, France, and Is Left Hanging From Its Cables",
+   "blurb": "A paraglider struck a chairlift at the Br\u00e9vent ski area near Chamonix and hung beneath the cables until rescuers reached him.",
+   "summary": null,
+   "source_name": "SnowBrains",
+   "published_at": "2026-11-30T12:28:22+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2024/01/IMG_1397-e1705612199575.jpeg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-12-01T03:21:25.716456+00:00",
+   "longform": false,
+   "topics": [
+    "snow",
+    "mountain-towns"
+   ],
+   "format": "news",
    "paywall": "none"
   },
   {
@@ -3884,29 +4135,28 @@
    "paywall": "none"
   },
   {
-   "id": 340,
-   "url": "https://snowbrains.com/swiss-farmer-chases-mountain-biker-livestock-trailer",
-   "title": "Shotgun Threats and a Tractor Chase: MTB Trail Dispute Escalates in Swiss Alps",
-   "blurb": "Describes a reported confrontation between a farmer and a mountain biker over road access above Les Paccots, Switzerland.",
+   "id": 238,
+   "url": "https://www.youtube.com/watch?v=BNi-3OjdsKI",
+   "title": "Running 12,000+ Miles Across Asia and Europe with Ria Xi",
+   "blurb": "A full interview video about a runner's attempt to cover more than 12,000 miles from Russia to Portugal.",
    "summary": null,
-   "source_name": "SnowBrains",
-   "published_at": "2026-11-29T21:14:20+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/11/IMG_5244-e1795986613865.jpeg",
-   "embed_url": null,
+   "source_name": "REI (YouTube)",
+   "published_at": "2026-11-24T11:17:44+00:00",
+   "media_type": "film",
+   "thumbnail_url": "https://i3.ytimg.com/vi/BNi-3OjdsKI/hqdefault.jpg",
+   "embed_url": "https://www.youtube.com/embed/BNi-3OjdsKI",
    "duration_min": null,
    "hand_picked": false,
    "curator_note": null,
    "tier": "river",
    "explore": false,
-   "created_at": "2026-11-29T21:18:12.481656+00:00",
+   "created_at": "2026-11-29T15:32:25.617262+00:00",
    "longform": false,
    "topics": [
-    "cycling",
-    "public-lands",
-    "mountain-towns"
+    "running",
+    "culture"
    ],
-   "format": "news",
+   "format": "film",
    "paywall": "none"
   },
   {
@@ -4034,31 +4284,6 @@
    "paywall": "none"
   },
   {
-   "id": 182,
-   "url": "https://www.skimag.com/ski-resort-life/resort-guide-2027/top-10-family-friendly-west",
-   "title": "The Top 10 Most Family-Friendly Resorts in the West (2027)",
-   "blurb": "Reader-ranked list of western ski resorts judged on terrain range, ski school quality, and family amenities.",
-   "summary": null,
-   "source_name": "SKI",
-   "published_at": "2026-11-25T14:00:58+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://cdn.skimag.com/wp-content/uploads/2026/11/2025-03-15_DV_RW_Family-Skiing_00003-scaled.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T15:32:25.617262+00:00",
-   "longform": false,
-   "topics": [
-    "snow",
-    "mountain-towns"
-   ],
-   "format": "news",
-   "paywall": "metered"
-  },
-  {
    "id": 418,
    "url": "https://www.outsideonline.com/outdoor-gear/water-sports-gear/fly-fishing-kit-gifts",
    "title": "Everything a Wannabe Fly Fisherman Needs for Christmas",
@@ -4082,30 +4307,6 @@
    ],
    "format": "news",
    "paywall": "metered"
-  },
-  {
-   "id": 303,
-   "url": "https://blisterreview.com/gear-reviews/gift-guides/blister-holiday-gift-guide-2026-under-the-tree",
-   "title": "Blister Holiday Gift Guide 2026 | Under the Tree",
-   "blurb": "Blister reviewers suggest larger holiday gifts for outdoor enthusiasts in 2026.",
-   "summary": null,
-   "source_name": "Blister",
-   "published_at": "2026-11-24T23:38:04+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://blisterreview.com/wp-content/uploads/2026/11/TNF_OverlayHoody-thumb.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T16:12:52.798664+00:00",
-   "longform": false,
-   "topics": [
-    "gear"
-   ],
-   "format": "news",
-   "paywall": "none"
   },
   {
    "id": 19,
@@ -4208,6 +4409,32 @@
    "paywall": "none"
   },
   {
+   "id": 340,
+   "url": "https://snowbrains.com/swiss-farmer-chases-mountain-biker-livestock-trailer",
+   "title": "Shotgun Threats and a Tractor Chase: MTB Trail Dispute Escalates in Swiss Alps",
+   "blurb": "Describes a reported confrontation between a farmer and a mountain biker over road access above Les Paccots, Switzerland.",
+   "summary": null,
+   "source_name": "SnowBrains",
+   "published_at": "2026-11-29T21:14:20+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/11/IMG_5244-e1795986613865.jpeg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T21:18:12.481656+00:00",
+   "longform": false,
+   "topics": [
+    "cycling",
+    "public-lands",
+    "mountain-towns"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
    "id": 201,
    "url": "https://slushthemagazine.com/blogs/features/freddy-perrys-cockroach",
    "title": "Freddy Perry's \"COCKROACH\"",
@@ -4256,6 +4483,31 @@
    ],
    "format": "film",
    "paywall": "none"
+  },
+  {
+   "id": 184,
+   "url": "https://www.skimag.com/gear/ski-boot-reviews/ski-boots-that-fit-bootfitter-search",
+   "title": "The 7 Most Desperate Things I\u2019ve Done in My Search for Ski Boots That Fit",
+   "blurb": "A humorous first-person account of a skier's long, painful search for ski boots that actually fit.",
+   "summary": null,
+   "source_name": "SKI",
+   "published_at": "2026-11-25T13:00:02+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://cdn.skimag.com/wp-content/uploads/2026/11/Barronian-Bootfit-Essay_Barronian.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T15:32:25.617262+00:00",
+   "longform": true,
+   "topics": [
+    "snow",
+    "gear"
+   ],
+   "format": "essay",
+   "paywall": "metered"
   },
   {
    "id": 246,
@@ -4352,55 +4604,6 @@
    "topics": [
     "cycling",
     "gear"
-   ],
-   "format": "news",
-   "paywall": "none"
-  },
-  {
-   "id": 183,
-   "url": "https://www.skimag.com/ski-resort-life/resort-guide-2027/top-10-family-friendly",
-   "title": "The 10 Most Family-Friendly Ski Resorts in the East (2027)",
-   "blurb": "A ranked list of East Coast ski resorts that suit families, based on reader input and resort features.",
-   "summary": null,
-   "source_name": "SKI",
-   "published_at": "2026-11-25T14:00:11+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://cdn.skimag.com/wp-content/uploads/2026/11/brucethemoose-40-scaled.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T15:32:25.617262+00:00",
-   "longform": false,
-   "topics": [
-    "snow",
-    "mountain-towns"
-   ],
-   "format": "news",
-   "paywall": "metered"
-  },
-  {
-   "id": 342,
-   "url": "https://snowbrains.com/lucas-braathen-wins-giant-slalom-at-copper-mountain-co",
-   "title": "Lucas Braathen Wins Giant Slalom at Copper Mountain, CO",
-   "blurb": "Lucas Braathen wins the giant slalom at Copper Mountain, Colorado, after overnight crews slipped snow off the course.",
-   "summary": null,
-   "source_name": "SnowBrains",
-   "published_at": "2026-11-30T01:16:02+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/11/IMG_5252-e1796001122729.jpeg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-30T03:05:51.901741+00:00",
-   "longform": false,
-   "topics": [
-    "snow"
    ],
    "format": "news",
    "paywall": "none"
@@ -4707,28 +4910,27 @@
    "paywall": "none"
   },
   {
-   "id": 239,
-   "url": "https://www.youtube.com/shorts/-wNNPWplg70",
-   "title": "The Wildest Things I Saw at Sea | #wiwl #podcast #shorts #rei #sailing #watersports #ocean",
-   "blurb": "A short clip where a sailor recounts her ocean voyages, including a trip that raised awareness of ocean pollution.",
+   "id": 342,
+   "url": "https://snowbrains.com/lucas-braathen-wins-giant-slalom-at-copper-mountain-co",
+   "title": "Lucas Braathen Wins Giant Slalom at Copper Mountain, CO",
+   "blurb": "Lucas Braathen wins the giant slalom at Copper Mountain, Colorado, after overnight crews slipped snow off the course.",
    "summary": null,
-   "source_name": "REI (YouTube)",
-   "published_at": "2026-11-19T17:00:30+00:00",
-   "media_type": "film",
-   "thumbnail_url": "https://i2.ytimg.com/vi/-wNNPWplg70/hqdefault.jpg",
-   "embed_url": "https://www.youtube.com/embed/-wNNPWplg70",
+   "source_name": "SnowBrains",
+   "published_at": "2026-11-30T01:16:02+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/11/IMG_5252-e1796001122729.jpeg",
+   "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
    "curator_note": null,
    "tier": "river",
    "explore": false,
-   "created_at": "2026-11-29T15:32:25.617262+00:00",
+   "created_at": "2026-11-30T03:05:51.901741+00:00",
    "longform": false,
    "topics": [
-    "water",
-    "conservation"
+    "snow"
    ],
-   "format": "audio",
+   "format": "news",
    "paywall": "none"
   },
   {
@@ -4805,55 +5007,6 @@
    "paywall": "metered"
   },
   {
-   "id": 305,
-   "url": "https://blisterreview.com/gear-reviews/2026-2027-k2-mindbender-101-w",
-   "title": "2026-2027 K2 Mindbender 101 W",
-   "blurb": "Blister reports measured specs, rocker profiles, and flex numbers for K2's 2026-2027 Mindbender 101 W ski.",
-   "summary": null,
-   "source_name": "Blister",
-   "published_at": "2026-11-23T16:44:08+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://blisterreview.com/wp-content/uploads/2026/04/featured-10.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T16:12:52.798664+00:00",
-   "longform": false,
-   "topics": [
-    "snow",
-    "gear"
-   ],
-   "format": "news",
-   "paywall": "none"
-  },
-  {
-   "id": 181,
-   "url": "https://www.skimag.com/ski-resort-life/challenging-ski-run-entrances-north-america",
-   "title": "10 Ski Run Drop-Ins That Require Serious Nerve",
-   "blurb": "A list of ten steep, challenging ski runs with demanding entrances, including mandatory air and blind drop-ins.",
-   "summary": null,
-   "source_name": "SKI",
-   "published_at": "2026-11-25T18:56:10+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://cdn.skimag.com/wp-content/uploads/2026/11/LGR58814-scaled.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T15:32:25.617262+00:00",
-   "longform": false,
-   "topics": [
-    "snow"
-   ],
-   "format": "news",
-   "paywall": "metered"
-  },
-  {
    "id": 202,
    "url": "https://slushthemagazine.com/blogs/features/how-soon-is-the-future-ride-snowboards",
    "title": "HOW SOON IS THE FUTURE\u2014RIDE SNOWBOARDS",
@@ -4901,30 +5054,6 @@
     "conservation"
    ],
    "format": "audio",
-   "paywall": "none"
-  },
-  {
-   "id": 198,
-   "url": "https://snowbrains.com/alta-opening-day-report-2026",
-   "title": "Alta, UT, Opening Day Report: 4 Fav Runs of the Day = Colliwood, High Rustler, Mambo to Nina\u2019s, Devil\u2019s Elbow",
-   "blurb": "A first-person opening-day report from Alta, Utah, covering crowds, powder, and the author's favorite runs.",
-   "summary": null,
-   "source_name": "SnowBrains",
-   "published_at": "2026-11-27T17:52:23+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/11/PXL_20261125_192846901.RAW-01-1.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T15:32:25.617262+00:00",
-   "longform": true,
-   "topics": [
-    "snow"
-   ],
-   "format": "essay",
    "paywall": "none"
   },
   {
@@ -4978,6 +5107,30 @@
    "paywall": "none"
   },
   {
+   "id": 180,
+   "url": "https://www.skimag.com/performance/competitions-and-events/racing/stifel-copper-cup-who-to-watch-2026",
+   "title": "World Cup Ski Racing Is Back in Colorado. Here\u2019s Who\u2014and How\u2014to Watch.",
+   "blurb": "Preview of World Cup ski racing returning to Colorado, with the American men's racers to watch and viewing details.",
+   "summary": null,
+   "source_name": "SKI",
+   "published_at": "2026-11-26T14:00:18+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://cdn.skimag.com/wp-content/uploads/2026/11/Copper-Media-Days-RCS-scaled.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T15:32:25.617262+00:00",
+   "longform": false,
+   "topics": [
+    "snow"
+   ],
+   "format": "news",
+   "paywall": "metered"
+  },
+  {
    "id": 248,
    "url": "https://www.youtube.com/shorts/2FpiqIO6zro",
    "title": "Nick McNutt's Whistler Home Turf",
@@ -5000,6 +5153,31 @@
     "mountain-towns"
    ],
    "format": "film",
+   "paywall": "none"
+  },
+  {
+   "id": 319,
+   "url": "https://blisterreview.com/gear-reviews/2026-2027-faction-prodigy-3",
+   "title": "2026-2027 Faction Prodigy 3",
+   "blurb": "Blister publishes measured specs, rocker profiles, and flex numbers for Faction's 2026-2027 Prodigy 3 ski.",
+   "summary": null,
+   "source_name": "Blister",
+   "published_at": "2026-11-26T14:48:22+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://blisterreview.com/wp-content/uploads/2026/05/featured-10.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T20:28:13.321628+00:00",
+   "longform": false,
+   "topics": [
+    "snow",
+    "gear"
+   ],
+   "format": "news",
    "paywall": "none"
   },
   {
@@ -5126,27 +5304,27 @@
    "paywall": "none"
   },
   {
-   "id": 306,
-   "url": "https://snowbrains.com/snowbrains-forecast-the-week-ahead-in-western-north-america-brings-early-snow-to-the-sierra-and-cascades",
-   "title": "SnowBrains Forecast: The Week Ahead in Western North America Brings Early Snow to the Sierra and Cascades",
-   "blurb": "SnowBrains forecasts early-week snow for the Sierra, Oregon Cascades, southern British Columbia, and Idaho.",
+   "id": 198,
+   "url": "https://snowbrains.com/alta-opening-day-report-2026",
+   "title": "Alta, UT, Opening Day Report: 4 Fav Runs of the Day = Colliwood, High Rustler, Mambo to Nina\u2019s, Devil\u2019s Elbow",
+   "blurb": "A first-person opening-day report from Alta, Utah, covering crowds, powder, and the author's favorite runs.",
    "summary": null,
    "source_name": "SnowBrains",
-   "published_at": "2026-11-29T16:04:48+00:00",
+   "published_at": "2026-11-27T17:52:23+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/11/forecast-81.png",
+   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/11/PXL_20261125_192846901.RAW-01-1.jpg",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
    "curator_note": null,
    "tier": "river",
    "explore": false,
-   "created_at": "2026-11-29T16:12:52.798664+00:00",
-   "longform": false,
+   "created_at": "2026-11-29T15:32:25.617262+00:00",
+   "longform": true,
    "topics": [
     "snow"
    ],
-   "format": "news",
+   "format": "essay",
    "paywall": "none"
   },
   {
@@ -5276,31 +5454,6 @@
    "paywall": "none"
   },
   {
-   "id": 185,
-   "url": "https://www.skimag.com/ski-resort-life/resort-guide-2027/10-best-parking-west",
-   "title": "10 Best Resorts in the West for Parking (2027)",
-   "blurb": "A reader-voted ranking of Western ski resorts with the easiest parking.",
-   "summary": null,
-   "source_name": "SKI",
-   "published_at": "2026-11-24T14:00:38+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://cdn.skimag.com/wp-content/uploads/2026/11/DJI_0807-scaled.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T15:32:25.617262+00:00",
-   "longform": false,
-   "topics": [
-    "snow",
-    "mountain-towns"
-   ],
-   "format": "news",
-   "paywall": "metered"
-  },
-  {
    "id": 321,
    "url": "https://backpackerradio.libsyn.com/skurkas-2027-gear-list-popular-trails-we-dont-want-to-hike-and-the-triple-crown-of-the-worst-birds",
    "title": "[Segments #383] Skurka's 2027 Gear List, Popular Trails We Don't Want to Hike, and The Triple Crown of the Worst Birds",
@@ -5324,6 +5477,31 @@
    ],
    "format": "audio",
    "paywall": "none"
+  },
+  {
+   "id": 179,
+   "url": "https://www.skimag.com/performance/competitions-and-events/racing/killington-world-cup-who-to-watch",
+   "title": "The Killington World Cup Is Back. Here\u2019s Why This Weekend Matters for the U.S. Women.",
+   "blurb": "Preview of the returning Killington World Cup, covering the U.S. women's team and how to watch the races.",
+   "summary": null,
+   "source_name": "SKI",
+   "published_at": "2026-11-26T14:00:31+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://cdn.skimag.com/wp-content/uploads/2026/11/Copper-Media-Days-Mikaela-Shiffrin-scaled.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T15:32:25.617262+00:00",
+   "longform": false,
+   "topics": [
+    "snow",
+    "climbing"
+   ],
+   "format": "news",
+   "paywall": "metered"
   },
   {
    "id": 12,
@@ -5400,6 +5578,56 @@
    "paywall": "none"
   },
   {
+   "id": 239,
+   "url": "https://www.youtube.com/shorts/-wNNPWplg70",
+   "title": "The Wildest Things I Saw at Sea | #wiwl #podcast #shorts #rei #sailing #watersports #ocean",
+   "blurb": "A short clip where a sailor recounts her ocean voyages, including a trip that raised awareness of ocean pollution.",
+   "summary": null,
+   "source_name": "REI (YouTube)",
+   "published_at": "2026-11-19T17:00:30+00:00",
+   "media_type": "film",
+   "thumbnail_url": "https://i2.ytimg.com/vi/-wNNPWplg70/hqdefault.jpg",
+   "embed_url": "https://www.youtube.com/embed/-wNNPWplg70",
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T15:32:25.617262+00:00",
+   "longform": false,
+   "topics": [
+    "water",
+    "conservation"
+   ],
+   "format": "audio",
+   "paywall": "none"
+  },
+  {
+   "id": 320,
+   "url": "https://blisterreview.com/gear-reviews/running-reviews/running-shoes/blister-brand-guides-running-shoe-lineups/blister-brand-guide-salomon-running-shoes-fall-winter-2026",
+   "title": "Blister Brand Guide \u2014 Salomon Running Shoes (Fall/Winter 2026)",
+   "blurb": "Blister's brand guide surveys Salomon's running shoe lineup, from road supershoes to technical trail trainers.",
+   "summary": null,
+   "source_name": "Blister",
+   "published_at": "2026-11-25T12:07:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://i0.wp.com/blisterreview.com/wp-content/uploads/2026/11/2026-Salomon-Brand-Guide-Thumb-1.jpg?fit=1230%2C812&ssl=1",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T20:28:13.321628+00:00",
+   "longform": false,
+   "topics": [
+    "running",
+    "gear"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
    "id": 82,
    "url": "https://bikepacking.com/news/forces-of-nature-taurus-mountain-race-video",
    "title": "FORCES of NATURE: The Inaugural Taurus Mountain Race (Video)",
@@ -5425,22 +5653,22 @@
    "paywall": "none"
   },
   {
-   "id": 188,
-   "url": "https://snowbrains.com/wheres-the-snow-north-americas-7-day-powder-finder-forecast-nov-29-26",
-   "title": "Where\u2019s the Snow? North America\u2019s 7-Day Powder Finder Forecast",
-   "blurb": "A seven-day snowfall forecast for North American ski areas, showing where fresh powder is likely.",
+   "id": 306,
+   "url": "https://snowbrains.com/snowbrains-forecast-the-week-ahead-in-western-north-america-brings-early-snow-to-the-sierra-and-cascades",
+   "title": "SnowBrains Forecast: The Week Ahead in Western North America Brings Early Snow to the Sierra and Cascades",
+   "blurb": "SnowBrains forecasts early-week snow for the Sierra, Oregon Cascades, southern British Columbia, and Idaho.",
    "summary": null,
    "source_name": "SnowBrains",
-   "published_at": "2026-11-29T13:41:19+00:00",
+   "published_at": "2026-11-29T16:04:48+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/02/kirkwood-powder-sun.jpg",
+   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/11/forecast-81.png",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
    "curator_note": null,
    "tier": "river",
    "explore": false,
-   "created_at": "2026-11-29T15:32:25.617262+00:00",
+   "created_at": "2026-11-29T16:12:52.798664+00:00",
    "longform": false,
    "topics": [
     "snow"
@@ -5472,31 +5700,6 @@
    ],
    "format": "audio",
    "paywall": "none"
-  },
-  {
-   "id": 186,
-   "url": "https://www.skimag.com/ski-resort-life/resort-guide-2027/top-10-parking-east",
-   "title": "Top 10 Resorts in the East for Parking (2027)",
-   "blurb": "A reader-voted ranking of East Coast ski resorts with the easiest parking.",
-   "summary": null,
-   "source_name": "SKI",
-   "published_at": "2026-11-24T14:00:14+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://cdn.skimag.com/wp-content/uploads/2026/10/Magic-Mountain-Ski-Area_feature.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T15:32:25.617262+00:00",
-   "longform": false,
-   "topics": [
-    "snow",
-    "mountain-towns"
-   ],
-   "format": "news",
-   "paywall": "metered"
   },
   {
    "id": 39,
@@ -5574,6 +5777,31 @@
    "paywall": "none"
   },
   {
+   "id": 182,
+   "url": "https://www.skimag.com/ski-resort-life/resort-guide-2027/top-10-family-friendly-west",
+   "title": "The Top 10 Most Family-Friendly Resorts in the West (2027)",
+   "blurb": "Reader-ranked list of western ski resorts judged on terrain range, ski school quality, and family amenities.",
+   "summary": null,
+   "source_name": "SKI",
+   "published_at": "2026-11-25T14:00:58+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://cdn.skimag.com/wp-content/uploads/2026/11/2025-03-15_DV_RW_Family-Skiing_00003-scaled.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T15:32:25.617262+00:00",
+   "longform": false,
+   "topics": [
+    "snow",
+    "mountain-towns"
+   ],
+   "format": "news",
+   "paywall": "metered"
+  },
+  {
    "id": 52,
    "url": "https://www.outsideonline.com/adventure-travel/destinations/norway-northern-lights-trains",
    "title": "The Real Northern Lights Train in Norway Is Better Than the Fake AI-Generated One",
@@ -5644,6 +5872,55 @@
    "topics": [
     "snow",
     "mountain-towns"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
+   "id": 304,
+   "url": "https://blisterreview.com/podcasts/how-america-is-really-doing-a-unique-perspective-after-seeing-it-all-by-bike-ep-355",
+   "title": "How America is Really Doing | A Unique Perspective After Seeing It All By Bike (Ep.355)",
+   "blurb": "Jack Thompson describes riding the lower 48 states by bike in 60 days and what he observed about the country.",
+   "summary": null,
+   "source_name": "Blister",
+   "published_at": "2026-11-24T14:19:25+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://blisterreview.com/wp-content/uploads/2026/11/DSC_8664-zoom-640x422.png",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T16:12:52.798664+00:00",
+   "longform": false,
+   "topics": [
+    "cycling",
+    "culture"
+   ],
+   "format": "audio",
+   "paywall": "none"
+  },
+  {
+   "id": 188,
+   "url": "https://snowbrains.com/wheres-the-snow-north-americas-7-day-powder-finder-forecast-nov-29-26",
+   "title": "Where\u2019s the Snow? North America\u2019s 7-Day Powder Finder Forecast",
+   "blurb": "A seven-day snowfall forecast for North American ski areas, showing where fresh powder is likely.",
+   "summary": null,
+   "source_name": "SnowBrains",
+   "published_at": "2026-11-29T13:41:19+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/02/kirkwood-powder-sun.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T15:32:25.617262+00:00",
+   "longform": false,
+   "topics": [
+    "snow"
    ],
    "format": "news",
    "paywall": "none"
@@ -5723,30 +6000,6 @@
    "paywall": "none"
   },
   {
-   "id": 190,
-   "url": "https://snowbrains.com/shiffrin-moltzan-killington-world-cup-giant-slalom-podium-alice-robinson",
-   "title": "Shiffrin and Moltzan Put Team USA on the Killington GS Podium Behind New Zealand\u2019s Alice Robinson",
-   "blurb": "Race report from a World Cup giant slalom at Killington, with results and muddy base conditions noted.",
-   "summary": null,
-   "source_name": "SnowBrains",
-   "published_at": "2026-11-29T07:15:16+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/11/Stifel-World-Cup-Killington-Vermont-2026-e1795917138382.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T15:32:25.617262+00:00",
-   "longform": false,
-   "topics": [
-    "snow"
-   ],
-   "format": "news",
-   "paywall": "none"
-  },
-  {
    "id": 249,
    "url": "https://www.youtube.com/shorts/zbfK8rd7qVk",
    "title": "Skier Eats the Roller!",
@@ -5769,6 +6022,31 @@
    ],
    "format": "film",
    "paywall": "none"
+  },
+  {
+   "id": 183,
+   "url": "https://www.skimag.com/ski-resort-life/resort-guide-2027/top-10-family-friendly",
+   "title": "The 10 Most Family-Friendly Ski Resorts in the East (2027)",
+   "blurb": "A ranked list of East Coast ski resorts that suit families, based on reader input and resort features.",
+   "summary": null,
+   "source_name": "SKI",
+   "published_at": "2026-11-25T14:00:11+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://cdn.skimag.com/wp-content/uploads/2026/11/brucethemoose-40-scaled.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T15:32:25.617262+00:00",
+   "longform": false,
+   "topics": [
+    "snow",
+    "mountain-towns"
+   ],
+   "format": "news",
+   "paywall": "metered"
   },
   {
    "id": 94,
@@ -5893,15 +6171,15 @@
    "paywall": "none"
   },
   {
-   "id": 194,
-   "url": "https://snowbrains.com/mt-ashland-or-fully-funds-chairlift-replacement-construction-to-start-in-2027",
-   "title": "Mt. Ashland, OR, Fully Funds Chairlift Replacement; Construction to Start in 2027",
-   "blurb": "Mt. Ashland in Oregon has fully funded a chairlift replacement through community donations, with construction set for 2027.",
+   "id": 190,
+   "url": "https://snowbrains.com/shiffrin-moltzan-killington-world-cup-giant-slalom-podium-alice-robinson",
+   "title": "Shiffrin and Moltzan Put Team USA on the Killington GS Podium Behind New Zealand\u2019s Alice Robinson",
+   "blurb": "Race report from a World Cup giant slalom at Killington, with results and muddy base conditions noted.",
    "summary": null,
    "source_name": "SnowBrains",
-   "published_at": "2026-11-28T12:00:52+00:00",
+   "published_at": "2026-11-29T07:15:16+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://i0.wp.com/snowbrains.com/wp-content/uploads/2026/11/ashland-e1795629090204.png?fit=1100%2C676&ssl=1",
+   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/11/Stifel-World-Cup-Killington-Vermont-2026-e1795917138382.jpg",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -5911,8 +6189,7 @@
    "created_at": "2026-11-29T15:32:25.617262+00:00",
    "longform": false,
    "topics": [
-    "snow",
-    "mountain-towns"
+    "snow"
    ],
    "format": "news",
    "paywall": "none"
@@ -5938,6 +6215,30 @@
    "topics": [
     "gear",
     "mountain-towns"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
+   "id": 303,
+   "url": "https://blisterreview.com/gear-reviews/gift-guides/blister-holiday-gift-guide-2026-under-the-tree",
+   "title": "Blister Holiday Gift Guide 2026 | Under the Tree",
+   "blurb": "Blister reviewers suggest larger holiday gifts for outdoor enthusiasts in 2026.",
+   "summary": null,
+   "source_name": "Blister",
+   "published_at": "2026-11-24T23:38:04+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://blisterreview.com/wp-content/uploads/2026/11/TNF_OverlayHoody-thumb.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T16:12:52.798664+00:00",
+   "longform": false,
+   "topics": [
+    "gear"
    ],
    "format": "news",
    "paywall": "none"
@@ -6044,6 +6345,30 @@
    "paywall": "none"
   },
   {
+   "id": 181,
+   "url": "https://www.skimag.com/ski-resort-life/challenging-ski-run-entrances-north-america",
+   "title": "10 Ski Run Drop-Ins That Require Serious Nerve",
+   "blurb": "A list of ten steep, challenging ski runs with demanding entrances, including mandatory air and blind drop-ins.",
+   "summary": null,
+   "source_name": "SKI",
+   "published_at": "2026-11-25T18:56:10+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://cdn.skimag.com/wp-content/uploads/2026/11/LGR58814-scaled.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T15:32:25.617262+00:00",
+   "longform": false,
+   "topics": [
+    "snow"
+   ],
+   "format": "news",
+   "paywall": "metered"
+  },
+  {
    "id": 68,
    "url": "https://theradavist.com/eaglebear-pebble-mini-velo",
    "title": "Eaglebear Pebble Mini Velo",
@@ -6117,15 +6442,15 @@
    "paywall": "none"
   },
   {
-   "id": 195,
-   "url": "https://snowbrains.com/mount-bohemia-mi-new-runs-sauna-2026-27",
-   "title": "Mount Bohemia, MI, Adds 13 New Runs, a Swim-Through Sauna, and a $99 Pass for 2026-27",
-   "blurb": "Mount Bohemia in Michigan lists its 2026-27 season upgrades, including new runs, a sauna, and season pass pricing.",
+   "id": 194,
+   "url": "https://snowbrains.com/mt-ashland-or-fully-funds-chairlift-replacement-construction-to-start-in-2027",
+   "title": "Mt. Ashland, OR, Fully Funds Chairlift Replacement; Construction to Start in 2027",
+   "blurb": "Mt. Ashland in Oregon has fully funded a chairlift replacement through community donations, with construction set for 2027.",
    "summary": null,
    "source_name": "SnowBrains",
-   "published_at": "2026-11-28T11:00:42+00:00",
+   "published_at": "2026-11-28T12:00:52+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://i0.wp.com/snowbrains.com/wp-content/uploads/2026/11/KeweenawWinter2026-57893-2-Large.jpeg?fit=1280%2C853&ssl=1",
+   "thumbnail_url": "https://i0.wp.com/snowbrains.com/wp-content/uploads/2026/11/ashland-e1795629090204.png?fit=1100%2C676&ssl=1",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -6266,6 +6591,31 @@
    "paywall": "none"
   },
   {
+   "id": 185,
+   "url": "https://www.skimag.com/ski-resort-life/resort-guide-2027/10-best-parking-west",
+   "title": "10 Best Resorts in the West for Parking (2027)",
+   "blurb": "A reader-voted ranking of Western ski resorts with the easiest parking.",
+   "summary": null,
+   "source_name": "SKI",
+   "published_at": "2026-11-24T14:00:38+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://cdn.skimag.com/wp-content/uploads/2026/11/DJI_0807-scaled.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T15:32:25.617262+00:00",
+   "longform": false,
+   "topics": [
+    "snow",
+    "mountain-towns"
+   ],
+   "format": "news",
+   "paywall": "metered"
+  },
+  {
    "id": 83,
    "url": "https://bikepacking.com/bikes/fairlight-holt-2-0-review",
    "title": "Fairlight Holt 2.0 Review: Learning Tool",
@@ -6290,15 +6640,15 @@
    "paywall": "none"
   },
   {
-   "id": 191,
-   "url": "https://snowbrains.com/snowbrains-forecast-bc-alberta-storm-brings-nearly-20-cm-to-revelstoke",
-   "title": "SnowBrains Forecast: BC/Alberta Storm Brings Nearly 20cm to Revelstoke",
-   "blurb": "A forecast for a British Columbia and Alberta storm, with Revelstoke expected to get the deepest snow.",
+   "id": 195,
+   "url": "https://snowbrains.com/mount-bohemia-mi-new-runs-sauna-2026-27",
+   "title": "Mount Bohemia, MI, Adds 13 New Runs, a Swim-Through Sauna, and a $99 Pass for 2026-27",
+   "blurb": "Mount Bohemia in Michigan lists its 2026-27 season upgrades, including new runs, a sauna, and season pass pricing.",
    "summary": null,
    "source_name": "SnowBrains",
-   "published_at": "2026-11-29T02:03:39+00:00",
+   "published_at": "2026-11-28T11:00:42+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/11/forecast-78.png",
+   "thumbnail_url": "https://i0.wp.com/snowbrains.com/wp-content/uploads/2026/11/KeweenawWinter2026-57893-2-Large.jpeg?fit=1280%2C853&ssl=1",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -6308,7 +6658,8 @@
    "created_at": "2026-11-29T15:32:25.617262+00:00",
    "longform": false,
    "topics": [
-    "snow"
+    "snow",
+    "mountain-towns"
    ],
    "format": "news",
    "paywall": "none"
@@ -6388,6 +6739,31 @@
    "paywall": "metered"
   },
   {
+   "id": 305,
+   "url": "https://blisterreview.com/gear-reviews/2026-2027-k2-mindbender-101-w",
+   "title": "2026-2027 K2 Mindbender 101 W",
+   "blurb": "Blister reports measured specs, rocker profiles, and flex numbers for K2's 2026-2027 Mindbender 101 W ski.",
+   "summary": null,
+   "source_name": "Blister",
+   "published_at": "2026-11-23T16:44:08+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://blisterreview.com/wp-content/uploads/2026/04/featured-10.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T16:12:52.798664+00:00",
+   "longform": false,
+   "topics": [
+    "snow",
+    "gear"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
    "id": 169,
    "url": "https://www.powder.com/news/federica-brignone-retirement-star-ski-racer",
    "title": "Star Ski Racer and Two-Time Olympic Gold Medalist Announces Retirement",
@@ -6436,15 +6812,15 @@
    "paywall": "none"
   },
   {
-   "id": 196,
-   "url": "https://snowbrains.com/canadian-armed-forces-to-continue-howitzer-avalanche-control-in-rogers-pass-bc",
-   "title": "Canadian Armed Forces to Continue Howitzer Avalanche Control in Rogers Pass, BC",
-   "blurb": "Parks Canada and the military will keep using howitzers for avalanche control on the Trans-Canada highway at Rogers Pass.",
+   "id": 186,
+   "url": "https://www.skimag.com/ski-resort-life/resort-guide-2027/top-10-parking-east",
+   "title": "Top 10 Resorts in the East for Parking (2027)",
+   "blurb": "A reader-voted ranking of East Coast ski resorts with the easiest parking.",
    "summary": null,
-   "source_name": "SnowBrains",
-   "published_at": "2026-11-28T10:05:00+00:00",
+   "source_name": "SKI",
+   "published_at": "2026-11-24T14:00:14+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://i0.wp.com/snowbrains.com/wp-content/uploads/2026/11/howitzer-rogers-pass.jpg?fit=2048%2C1365&ssl=1",
+   "thumbnail_url": "https://cdn.skimag.com/wp-content/uploads/2026/10/Magic-Mountain-Ski-Area_feature.jpg",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -6455,8 +6831,31 @@
    "longform": false,
    "topics": [
     "snow",
-    "parks",
-    "policy"
+    "mountain-towns"
+   ],
+   "format": "news",
+   "paywall": "metered"
+  },
+  {
+   "id": 191,
+   "url": "https://snowbrains.com/snowbrains-forecast-bc-alberta-storm-brings-nearly-20-cm-to-revelstoke",
+   "title": "SnowBrains Forecast: BC/Alberta Storm Brings Nearly 20cm to Revelstoke",
+   "blurb": "A forecast for a British Columbia and Alberta storm, with Revelstoke expected to get the deepest snow.",
+   "summary": null,
+   "source_name": "SnowBrains",
+   "published_at": "2026-11-29T02:03:39+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/11/forecast-78.png",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T15:32:25.617262+00:00",
+   "longform": false,
+   "topics": [
+    "snow"
    ],
    "format": "news",
    "paywall": "none"
@@ -6610,6 +7009,32 @@
    "paywall": "none"
   },
   {
+   "id": 196,
+   "url": "https://snowbrains.com/canadian-armed-forces-to-continue-howitzer-avalanche-control-in-rogers-pass-bc",
+   "title": "Canadian Armed Forces to Continue Howitzer Avalanche Control in Rogers Pass, BC",
+   "blurb": "Parks Canada and the military will keep using howitzers for avalanche control on the Trans-Canada highway at Rogers Pass.",
+   "summary": null,
+   "source_name": "SnowBrains",
+   "published_at": "2026-11-28T10:05:00+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://i0.wp.com/snowbrains.com/wp-content/uploads/2026/11/howitzer-rogers-pass.jpg?fit=2048%2C1365&ssl=1",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T15:32:25.617262+00:00",
+   "longform": false,
+   "topics": [
+    "snow",
+    "parks",
+    "policy"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
    "id": 66,
    "url": "https://theradavist.com/rad-bazaar-alert-toyo-built-rivendell-atlantis",
    "title": "Rad Bazaar Alert: Toyo-Built Rivendell Atlantis",
@@ -6656,32 +7081,6 @@
     "culture"
    ],
    "format": "photo",
-   "paywall": "none"
-  },
-  {
-   "id": 295,
-   "url": "https://snowbrains.com/nederland-eldora-ski-resort-purchase-stalls",
-   "title": "Can a Town of 1,500 Buy Its Own Ski Resort? Nederland\u2019s $120M Eldora, CO, Deal Faces Tough Questions",
-   "blurb": "The small town of Nederland, Colorado, is negotiating to buy its local ski area, and questions about the finances are being raised.",
-   "summary": null,
-   "source_name": "SnowBrains",
-   "published_at": "2026-11-27T13:00:00+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://i0.wp.com/snowbrains.com/wp-content/uploads/2019/11/IMG_0451-min.jpg?fit=1700%2C1275&ssl=1",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T15:40:40.603175+00:00",
-   "longform": false,
-   "topics": [
-    "snow",
-    "mountain-towns",
-    "policy"
-   ],
-   "format": "news",
    "paywall": "none"
   },
   {
@@ -6781,15 +7180,15 @@
    "paywall": "none"
   },
   {
-   "id": 294,
-   "url": "https://snowbrains.com/monarch-mountain-independent-ski-area",
-   "title": "No Fake Snow, No Mega-Pass: Monarch Mountain, CO, Opens Saturday on Pure Colorado Powder",
-   "blurb": "Monarch Mountain in Colorado opens for the season on natural snow, as early storms favored the high elevations of the state.",
+   "id": 295,
+   "url": "https://snowbrains.com/nederland-eldora-ski-resort-purchase-stalls",
+   "title": "Can a Town of 1,500 Buy Its Own Ski Resort? Nederland\u2019s $120M Eldora, CO, Deal Faces Tough Questions",
+   "blurb": "The small town of Nederland, Colorado, is negotiating to buy its local ski area, and questions about the finances are being raised.",
    "summary": null,
    "source_name": "SnowBrains",
-   "published_at": "2026-11-27T17:46:19+00:00",
+   "published_at": "2026-11-27T13:00:00+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/11/Monarch-opening-day-picture-1.jpg",
+   "thumbnail_url": "https://i0.wp.com/snowbrains.com/wp-content/uploads/2019/11/IMG_0451-min.jpg?fit=1700%2C1275&ssl=1",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -6800,7 +7199,8 @@
    "longform": false,
    "topics": [
     "snow",
-    "mountain-towns"
+    "mountain-towns",
+    "policy"
    ],
    "format": "news",
    "paywall": "none"
@@ -6904,25 +7304,26 @@
    "paywall": "none"
   },
   {
-   "id": 197,
-   "url": "https://snowbrains.com/snowbrains-forecast-around-5-inches-for-utahs-cottonwoods-saturday",
-   "title": "SnowBrains Forecast: Around 5 Inches for Utah\u2019s Cottonwoods Saturday",
-   "blurb": "A forecast of about five inches of snow for Alta and Brighton in Utah's Cottonwood Canyons on Saturday.",
+   "id": 294,
+   "url": "https://snowbrains.com/monarch-mountain-independent-ski-area",
+   "title": "No Fake Snow, No Mega-Pass: Monarch Mountain, CO, Opens Saturday on Pure Colorado Powder",
+   "blurb": "Monarch Mountain in Colorado opens for the season on natural snow, as early storms favored the high elevations of the state.",
    "summary": null,
    "source_name": "SnowBrains",
-   "published_at": "2026-11-28T08:04:05+00:00",
+   "published_at": "2026-11-27T17:46:19+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/11/forecast-77.png",
+   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/11/Monarch-opening-day-picture-1.jpg",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
    "curator_note": null,
    "tier": "river",
    "explore": false,
-   "created_at": "2026-11-29T15:32:25.617262+00:00",
+   "created_at": "2026-11-29T15:40:40.603175+00:00",
    "longform": false,
    "topics": [
-    "snow"
+    "snow",
+    "mountain-towns"
    ],
    "format": "news",
    "paywall": "none"
@@ -7049,6 +7450,30 @@
    "paywall": "none"
   },
   {
+   "id": 197,
+   "url": "https://snowbrains.com/snowbrains-forecast-around-5-inches-for-utahs-cottonwoods-saturday",
+   "title": "SnowBrains Forecast: Around 5 Inches for Utah\u2019s Cottonwoods Saturday",
+   "blurb": "A forecast of about five inches of snow for Alta and Brighton in Utah's Cottonwood Canyons on Saturday.",
+   "summary": null,
+   "source_name": "SnowBrains",
+   "published_at": "2026-11-28T08:04:05+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/11/forecast-77.png",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T15:32:25.617262+00:00",
+   "longform": false,
+   "topics": [
+    "snow"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
    "id": 135,
    "url": "https://bikepacking.com/plog/bikepacking-exmoor-explorer-video",
    "title": "A Weekend on the Exmoor Explorer (Video)",
@@ -7071,31 +7496,6 @@
     "culture"
    ],
    "format": "film",
-   "paywall": "none"
-  },
-  {
-   "id": 298,
-   "url": "https://snowbrains.com/red-mountain-resort-the-josie-hotel",
-   "title": "RED Mountain Resort, BC, Takes Stake in The Josie Hotel, Plans Nordic Spa and Slopeside Pool",
-   "blurb": "RED Mountain Resort in British Columbia is taking a stake in the hotel at its base and plans a spa and pool.",
-   "summary": null,
-   "source_name": "SnowBrains",
-   "published_at": "2026-11-27T12:00:03+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://i0.wp.com/snowbrains.com/wp-content/uploads/2026/11/the-josie-hotel-red-mountain-guest-room-view.jpg?fit=2400%2C1600&ssl=1",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T15:40:40.603175+00:00",
-   "longform": false,
-   "topics": [
-    "snow",
-    "mountain-towns"
-   ],
-   "format": "news",
    "paywall": "none"
   },
   {
@@ -7148,6 +7548,31 @@
    "paywall": "none"
   },
   {
+   "id": 298,
+   "url": "https://snowbrains.com/red-mountain-resort-the-josie-hotel",
+   "title": "RED Mountain Resort, BC, Takes Stake in The Josie Hotel, Plans Nordic Spa and Slopeside Pool",
+   "blurb": "RED Mountain Resort in British Columbia is taking a stake in the hotel at its base and plans a spa and pool.",
+   "summary": null,
+   "source_name": "SnowBrains",
+   "published_at": "2026-11-27T12:00:03+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://i0.wp.com/snowbrains.com/wp-content/uploads/2026/11/the-josie-hotel-red-mountain-guest-room-view.jpg?fit=2400%2C1600&ssl=1",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T15:40:40.603175+00:00",
+   "longform": false,
+   "topics": [
+    "snow",
+    "mountain-towns"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
    "id": 85,
    "url": "https://bikepacking.com/news/phelps-on-the-fly-bike-check-video",
    "title": "Everything I Packed for 22 Days of Bikepacking (Video)",
@@ -7173,31 +7598,6 @@
    "paywall": "none"
   },
   {
-   "id": 193,
-   "url": "https://snowbrains.com/holiday-gift-guide-skiers-snowboarders-gear-2026",
-   "title": "Holiday Gift Guide 2026: The Best Mountain Gear for Your Loved Ones",
-   "blurb": "A holiday gift roundup of ski and snowboard gear, with notes on Black Friday deals.",
-   "summary": null,
-   "source_name": "SnowBrains",
-   "published_at": "2026-11-28T12:00:55+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://i0.wp.com/snowbrains.com/wp-content/uploads/2026/11/helly-hansen-fist-bump.jpg?fit=1920%2C1280&ssl=1",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T15:32:25.617262+00:00",
-   "longform": false,
-   "topics": [
-    "gear",
-    "snow"
-   ],
-   "format": "news",
-   "paywall": "none"
-  },
-  {
    "id": 178,
    "url": "https://www.powder.com/news/washington-new-largest-ski-area-proposed-plan",
    "title": "Washington Could Have a New Largest Ski Area Under Proposed Plan",
@@ -7219,6 +7619,31 @@
     "snow",
     "public-lands",
     "policy"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
+   "id": 193,
+   "url": "https://snowbrains.com/holiday-gift-guide-skiers-snowboarders-gear-2026",
+   "title": "Holiday Gift Guide 2026: The Best Mountain Gear for Your Loved Ones",
+   "blurb": "A holiday gift roundup of ski and snowboard gear, with notes on Black Friday deals.",
+   "summary": null,
+   "source_name": "SnowBrains",
+   "published_at": "2026-11-28T12:00:55+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://i0.wp.com/snowbrains.com/wp-content/uploads/2026/11/helly-hansen-fist-bump.jpg?fit=1920%2C1280&ssl=1",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T15:32:25.617262+00:00",
+   "longform": false,
+   "topics": [
+    "gear",
+    "snow"
    ],
    "format": "news",
    "paywall": "none"
@@ -7270,30 +7695,6 @@
     "gear"
    ],
    "format": "notice",
-   "paywall": "none"
-  },
-  {
-   "id": 296,
-   "url": "https://snowbrains.com/mission-ridge-will-kick-off-washingtons-ski-season-on-november-27",
-   "title": "Mission Ridge Will Kick Off Washington\u2019s Ski Season on November 27",
-   "blurb": "Mission Ridge in Washington will open for the 2026-27 season on November 27, using snowmaking after a cold spell.",
-   "summary": null,
-   "source_name": "SnowBrains",
-   "published_at": "2026-11-27T12:31:10+00:00",
-   "media_type": "article",
-   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2022/11/mission-ridge.jpg",
-   "embed_url": null,
-   "duration_min": null,
-   "hand_picked": false,
-   "curator_note": null,
-   "tier": "river",
-   "explore": false,
-   "created_at": "2026-11-29T15:40:40.603175+00:00",
-   "longform": false,
-   "topics": [
-    "snow"
-   ],
-   "format": "news",
    "paywall": "none"
   },
   {
@@ -7372,15 +7773,15 @@
    "paywall": "none"
   },
   {
-   "id": 297,
-   "url": "https://snowbrains.com/british-skier-dropped-phone-fall-les-arcs-inquest",
-   "title": "British Skier, 25, Killed in 200-Foot Fall in the French Alps After Dropping His Phone, Inquest Hears",
-   "blurb": "An inquest hears how a British skier died in a fall of about 200 feet in the French Alps while retrieving a dropped phone off-piste.",
+   "id": 296,
+   "url": "https://snowbrains.com/mission-ridge-will-kick-off-washingtons-ski-season-on-november-27",
+   "title": "Mission Ridge Will Kick Off Washington\u2019s Ski Season on November 27",
+   "blurb": "Mission Ridge in Washington will open for the 2026-27 season on November 27, using snowmaking after a cold spell.",
    "summary": null,
    "source_name": "SnowBrains",
-   "published_at": "2026-11-27T12:25:31+00:00",
+   "published_at": "2026-11-27T12:31:10+00:00",
    "media_type": "article",
-   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/02/PXL_20260224_105821301.RAW-01.jpg",
+   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2022/11/mission-ridge.jpg",
    "embed_url": null,
    "duration_min": null,
    "hand_picked": false,
@@ -7441,6 +7842,30 @@
    "topics": [
     "cycling",
     "gear"
+   ],
+   "format": "news",
+   "paywall": "none"
+  },
+  {
+   "id": 297,
+   "url": "https://snowbrains.com/british-skier-dropped-phone-fall-les-arcs-inquest",
+   "title": "British Skier, 25, Killed in 200-Foot Fall in the French Alps After Dropping His Phone, Inquest Hears",
+   "blurb": "An inquest hears how a British skier died in a fall of about 200 feet in the French Alps while retrieving a dropped phone off-piste.",
+   "summary": null,
+   "source_name": "SnowBrains",
+   "published_at": "2026-11-27T12:25:31+00:00",
+   "media_type": "article",
+   "thumbnail_url": "https://snowbrains.com/wp-content/uploads/2026/02/PXL_20260224_105821301.RAW-01.jpg",
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "river",
+   "explore": false,
+   "created_at": "2026-11-29T15:40:40.603175+00:00",
+   "longform": false,
+   "topics": [
+    "snow"
    ],
    "format": "news",
    "paywall": "none"
@@ -8400,6 +8825,32 @@
    "field": "science"
   },
   {
+   "id": 444,
+   "url": "https://doi.org/10.1038/d41586-026-03909-z",
+   "title": "Protected areas must take future ecosystem change into account",
+   "blurb": "The piece argues that protected area planning should account for projected future ecosystem change.",
+   "summary": null,
+   "source_name": "Nature",
+   "published_at": "2026-12-01T09:02:55+00:00",
+   "media_type": "research",
+   "thumbnail_url": null,
+   "embed_url": null,
+   "duration_min": null,
+   "hand_picked": false,
+   "curator_note": null,
+   "tier": "research_more",
+   "explore": false,
+   "created_at": "2026-12-02T14:57:39.170777+00:00",
+   "longform": false,
+   "topics": [
+    "parks",
+    "conservation"
+   ],
+   "format": "opinion",
+   "paywall": "none",
+   "field": "science"
+  },
+  {
    "id": 261,
    "url": "https://doi.org/10.1126/science.aei2575",
    "title": "Abrupt surface water decline during 2023\u20132024 record warming",
@@ -8810,6 +9261,12 @@
    "paywall": "none"
   },
   {
+   "name": "The Economic Journal",
+   "site_url": "https://academic.oup.com/ej",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
    "name": "Undark",
    "site_url": "https://undark.org",
    "category": "culture",
@@ -8819,12 +9276,6 @@
    "name": "Patagonia Stories",
    "site_url": "https://www.patagonia.com/stories/",
    "category": "culture",
-   "paywall": "none"
-  },
-  {
-   "name": "The Economic Journal",
-   "site_url": "https://academic.oup.com/ej",
-   "category": "research",
    "paywall": "none"
   },
   {
@@ -9404,6 +9855,18 @@
    "paywall": "metered"
   },
   {
+   "name": "Journal of the Association of Environmental and Resource Economists",
+   "site_url": "https://www.journals.uchicago.edu/toc/jaere/current",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
+   "name": "Nature Human Behaviour",
+   "site_url": "https://www.nature.com/nathumbehav",
+   "category": "research",
+   "paywall": "none"
+  },
+  {
    "name": "Nature Energy",
    "site_url": "https://www.nature.com/nenergy",
    "category": "research",
@@ -9454,18 +9917,6 @@
   {
    "name": "RePEc NEP: Tourism Economics",
    "site_url": "https://nep.repec.org/nep-tur.html",
-   "category": "research",
-   "paywall": "none"
-  },
-  {
-   "name": "Journal of the Association of Environmental and Resource Economists",
-   "site_url": "https://www.journals.uchicago.edu/toc/jaere/current",
-   "category": "research",
-   "paywall": "none"
-  },
-  {
-   "name": "Nature Human Behaviour",
-   "site_url": "https://www.nature.com/nathumbehav",
    "category": "research",
    "paywall": "none"
   }
